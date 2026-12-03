@@ -360,6 +360,25 @@ body.trailer-open{overflow:hidden}
   .game-row .trailer-tile{justify-self:center}
 }
 </style>
+
+<!-- Orbs of Justice release feature: scoped to this Games page. -->
+<style id="orbs-release-feature">
+.orbs-release{margin:0 0 28px;border:2px solid #b9a4f4;border-radius:21px;overflow:hidden;background:linear-gradient(135deg,#fff,#f8f4ff);box-shadow:0 9px 22px rgba(71,48,145,.12)}
+.orbs-release-art{position:relative;background:#000;aspect-ratio:1672/941}
+.orbs-release-art iframe{display:block;width:100%;height:100%;border:0}
+.orbs-release-info{padding:21px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.orbs-release h3{margin:6px 0 8px;color:#182d50;font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.2}
+.orbs-release p{margin:0;color:#53647b;font-size:1rem;line-height:1.5;font-weight:650}
+.orbs-release .orbs-kicker{color:#6630ca;font-size:.875rem;letter-spacing:.1em;font-weight:900;text-transform:uppercase}
+.orbs-release-status{flex-shrink:0;text-align:center;border:1px solid #d5c6f4;border-radius:14px;background:#efe7ff;padding:14px 18px;color:#5630ad}
+.orbs-release-status strong{display:block;font-size:1rem}.orbs-release-status time{display:block;margin-top:5px;font-size:.875rem;line-height:1.5}
+.orbs-release-mobile-clock{display:none}
+@media(max-width:760px){
+ .orbs-release-info{padding:18px;display:block;text-align:center}.orbs-release-status{margin-top:16px}.orbs-release .game-tags{justify-content:center}
+ .orbs-release-mobile-clock{display:block;padding:12px 8px 14px;background:#000;color:#e3faff;text-align:center;font-size:.875rem}
+ .orbs-release-mobile-clock strong{display:block;margin-top:5px;font-size:clamp(1rem,4.2vw,1.35rem);font-variant-numeric:tabular-nums;letter-spacing:.04em;color:#ffe27c}
+}
+</style>
 </head><body><header class="site-global-header">
 <div class="site-global-topbar">
 <nav class="site-global-nav" aria-label="Main navigation">
@@ -378,6 +397,15 @@ body.trailer-open{overflow:hidden}
 </div>
 </header><main class="page"><div class="crumb"><a href="index.html">Home</a> › Games</div>
 <section class="games-panel"><div class="games-panel-head"><span class="pad" aria-hidden="true"><span class="gl-mini-controller"><span class="gl-mini-dpad"></span><span class="gl-mini-btn gl-mini-a"></span><span class="gl-mini-btn gl-mini-b"></span><span class="gl-mini-btn gl-mini-x"></span><span class="gl-mini-btn gl-mini-y"></span></span></span><h2>Math Games</h2></div>
+
+<article class="orbs-release" aria-labelledby="orbs-release-title">
+ <div class="orbs-release-art"><iframe src="orbs-of-justice-countdown.html" title="Orbs of Justice: hero holding a live release countdown orb" loading="eager"></iframe></div>
+ <div class="orbs-release-mobile-clock" role="timer" aria-live="off"><span>Adventure begins in</span><strong id="orbs-small-countdown">Counting down to December 10</strong></div>
+ <div class="orbs-release-info">
+  <div><p class="orbs-kicker" id="orbs-release-kicker">Coming December 10</p><h3 id="orbs-release-title">Orbs of Justice: The Calculator Chronicles</h3><p>Details coming soon.</p></div>
+  <div class="orbs-release-status"><strong id="orbs-release-label">Coming soon</strong><time datetime="2026-12-10T07:00:00+01:00">10 December 2026<br>7:00 a.m. Stockholm</time></div>
+ </div>
+</article>
 <article class="game-row order-new"><div class="game-new-badge" aria-label="New game"><span>NEW!</span></div><div class="game-media"><div class="cover-wrap"><img class="the-order-cover" src="assets/the-order-game-cover.png?v=305" alt="The Order cover featuring a faceted crystal diamond and the title THE ORDER"></div><a class="play" href="the-order.html" aria-label="Play The Order">▶ Play Game</a></div><div class="game-copy"><div class="eyebrow">New Game</div><h3>The Order</h3><p>Choose your strategy in this fast-paced order-of-operations game. Plan the order, solve each expression, and collect crystals.</p><div class="game-tags"><span>Order of Operations</span><span>♛ Strategy</span><span>◆ Crystals</span><span>⚡ Timed</span></div></div>
 <button class="trailer-tile order-trailer" type="button" data-trailer-id="Wy721hh8Lfw" data-trailer-game="The Order" aria-label="Watch The Order trailer (vertical video)"><span class="trailer-poster-screen"><span class="trailer-poster-art" style="background-image:url('assets/the-order-game-cover.png?v=305')"></span><span class="trailer-poster-top">OFFICIAL TRAILER</span><span class="trailer-poster-play" aria-hidden="true">▶</span><span class="trailer-poster-foot">WATCH TRAILER <span aria-hidden="true">↗</span></span></span></button>
 </article>
@@ -423,6 +451,20 @@ body.trailer-open{overflow:hidden}
  close.addEventListener('click',closeTrailer);
  viewer.addEventListener('click',e=>{if(e.target===viewer)closeTrailer()});
  document.addEventListener('keydown',e=>{if(!viewer.hidden && e.key==='Escape')closeTrailer();if(!viewer.hidden&&e.key==='Tab'){const a=Array.from(viewer.querySelectorAll('button,a[href],iframe')).filter(el=>el.offsetParent!==null);if(!a.length)return;const first=a[0],last=a[a.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
+})();
+</script>
+
+<script id="orbs-release-status-script">
+(function(){
+ const target=Date.parse('2026-12-10T07:00:00+01:00');
+ const clock=document.getElementById('orbs-small-countdown');
+ function update(){
+  const left=Math.max(0,Math.ceil((target-Date.now())/1000));
+  const pad=n=>String(n).padStart(2,'0');
+  clock.textContent=left?Math.floor(left/86400)+'d '+pad(Math.floor(left/3600)%24)+'h '+pad(Math.floor(left/60)%60)+'m '+pad(left%60)+'s':'The countdown is complete!';
+  if(!left){document.getElementById('orbs-release-label').textContent='Release day has arrived';document.getElementById('orbs-release-kicker').textContent='The adventure begins';clock.previousElementSibling.textContent='December 10 · 7:00 a.m. Stockholm';}
+ }
+ update();setInterval(()=>{if(!document.hidden)update();},1000);document.addEventListener('visibilitychange',update);
 })();
 </script>
 </body></html>
