@@ -1,2 +1,2 @@
-Mr. McLean Math v344 — Complete publish-ready website.
-Approved v343 progressions and v342 titles retained. Temporary Worksheet QA and testing hooks removed from all five new apps.
+Mr. McLean Math v346 — Complete publish-ready website.
+Approved ten apps, grouped number displays, clear missing-number prompts, side-by-side fraction illustrations, subject placement and thumbnail colour corrections. Testing features removed.

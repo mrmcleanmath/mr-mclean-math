@@ -1,0 +1,1 @@
+window.practiceModel=window.tenAppModel("negative","Calculating with Negative Numbers",null);

@@ -1,0 +1,1 @@
+window.practiceModel=window.tenAppModel("decimals","Adding and Subtracting Decimals",null);

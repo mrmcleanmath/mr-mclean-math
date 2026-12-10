@@ -1,0 +1,1 @@
+window.practiceModel=window.tenAppModel("single","Multiplying Decimals by Single-Digit Whole Numbers",null);

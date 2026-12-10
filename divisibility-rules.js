@@ -1,0 +1,1 @@
+window.practiceModel=window.tenAppModel("divisibility","Divisibility Rules",null);

@@ -1,0 +1,1 @@
+window.practiceModel=window.tenAppModel("zeros","Multiplying and Dividing Numbers Ending in Zeros",null);

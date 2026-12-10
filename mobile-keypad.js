@@ -30,6 +30,16 @@
   const editOnly=['⌫','Enter'];
 
   const configs={
+"multiplying-decimals-by-single-digit-whole-numbers.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:positiveDecimal,cols:5,enterSpan:2,caption:"Multiplying Decimals by Single-Digit Whole Numbers answer buttons"},
+"writing-numbers-in-expanded-form.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:positiveDecimal,cols:5,enterSpan:2,caption:"Writing Numbers in Expanded Form answer buttons"},
+"writing-calculations-from-number-lines.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:positiveDecimal,cols:5,enterSpan:2,caption:"Writing Calculations from Number Lines answer buttons"},
+"multiplying-dividing-numbers-ending-in-zeros.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:positiveDecimal,cols:5,enterSpan:2,caption:"Multiplying and Dividing Numbers Ending in Zeros answer buttons"},
+"adding-subtracting-decimals.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:positiveDecimal,cols:5,enterSpan:2,caption:"Adding and Subtracting Decimals answer buttons"},
+"adding-subtracting-fractions-common-denominators.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:integer,cols:5,enterSpan:2,caption:"Adding and Subtracting Fractions with Common Denominators answer buttons"},
+"adding-subtracting-fractions-from-illustrations.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:integer,cols:5,enterSpan:2,caption:"Adding and Subtracting Fractions from Illustrations answer buttons"},
+"calculating-with-negative-numbers.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:signedInteger,cols:5,enterSpan:2,caption:"Calculating with Negative Numbers answer buttons"},
+"divisibility-rules.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:positiveDecimal,cols:5,enterSpan:2,caption:"Divisibility Rules answer buttons"},
+"multiplying-decimals-using-place-value.html":{selector:'input.weekly-input:not([type=hidden])',activateOnClick:true,keys:positiveDecimal,cols:5,enterSpan:2,caption:"Multiplying Decimals Using Place Value answer buttons"},
 "converting-scientific-notation-to-ordinary-numbers.html":{selector:'input.weekly-input',activateOnClick:true,keys:positiveDecimal,cols:5,enterSpan:2,caption:"Scientific Notation to Ordinary Numbers answer buttons"},
 "expressions-with-exponents.html":{selector:'input.weekly-input',activateOnClick:true,keys:[...signedInteger,'^','a','b','c','x','y','z'],cols:5,enterSpan:2,caption:"Multiplying Algebraic Expressions — Same Variable answer buttons"},
 "fraction-number-line-challenge.html":{selector:'input.weekly-input',activateOnClick:true,keys:integer,cols:5,enterSpan:2,caption:"Fraction Number Line Challenge answer buttons"},

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" data-subject="ratio" role="img" aria-label="Speed, Distance &amp; Time"><rect width="720" height="400" rx="24" fill="#5b9fc2"/><rect x="12" y="12" width="696" height="376" rx="16" fill="#edf7fd"/><svg x="24" y="24" width="672" height="352" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid meet">
 <title id="title">Speed, Distance and Time</title><desc id="desc">A speedometer beside a road with distance and time symbols.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5fbfe"/><stop offset="1" stop-color="#d9eef7"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#edf7fd"/><stop offset="1" stop-color="#cce5f3"/></linearGradient>
   <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#52616b"/><stop offset="1" stop-color="#2f3940"/></linearGradient>
 </defs>
-<rect width="800" height="450" rx="28" fill="url(#bg)"/>
+<rect width="800" height="450" rx="28" fill="#edf7fd"/>
 <circle cx="220" cy="205" r="132" fill="#fff" stroke="#5b9fc2" stroke-width="18"/>
 <path d="M118 238 A112 112 0 0 1 322 238" fill="none" stroke="#b7dce9" stroke-width="18" stroke-linecap="round"/>
 <g stroke="#397f9f" stroke-width="7" stroke-linecap="round">
@@ -22,4 +22,4 @@
 <text x="558" y="311" text-anchor="middle" font-size="38">TIME</text>
 </g>
 <circle cx="690" cy="120" r="48" fill="#fff" stroke="#5b9fc2" stroke-width="10"/><path d="M690 120V91M690 120l23 14" stroke="#244e61" stroke-width="8" stroke-linecap="round"/>
-</svg>
+</svg></svg>
