@@ -1,1 +1,0 @@
-Open play.html for the combined PC and phone game. Super Orb voice: 20% lower volume and starts at 1.1 seconds, 0.1 seconds earlier than RC36. Everything else unchanged. No extraction required.

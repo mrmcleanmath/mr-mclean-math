@@ -1,7 +1,0 @@
-PC shortcut update
-Next target: J, Right Shift or / (number-pad divide)
-Previous target: F or Left Shift
-Cycle available attack modes: Tab, R or * (number-pad multiply)
-Activate/cancel Multi Throw: C or its on-screen button
-All other controls, gameplay, artwork and animations unchanged.
-Jessie holograms: arrow keys select Next/Close; Enter confirms. WASD remains movement.

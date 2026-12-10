@@ -1,9 +1,0 @@
-RC43 — Target availability, battlefield chat navigation and hero surface repairs
-Multi Throw cannot be activated with fewer than two available non-stunned enemies. Existing selection remains cancellable.
-Battlefield story chats open on Next and ignore held controller directions until released. Back revisits expression beats without wrapping. At the final line Next stops; choose Close to resume battle.
-Focused cheek shading now matches across the joined face and shell surfaces.
-Projector follows the animated helmet badge using the final head skin matrix.
-Original shoulder geometry restored across the old horizontal head/body cut, with smooth joint weights and volume-preserving shoulder skinning. The separate Multi Throw model is untouched.
-QA: mouse/keyboard/controller-state and phone-layout interaction checks; automated Moderate five-wave progression; desktop/controller and phone/touch ending through departure, freeze and report; close-up visual review; no runtime or WebGL errors in those checks.
-Real-device performance optimization is a separate upcoming pass.
-Open play.html. RC42 remains unchanged.

@@ -1,9 +1,0 @@
-Built-in image_gen background-removal edits. Four project assets:
-- dialogue-jasper-cutouts.png (3 x 2, original six Jasper expressions)
-- dialogue-jessie-cutouts.png (3 x 2, original six Jessie expressions)
-- dialogue-comedy-cutouts.png (3 x 1, three Jessie comedy expressions)
-- dialogue-extra-cutouts.png (2 x 1, curious Jasper / enthusiastic Jessie)
-
-Prompt for each source sheet: Background removal only, production sprite sheet edit. Keep the original portrait grid and square cell placement. Remove all navy/black/purple/gold/gradient background around the characters and replace it with genuine transparent alpha. Do not recolor the background blue; it must be transparent for the game's own panel to show through. Preserve every character's exact identity, face/expression, skin color, hair/helmet, costume colors, outline, shape, pose, scale and cell placement. Keep the entire original canvas and aspect ratio. Do not crop, recenter, resize or redesign the individual portraits. No glow, halo, shadows outside silhouettes, text, labels or extra marks. Crisp clean character cutouts; retain dark hair and dark costume areas as opaque.
-
-The original Jasper sheet's bottom-right closed-eye face is the approved punchline expression. All four outputs have verified transparent background pixels. The user's later clarification retains Jessie's gradient, rendered across the full portrait column in CSS. The artwork and original Survival sheets remain separate files.

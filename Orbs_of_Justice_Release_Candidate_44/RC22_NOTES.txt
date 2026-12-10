@@ -1,8 +1,0 @@
-RC22 — Restore original portrait backgrounds
-
-Only the custom dialogue stylesheet changed. All portrait background and name-strip color overrides were removed so the new dialogues inherit the exact original game's .commandPortrait rules: blue background with repeating horizontal scanlines, original divider color, and original translucent dark-blue name strip. There are no rainbow backgrounds for either speaker.
-
-Portrait images, dialogue wording, expression changes, timing, input protection, Block Buster staging and all gameplay remain unchanged from RC21.
-
-Open play.html after extracting the complete ZIP.
-Validation: PC and landscape phone browser checks passed. Original and new computed portrait palettes match exactly for both speakers and the Block Buster warning. Screenshots visually checked. File hashes confirm no other game code or assets changed.

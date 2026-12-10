@@ -1,7 +1,0 @@
-#offscreenEnemyArrows .cc-enemy-compass{width:56px;height:56px;opacity:1;color:#ffe375;}
-#offscreenEnemyArrows .cc-enemy-compass::before{width:42px;height:42px;border-radius:5px;background:linear-gradient(#143953ed,#061728ed);border:2px solid #5d9bb5;box-shadow:0 3px 0 #020d19,0 0 0 2px #06142499;}
-#offscreenEnemyArrows .cc-triangle{width:29px;height:28px;background:linear-gradient(#fff9c1,#ffd548 55%,#ffab28);clip-path:polygon(0 32%,48% 32%,48% 0,64% 0,64% 16%,80% 16%,80% 32%,100% 32%,100% 68%,80% 68%,80% 84%,64% 84%,64% 100%,48% 100%,48% 68%,0 68%);filter:drop-shadow(0 2px 0 #704413);animation:arcadeLocatorBlink .9s steps(1,end) infinite;}
-@keyframes arcadeLocatorBlink{0%,65%,100%{opacity:1;filter:brightness(1.1) drop-shadow(0 2px 0 #704413)}66%,99%{opacity:.5;filter:brightness(.8)}}
-#offscreenEnemyArrows .cc-enemy-compass:is(:hover,:focus-visible,:active) .cc-triangle{animation:none;opacity:1;filter:brightness(1.25);}
-#offscreenEnemyArrows .cc-enemy-compass:focus-visible{outline:3px solid #fff2a8;border-radius:6px;}
-@media(prefers-reduced-motion:reduce){#offscreenEnemyArrows .cc-triangle{animation:none;}}

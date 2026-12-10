@@ -1,8 +1,0 @@
-Opening comic revision, 7 December 2026
-
-Page 14 now follows the exact four-panel call-to-duty script: General request, Jasper doubts, General reassurance, Jasper decision. Only spoken dialogue is printed; stage directions inform artwork. Next reveals each panel.
-Family farewell reposed so the parents turn inward and their full faces are not visible; Jasper remains visible. Narration unchanged.
-Approved banner, friends farewell, later story, gameplay, controls and audio preserved.
-Open play.html directly; no ZIP/extraction required.
-
-Verification: PC and phone landscape browser emulation passed. Dialogue and faces visually checked; sequential panels, farewell, Back navigation, later pages and final transition into playable arena passed. No JavaScript exceptions. Physical phone not tested.

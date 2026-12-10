@@ -1,5 +1,0 @@
-# Apache: do not list files; apply no-index headers to all game assets.
-Options -Indexes
-<IfModule mod_headers.c>
- Header always set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet, noimageindex"
-</IfModule>

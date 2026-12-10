@@ -1,1 +1,0 @@
-(()=>{let since=0;const tick=sessionTick;sessionTick=function(...a){if(window.releaseOptionsOpen)return;return tick(...a);};document.addEventListener('release-options-open',()=>since=performance.now());document.addEventListener('release-options-close',()=>{if(Number.isFinite(session.clockStart))session.clockStart+=performance.now()-since;});})();
