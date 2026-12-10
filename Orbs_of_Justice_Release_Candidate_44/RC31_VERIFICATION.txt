@@ -1,0 +1,15 @@
+RC31 — revised Adventure ending
+
+Copied RC30. Changed only chapter-finale.js and handoff documentation.
+Front-facing Jessie call retains the ready battle stance. Rockets and wings deploy together before the camera sweeps behind Jasper. Camera then rises and pulls out to show the full arena. Jasper looks up, raises his arms, and ascends toward the fixed overhead camera, remaining upright. One-second freeze precedes the original report. Music fades during ascent. Blank dialogue and Close remain.
+
+Verified in headless Chromium at desktop 1280x720 and Android landscape emulation 844x390:
+- Direct Ending_Tester launch, controller/touch Close, both replay paths, no save changes.
+- Home → Practice → Home → Adventure, device-specific routing and fullscreen controls.
+- Actual final-wave completion invokes the ending, then report/unlock only after freeze; reset exits ending.
+- Super Orb magic remains immediate and voice begins at 1.508 seconds of cutaway time.
+- Screenshots inspected at front call, deployed wings, rear view, aerial reveal, ascent, close overhead freeze, and report.
+- Final enlarged approach checked in both layouts. Freeze preserves joint matrices. No JavaScript exceptions.
+
+Evidence: work/rc31-qa desktop-pass.json, phone-pass.json, desktop-preview-pass.json, phone-preview-pass.json and captured frames.
+Browser phone emulation only; not a physical phone test. Previous release copies unchanged.

@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><script src="gamepad-access.js"></script><script src="release-audio-settings.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Chapter 1 · Survival</title><link rel="stylesheet" href="survival-menu.css"><script src="survival-shared.js"></script><script src="menu-audio-silent.js"></script><script src="menu-button-assets.js"></script><script src="menu-button-audio.js"></script><link rel="stylesheet" href="release-comic-lettering.css"><link rel="stylesheet" href="release-options-tools.css"><script src="release-options-tools.js"></script><link rel="stylesheet" href="survival-jessie.css"></head><body><main class="wrap">
+<header><div class="survival-heading"><p class="eyebrow">CHAPTER 01 · SKY ARENA</p><h1>SURVIVAL</h1></div><a class="back" href="index.html" id="survival-back">‹ BACK TO MAIN MENU</a></header>
+<div id="locked-message" hidden><h2>COMPLETE CHAPTER 1 TO UNLOCK</h2><p>Your next challenge awaits after Adventure.</p></div>
+<section id="survival-setup">
+<div class="mode-row" aria-label="Survival experience"><button data-mode="classic" aria-pressed="true"><strong>CLASSIC SURVIVAL</strong></button><button data-mode="custom" aria-pressed="false"><strong>CUSTOM SURVIVAL</strong></button></div>
+<div class="setup-body"><section class="settings-panel"><div class="choice-row survival-operations" role="group" aria-label="Choose your operation"><button data-operation="multiply" aria-pressed="true">MULTIPLY</button><button data-operation="divide" aria-pressed="false">DIVIDE</button><button data-operation="mixed" aria-pressed="false">MIXED</button></div><div class="choice-row"><button data-level="foundation" aria-pressed="true">FOUNDATION</button><button data-level="core" aria-pressed="false">CORE</button></div><p id="level-description">Multiplication tables 2, 3, 4, 5 and 10.</p>
+<section id="custom-settings" hidden><div class="section-title"><h2>ENEMY ROSTER</h2><span>Select enemies to include</span></div><div id="enemy-grid"></div><h2>ENEMY HEALTH</h2><div class="choice-row hp-row"><button data-health="normal" aria-pressed="true">NORMAL</button><button data-health="1" aria-pressed="false">1 HP</button><button data-health="2" aria-pressed="false">2 HP</button><button data-health="3" aria-pressed="false">3 HP</button></div><p>One setting for every selected enemy. Attacks and abilities stay unchanged.</p></section>
+<section id="classic-description"><div class="arena-art"><img src="survival-arena-illustration.png" alt="Sky Arena: a circular stone island above the clouds"><span>THE SKY IS YOUR ARENA</span></div><p>Survive growing waves of all four enemies. Every fifth wave is a milestone. Abilities are ready to earn and use, without repeating the story.</p></section>
+</section><aside class="briefing-panel jessie-deck awaiting-link">
+<section id="enemy-preview-panel" hidden><div id="enemy-preview"></div><h2 id="preview-name"></h2><p id="preview-description"></p></section>
+<section class="jessie-projection" aria-label="Jessie's Survival briefing">
+ <div class="jessie-link"><span><i></i> HELMET LINK</span><span id="jessie-link-state">CONNECTING</span></div>
+ <div class="jessie-message">
+  <div class="jessie-portrait"><div id="survival-jessie-face" data-expression="welcome" role="img" aria-label="Jessie, welcoming"></div><span>JESSIE</span></div>
+  <div class="jessie-copy"><h2 id="jessie-topic">SURVIVAL BRIEFING</h2><p id="jessie-words"></p><span id="jessie-accessible" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></span></div>
+ </div>
+ <div class="jessie-briefing-tools"><span>TACTICAL SUPPORT · SKY ARENA</span><button id="jessie-replay" type="button" title="Replay Jessie's introduction" aria-label="Replay Jessie's introduction">↺ BRIEFING</button></div>
+ <section class="personal-record"><p class="eyebrow"><span class="section-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h10v7a5 5 0 0 1-10 0zM7 5H3v3q0 5 5 5M17 5h4v3q0 5-5 5M12 15v5M7 21h10"/></svg></span> YOUR PERSONAL BEST</p><div><article>HIGHEST WAVE<strong id="record-wave">—</strong></article><article>HIGHEST SCORE<strong id="record-score">—</strong></article></div><p id="record-context">Classic · Foundation</p><details id="record-details" hidden><summary>Record configurations</summary><p id="record-wave-settings"></p><p id="record-score-settings"></p></details></section>
+</section>
+<div class="helmet-projector" aria-hidden="true">
+ <svg class="helmet-beam" viewBox="0 0 600 160" preserveAspectRatio="none"><defs><linearGradient id="beamLight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#45dfff" stop-opacity=".04"/><stop offset="1" stop-color="#72f7ff" stop-opacity=".65"/></linearGradient></defs><path d="M25 0L300 65L575 0Z" fill="url(#beamLight)"/><g fill="none" stroke="#8bfaff"><path d="M25 0L300 65L575 0" opacity=".55"/><path d="M140 0L300 65L450 0M230 0L300 65L365 0" opacity=".2"/></g></svg>
+ <div class="projector-rings"></div><img src="survival-helmet.png" alt=""><div class="helmet-emitter"></div>
+</div>
+<p id="setup-error" role="status"></p><button id="survival-start" class="gold">START SURVIVAL →</button>
+</aside>
+</div>
+</section></main><script src="survival-jessie-sounds.js"></script><script src="survival-jessie-audio.js"></script><script src="survival-jessie.js"></script><script src="survival-menu.js"></script><script src="menu-keyboard.js"></script></body></html>
+
+<link rel="stylesheet" href="release-style.css">
+<script src="release-fullscreen.js"></script>
+
+

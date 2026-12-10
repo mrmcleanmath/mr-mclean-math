@@ -1,0 +1,772 @@
+{
+  "schema": "captain-calculator-audio-mix",
+  "version": 1,
+  "gameBase": "Game_Sound_Test_30",
+  "savedAt": "2026-11-30T20:18:25.599Z",
+  "sounds": {
+    "newIsland": {
+      "gain": 1.1,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "busterStomp": {
+      "gain": 0.9,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "busterTremor": {
+      "gain": 1.4,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "miniChase": {
+      "gain": 1.17,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": true,
+      "approved": false,
+      "notes": ""
+    },
+    "miniExplode": {
+      "gain": 2,
+      "echo": false,
+      "echoAmount": 0.6,
+      "reverb": false,
+      "reverbAmount": 0.42,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "busterDestroyed": {
+      "gain": 0.83,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1.14,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "busterLanding": {
+      "gain": 1.1,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "heroLanding": {
+      "gain": 1.74,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "enemyLanding": {
+      "gain": 1.25,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "enemyOrbHit": {
+      "gain": 1.45,
+      "echo": true,
+      "echoAmount": 0.28,
+      "reverb": false,
+      "reverbAmount": 0.27,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "incomingCall": {
+      "gain": 0.55,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "launch": {
+      "gain": 0.25,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.6,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "speech": {
+      "gain": 0.5,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "heart": {
+      "gain": 1.48,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "lose": {
+      "gain": 0.52,
+      "echo": true,
+      "echoAmount": 0.27,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "confirm": {
+      "gain": 0.65,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "tv": {
+      "gain": 0.55,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "rocket": {
+      "gain": 0.81,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": true,
+      "approved": true,
+      "notes": "remember to adjust the volume for when he arrives. You can keep that like you've already done it. "
+    },
+    "target": {
+      "gain": 0.6,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "powerLaunch": {
+      "gain": 0.5,
+      "echo": true,
+      "echoAmount": 0.52,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "powerHit": {
+      "gain": 0.64,
+      "echo": false,
+      "echoAmount": 0.5,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "fall": {
+      "gain": 0.35,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "islandImpact": {
+      "gain": 0.55,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "voiceJump": {
+      "gain": 0.75,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "superVoice": {
+      "gain": 1,
+      "echo": true,
+      "echoAmount": 0.5,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "superGrunt1": {
+      "gain": 0.8,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "superGrunt3": {
+      "gain": 0.8,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "robotPop": {
+      "gain": 1.8,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "slot": {
+      "gain": 0.7,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": true,
+      "approved": false,
+      "notes": ""
+    },
+    "voiceHurt1": {
+      "gain": 1,
+      "echo": true,
+      "echoAmount": 0.14,
+      "reverb": false,
+      "reverbAmount": 0.49,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "voiceHurt2": {
+      "gain": 0.9,
+      "echo": true,
+      "echoAmount": 0.16,
+      "reverb": false,
+      "reverbAmount": 0.6,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": "Please make this the sound for when the hero gets hit. Randomize it with Hero Hurt Voice - nonfatal"
+    },
+    "superMagic": {
+      "gain": 0.65,
+      "echo": true,
+      "echoAmount": 0.4,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "waveClear": {
+      "gain": 1.2285,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "waveChime": {
+      "gain": 1.38,
+      "echo": true,
+      "echoAmount": 0.19,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "hurtNormal": {
+      "gain": 0.25,
+      "echo": true,
+      "echoAmount": 0.16,
+      "reverb": false,
+      "reverbAmount": 0.14,
+      "rate": 1,
+      "loop": false,
+      "approved": true,
+      "notes": ""
+    },
+    "voiceDouble": {
+      "gain": 0.8,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "approved": false,
+      "notes": ""
+    },
+    "enemyRocket": {
+      "gain": 0.9,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": true,
+      "approved": true,
+      "notes": ""
+    }
+  },
+  "music": {
+    "track": "musicBattle",
+    "musicBattle": 0.52,
+    "musicIntro": 0.42,
+    "loop": true
+  },
+  "processing": {
+    "echoDelaySeconds": 0.18,
+    "echoFeedback": 0.28,
+    "reverb": "seeded-short-room-91357",
+    "reverbDuration": 0.65,
+    "reverbHighpassHz": 250,
+    "masterLimiter": {
+      "threshold": -1,
+      "knee": 3,
+      "ratio": 20,
+      "attack": 0.001,
+      "release": 0.08
+    },
+    "loopCrossfadeSeconds": 0.03
+  },
+  "sources": [
+    {
+      "id": "newIsland",
+      "source": "Island explosion.mp3",
+      "sha256": "2c6e099abb64eb2b8d658baa58f95c468435203ebe728a724c0e575c1243fc37",
+      "replaces": "islandImpact",
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Candidate replacement for the existing island explosion. Compare both before approving."
+    },
+    {
+      "id": "busterStomp",
+      "source": "Block Buster Stomp.mp3",
+      "sha256": "c6fa9ecdd55c3ef6b2934cccdbc64fe7b8b015d0287894d094e239b8ac58d024",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "New sound — staged for review only."
+    },
+    {
+      "id": "busterTremor",
+      "source": "Ground tremor from block buster stomp.mp3",
+      "sha256": "b41d67ddf17ee345fd193fc2bf257a06e75b0a210be4b11f3ef4dc3396e83198",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "New sound — staged for review only."
+    },
+    {
+      "id": "miniChase",
+      "source": "Mini blockbusters running after you.mp3",
+      "sha256": "1f703ff60b5d6732963e0588e8e06533b672006a51acccce4c5d49198cd2bc83",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Loops until stopped, with a short crossfade at the seam. Intended to stop when the chase ends."
+    },
+    {
+      "id": "miniExplode",
+      "source": "mini blockbusters explode.mp3",
+      "sha256": "c091f5dec5e578e00cd465eed22c891fc6bf8bb3e5e3386499b7f667e49f06bf",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "New sound — staged for review only."
+    },
+    {
+      "id": "busterDestroyed",
+      "source": "Block buster destroyed.mp3",
+      "sha256": "d1cce96561699734a68acb931c204d928c44b75bf57bdd804017a21283e4251d",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": 0.58,
+      "bakedNote": "Fitted to the actual 0.58 s destruction. Speeding up also raises pitch; use Original speed to compare. Reverb/echo tails can extend beyond the animation."
+    },
+    {
+      "id": "busterLanding",
+      "source": "Block Buster Landing.mp3",
+      "sha256": "5aa71f0c6a958be198fe44bebacdd0967dcea48f649a21c62992609781063398",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "New sound — staged for review only."
+    },
+    {
+      "id": "heroLanding",
+      "source": "Hero feet landing.mp3",
+      "sha256": "a021f0572c76f6208fb43e30d0478126f959c430cb2f30bb3d284bd4a0db9e2b",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "New sound — staged for review only."
+    },
+    {
+      "id": "enemyLanding",
+      "source": "Enemy robot feet landing.mp3",
+      "sha256": "8774eca27e1f6872b800afe10f435498263665cf7224b5afbeea7f1ffc01501b",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "New sound — staged for review only."
+    },
+    {
+      "id": "enemyOrbHit",
+      "source": "enemy hit by orb.mp3",
+      "sha256": "e01f3e9ced27cea05ee9f51f18e53702f7eefda908c2ec1c5a481c0c7c737491",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "New sound — staged for review only."
+    },
+    {
+      "id": "incomingCall",
+      "source": "Incoming Call.mp3",
+      "sha256": "dbdaa6a9ee7099934989ed059b92c20331cab28b5d24ac3214a3ab08336b6b78",
+      "replaces": null,
+      "trimEnd": 1.2,
+      "fitSeconds": null,
+      "bakedNote": "Trimmed at 1.20 s: one complete ring, with a tiny fade at the edge."
+    },
+    {
+      "id": "launch",
+      "source": "Game_Sound_Test_30:launch",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "speech",
+      "source": "Game_Sound_Test_30:speech",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "heart",
+      "source": "Game_Sound_Test_30:heart",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "lose",
+      "source": "Game_Sound_Test_30:lose",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "confirm",
+      "source": "Game_Sound_Test_30:confirm",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "tv",
+      "source": "Game_Sound_Test_30:tv",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "rocket",
+      "source": "Game_Sound_Test_30:rocket",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Preview at peak thrust. In-game rise and landing fade will be preserved."
+    },
+    {
+      "id": "target",
+      "source": "Game_Sound_Test_30:target",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "powerLaunch",
+      "source": "Game_Sound_Test_30:powerLaunch",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "powerHit",
+      "source": "Game_Sound_Test_30:powerHit",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "fall",
+      "source": "Game_Sound_Test_30:fall",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "islandImpact",
+      "source": "Game_Sound_Test_30:islandImpact",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current version for comparison. The new island explosion is a replacement candidate."
+    },
+    {
+      "id": "voiceJump",
+      "source": "Game_Sound_Test_30:voiceJump",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "superVoice",
+      "source": "Game_Sound_Test_30:superVoice",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Echo, anime effects and the vocal delay are already baked into this approved mix. Extra effects add on top."
+    },
+    {
+      "id": "superGrunt1",
+      "source": "Game_Sound_Test_30:superGrunt1",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "superGrunt3",
+      "source": "Game_Sound_Test_30:superGrunt3",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "robotPop",
+      "source": "Game_Sound_Test_30:robotPop",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "slot",
+      "source": "Game_Sound_Test_30:slot",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Loop preview; normal speed. The in-game trailing fade will be preserved."
+    },
+    {
+      "id": "voiceHurt1",
+      "source": "Game_Sound_Test_30:voiceHurt1",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "voiceHurt2",
+      "source": "Game_Sound_Test_30:voiceHurt2",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "superMagic",
+      "source": "Game_Sound_Test_30:superMagic",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "waveClear",
+      "source": "Game_Sound_Test_30:waveClear",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "The approved 10 ms double track and echo are already baked in."
+    },
+    {
+      "id": "waveChime",
+      "source": "Game_Sound_Test_30:waveChime",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Current game clip."
+    },
+    {
+      "id": "hurtNormal",
+      "source": "Game_Sound_Test_30:hurtNormal",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Starts with the current game’s subtle room reverb."
+    },
+    {
+      "id": "voiceDouble",
+      "source": "Game_Sound_Test_30:voiceDouble",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Original approved full phrase, before the later echo experiments."
+    },
+    {
+      "id": "enemyRocket",
+      "source": "Game_Sound_Test_30:rocket",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Separate level from the hero rockets. Preview at full thrust."
+    }
+  ],
+  "instruction": "Apply only approved sounds; unapproved entries remain pending. Preserve separate PC and phone layouts. Slider gains are absolute linear multipliers, not extra multipliers on existing game levels."
+}

@@ -1,0 +1,4 @@
+RC20 artwork — built-in image_gen
+Reference portraits: jasper-dialogue-expressions.png and survival-jessie-expressions.png from approved RC19.
+Output: dialogue-curious-enthusiastic.png, two equal square cells, Jasper on the left and Jessie on the right.
+Prompt: Create a two-cell dialogue expression sheet on dark navy. Preserve Jasper's approved medium-brown complexion, red/white helmet with both antenna ears, round red cheek marks, cartoon rendering and costume. Give him a puzzled, curious expression with gently asymmetric raised eyebrows, inquisitive eyes, slight head tilt and slightly open mouth. Preserve Jessie's approved purple ponytail, gold band, C-logo headset and red/white/navy uniform in the same anime style. Give her an enthusiastic open smile with both eyes happily closed in curved squints. Shoulder-up portraits, no labels, no border, no clipping. Match the reference identities and their separate established rendering styles.

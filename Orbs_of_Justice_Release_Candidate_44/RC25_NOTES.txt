@@ -1,0 +1,16 @@
+RC25 — Wave 4 Block Buster entrance
+
+Works on a copy of RC24. First Adventure Block Buster only:
+- Jasper turns toward the actual landing position using his existing planted-foot stance.
+- The camera orbits behind him before the fall. He looks up after the turn.
+- About 2.4 seconds of preparation precede the drop; the descent lasts .95 seconds instead of .52 seconds.
+- His head follows Block Buster downward.
+- After touchdown the camera eases past Jasper's shoulder into the closer boss introduction view, preserving the original two steps and title.
+- The wave banner clears before the drop. The existing Jessie conversation pauses the introduction, and normal camera/play return afterward.
+- Boss framing leaves the left side free for the unchanged message, including phone landscape. Reduced-motion mode retains its stationary-camera behavior.
+
+All dialogue, approved skin tones/artwork, controls, sounds, combat values, first boss's 3 HP/ten-table problem, delayed companions, later entrances and Survival rules remain unchanged.
+
+Validation: PC and phone browser-emulation navigation and staged entrance checks, screenshots of turn/look-up/drop/landing/steps/title/message, actual warning pause and return. Center and opposite-rim hero positions tested for correct turn direction and boss/message clearance. Hero's gameplay position is never moved. Other enemies' entrance clocks remain unchanged. No JavaScript errors observed. Physical device testing not performed.
+
+Extract the complete ZIP and open play.html.

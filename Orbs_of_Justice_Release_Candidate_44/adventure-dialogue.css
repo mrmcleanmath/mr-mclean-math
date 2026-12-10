@@ -1,0 +1,54 @@
+/* Side notifications only. The two ability helmet calls are untouched. */
+:is(#heldJessie,#busterJessieBrief).adventure-conversation{left:16px;top:160px;width:min(480px,42vw)}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .commandBody{height:262px;min-height:262px}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .commandPortrait{width:112px;align-items:center}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .adventure-face{display:block;width:100%;aspect-ratio:1;background-repeat:no-repeat;flex-shrink:0}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .commandPortrait:after{content:attr(data-speaker)}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .commandSpeech{min-width:0;padding:14px;gap:8px;position:relative}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .busterJessieTitle{font-size:23px;letter-spacing:.03em}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .busterJessieText{font-size:20px;line-height:1.2!important;height:145px;min-height:145px;width:100%;overflow:auto}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .busterJessieTag{font-size:9px;color:#b8f5ff}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .dialogue-actions{position:absolute;bottom:12px;left:14px;right:14px;display:flex;justify-content:space-between;gap:8px}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .dialogue-actions button{margin:0;min-height:34px;padding:6px 10px;font-size:12px;white-space:nowrap}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation button:focus-visible{outline:3px solid #ffe27d;outline-offset:3px}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation[data-speaker="jasper"] .busterJessieTitle{color:#ffe49d}
+@media(max-height:540px){
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation{left:12px;top:100px;width:min(430px,49vw)}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .commandBody{height:228px;min-height:228px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .commandPortrait{width:88px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .commandSpeech{padding:9px 10px;gap:5px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .busterJessieTitle{font-size:19px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .busterJessieText{font-size:17px;height:135px;min-height:135px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .busterJessieTag{font-size:8px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .dialogue-actions{left:10px;right:10px;bottom:8px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .dialogue-actions button{min-height:30px;font-size:11px;padding:5px 8px}
+}
+@media(max-width:700px) and (max-height:540px){
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation{width:53vw;top:92px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .commandPortrait{width:72px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .busterJessieText{font-size:15px}
+}
+@media(max-height:360px){
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation{top:78px;width:56vw}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .commandBody{height:202px;min-height:202px}
+ :is(#heldJessie,#busterJessieBrief).adventure-conversation .busterJessieText{font-size:14px;height:110px;min-height:110px}
+}
+
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .commandBody{height:auto;min-height:0}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .commandSpeech{display:flex;flex-direction:column}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .busterJessieText{height:auto;min-height:0;min-block-size:3.6em;margin:0;overflow:visible}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .dialogue-actions{position:static;margin-top:8px;flex-shrink:0;align-self:stretch}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .commandPortrait{min-height:164px}
+@media(max-height:540px){:is(#heldJessie,#busterJessieBrief).adventure-conversation .commandPortrait{min-height:140px}}
+
+/* Override the original warning's narrow phone layout only during this shared conversation. */
+#busterJessieBrief.adventure-conversation .commandBody{display:flex}
+#busterJessieBrief.adventure-conversation .commandSpeech{flex:1;min-width:0}
+#busterJessieBrief.adventure-conversation .commandPortrait:after{content:attr(data-speaker)}
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .dialogue-actions button{background:#b5f8ff;color:#07324f;border:1px solid #83eaff;border-radius:6px;font-weight:900}
+
+/* RC22: portrait background, scanlines, divider and name-strip colors inherit the original game .commandPortrait rules exactly. No speaker-specific palette overrides. */
+
+.adventure-conversation .dialogue-actions{gap:8px;display:flex;flex-wrap:wrap}.adventure-conversation .dialogue-actions .dialogue-back:disabled{opacity:.4;cursor:default}
+
+:is(#heldJessie,#busterJessieBrief).adventure-conversation .dialogue-actions button:focus{outline:3px solid #ffe27d;outline-offset:3px}

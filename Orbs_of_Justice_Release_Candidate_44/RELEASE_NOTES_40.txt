@@ -1,0 +1,17 @@
+RC40 — More enemies, overlapping arrivals, natural stepping turns
+
+Open play.html for the full game. Waves_Tester.html offers direct wave previews.
+The original RC39 is unchanged. No extraction is needed; keep the game folder together.
+
+57 enemies:
+Wave 1: 9 Pow (2 / 3 / 4).
+Wave 2: 6 Pow + 6 Bang Bang (3 / 4 / 5).
+Wave 3: 6 Pow + 5 Bang Bang + 4 KABOOM (4 / 5 / 6).
+Wave 4: 6 Pow + 5 Bang Bang + 2 KABOOM + 3 Block Busters (1 / 4 / 5 / 6).
+Wave 5: 5 Block Busters (Block Party).
+
+Replacements enter while surviving enemies are still fighting. Normal combat builds up to four active enemies, with closely staggered arrivals when several slots open. The first Wave 4 Block Buster remains alone, with its approved faster stomps and dialogue. Later Wave 4 has only one Block Buster at a time. Block Party remains five 2-HP enemies.
+
+Jasper now uses the established alternating-foot stepping motion during Block Party. He no longer turns his torso over feet fixed in their original positions. Camera turns, dialogue, enemy entrances and the ending are retained.
+
+Checked: automated all-57 progression into the ending; new enemy joining two surviving enemies; desktop and landscape-phone browser turn sampling, including foot lift, movement, and alignment at all five stops. Hardware performance testing is still a separate next phase. Playthrough duration is not yet measured.

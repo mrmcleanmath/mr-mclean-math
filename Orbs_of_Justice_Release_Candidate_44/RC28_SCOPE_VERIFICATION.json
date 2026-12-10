@@ -1,0 +1,10 @@
+{
+  "changed": [
+    "AGENTS.md",
+    "START_HERE.txt",
+    "story\\data.js",
+    "story\\reader.css",
+    "story\\reader.js"
+  ],
+  "scope": "Comic data and reader only, plus documentation. All artwork, gameplay, controls and audio unchanged."
+}

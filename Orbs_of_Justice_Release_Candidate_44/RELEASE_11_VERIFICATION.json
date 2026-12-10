@@ -1,0 +1,16 @@
+{
+  "basedOn": "Approved Release Candidate 10",
+  "checks": {
+    "practice": "PASS desktop and phone browser emulation: Circle Finish with simulated standard controller; Major march returns at debrief, continues through View Results and setup without restarting; replay switches to journey; untimed and timed start timings preserved",
+    "multiThrow": "PASS desktop and phone: final arena pitch uses exact Super Orb pose at 1.25x speed; final orb flight 0.864s instead of 1.08s; first throw unchanged; repaired focus hero and blue effects byte-identical; both pixel transitions preserved",
+    "audio": "PASS desktop and phone: all clips decode; digitize + entry magic have identical scheduled start; cancellation and timeout acid6; Practice feedback at answer lock/Super submit; ordinary wrong feedback at impact only; correct impact unchanged; charge pair once on Submit, aura fades after sequence",
+    "survival": "PASS desktop and phone: existing score exceeded triggers one cue; music ducks to 18% and restores; game-over report waits until lose playback finishes plus 1.5s",
+    "defeatDelayMeasuredMs": {
+      "desktop": 1523.8999999985099,
+      "phone": 1535
+    },
+    "navigation": "PASS local play.html → Home → Practice → Home → Adventure, desktop, touchscreen Windows, Android landscape emulation; fullscreen and device routing preserved",
+    "scope": "Only requested behavior changed; source clips unchanged; existing assets and focus hero renderer unchanged"
+  },
+  "limits": "Automated browser emulation and simulated controller input, not a physical phone/PS4 controller or a subjective speaker/headphone listening test."
+}

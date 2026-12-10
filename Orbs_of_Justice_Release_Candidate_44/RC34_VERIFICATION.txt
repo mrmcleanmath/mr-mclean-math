@@ -1,0 +1,6 @@
+RC34 — matching jetpack and wing outlines
+Copied RC33. Only chapter-finale.js and handoff documentation changed.
+Uses the same outline shader color and .0085 world-space width as Jasper. A smooth outline-only hull and stencil mask keep the fins outlined at every angle without drawing internal seams. Original colored geometry, normals, materials, fitted pack housing, face, camera, animation and timing remain unchanged.
+Desktop 1280x720 and phone landscape emulation 844x390: ending preview, controller/touch Close, side/rear/aerial/flight/freeze/report screenshots, both replay paths, no save changes, no JavaScript or WebGL errors. Inspected wing silhouettes and clean helmet close-up. Home -> Practice -> Home -> Adventure and real ending flow also passed. Final wing-only outline-normal correction was followed by both full preview checks.
+Phone tests are browser emulation, not physical hardware.
+Evidence: work/rc34-qa. Open Ending_Tester.html directly.

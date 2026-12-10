@@ -1,0 +1,5 @@
+RC24 — Fresh text at expression changes
+
+Next still changes the expression at both split lines. The earlier words now clear and only the new segment types. Approved skin-tone portraits and all other artwork, styling, timing, controls and gameplay are unchanged.
+Extract the complete ZIP and open play.html.
+Validation: PC keyboard and landscape phone browser touch checks passed for both lines. Next changes the expression and replaces earlier words with fresh text. Original palette, image files, line counters and stable layout preserved. Home/Practice/home/Adventure navigation passed with no JavaScript errors. Artwork and other game files verified unchanged by hashes. Browser emulation, not physical phone testing.

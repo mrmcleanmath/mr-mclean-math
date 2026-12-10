@@ -1,0 +1,227 @@
+{
+  "schema": "captain-calculator-audio-mix",
+  "version": 1,
+  "gameBase": "Game_Sound_Test_37",
+  "studio": "Final Arena Sounds — 02",
+  "savedAt": "2026-12-01T00:22:46.418Z",
+  "sounds": {
+    "miniChase": {
+      "gain": 1.75,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": true,
+      "trimFraction": 1,
+      "double": false,
+      "doubleMs": 10,
+      "doubleGain": 0.65,
+      "approved": true,
+      "notes": "Let this play until they explode"
+    },
+    "transmission": {
+      "gain": 1.29,
+      "echo": true,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "trimFraction": 1,
+      "double": false,
+      "doubleMs": 10,
+      "doubleGain": 0.65,
+      "approved": false,
+      "notes": "I've changed my mind about this sound. I have a better sound I will give you soon."
+    },
+    "message2": {
+      "gain": 1.3,
+      "echo": false,
+      "echoAmount": 0.22,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "trimFraction": 1,
+      "double": false,
+      "doubleMs": 10,
+      "doubleGain": 0.65,
+      "approved": false,
+      "notes": ""
+    },
+    "message1": {
+      "gain": 2.5,
+      "echo": false,
+      "echoAmount": 0.16,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "trimFraction": 1,
+      "double": false,
+      "doubleMs": 10,
+      "doubleGain": 0.65,
+      "approved": true,
+      "notes": "this is to be played as text is being typed by Jessie or any other person in this game. It is brief, so make sure you lip it at the exact time it ends so it doesnt sound like it's start over. It needs to play for as long as the text is being typed, and then stop."
+    },
+    "healthNew": {
+      "gain": 1.18,
+      "echo": true,
+      "echoAmount": 0.35,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "trimFraction": 1,
+      "double": false,
+      "doubleMs": 10,
+      "doubleGain": 0.65,
+      "approved": true,
+      "notes": ""
+    },
+    "robotExplosionNew": {
+      "gain": 0.88,
+      "echo": true,
+      "echoAmount": 0.31,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "trimFraction": 0.55,
+      "double": false,
+      "doubleMs": 10,
+      "doubleGain": 0.65,
+      "approved": true,
+      "notes": ""
+    },
+    "superVoiceNew": {
+      "gain": 1,
+      "echo": true,
+      "echoAmount": 0.31,
+      "reverb": true,
+      "reverbAmount": 0.13,
+      "rate": 1,
+      "loop": false,
+      "trimFraction": 1,
+      "double": true,
+      "doubleMs": 12,
+      "doubleGain": 0.65,
+      "approved": true,
+      "notes": "YES! REPLACE THE OLD WITH THIS ONE!!!"
+    },
+    "speech": {
+      "gain": 2.5,
+      "echo": false,
+      "echoAmount": 0.14,
+      "reverb": false,
+      "reverbAmount": 0.12,
+      "rate": 1,
+      "loop": false,
+      "trimFraction": 1,
+      "double": false,
+      "doubleMs": 10,
+      "doubleGain": 0.65,
+      "approved": true,
+      "notes": ""
+    }
+  },
+  "music": {
+    "track": "musicBattle",
+    "musicBattle": 0.52,
+    "musicIntro": 0.42,
+    "loop": true
+  },
+  "processing": {
+    "echoDelaySeconds": 0.18,
+    "echoFeedback": 0.28,
+    "reverb": "seeded-short-room-91357",
+    "reverbDuration": 0.65,
+    "reverbHighpassHz": 250,
+    "masterLimiter": {
+      "threshold": -1,
+      "knee": 3,
+      "ratio": 20,
+      "attack": 0.001,
+      "release": 0.08
+    },
+    "loopCrossfadeSeconds": 0.03,
+    "trimFadeSeconds": 0.02,
+    "voiceDouble": "one additional identical layer; offset in doubleMs; linear gain in doubleGain; applied before echo/reverb"
+  },
+  "sources": [
+    {
+      "id": "miniChase",
+      "source": "mini block busters chasing you.m4a",
+      "sha256": "f62752f67b76ed2b217e9947006dc47e3fda0ee0226b3dc5ae86ad244364ba82",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Loops until stopped. Adjust the chase sound against the music."
+    },
+    {
+      "id": "transmission",
+      "source": "Triangular transmission Display.mp3",
+      "sha256": "a4ac7c0d32b12928eb100c38ecb0adaf296c4f2bc2eea7c73c850321421654c2",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Original supplied recording — for review only."
+    },
+    {
+      "id": "message2",
+      "source": "Message Display 2.mp3",
+      "sha256": "c160df877899ab1ccf9b19c0a16c65f13e56f4aed0cbf2fbb62f2a7c18c2d81d",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Original supplied recording — for review only."
+    },
+    {
+      "id": "message1",
+      "source": "Message Display 1.mp3",
+      "sha256": "07fe92fcc28629ec7af4e5f28c5d2ca1542e2a808efd226ed2b228635d4f413c",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Original supplied recording — for review only."
+    },
+    {
+      "id": "healthNew",
+      "source": "Health.mp3",
+      "sha256": "214729ebb65daa981efcccbcd85f5c6ee8825396a7b08e350b0c9c2c1b034f34",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Original supplied recording — for review only."
+    },
+    {
+      "id": "robotExplosionNew",
+      "source": "Enemy explosion (non island).mp3",
+      "sha256": "2c6e099abb64eb2b8d658baa58f95c468435203ebe728a724c0e575c1243fc37",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Length trims the end, with a short fade. It does not speed up the explosion. Replay after changing length; echo/reverb can add a tail."
+    },
+    {
+      "id": "superVoiceNew",
+      "source": "New Super Orb Attack Vocals.m4a",
+      "sha256": "dba5010a7e8a07c77d1d5c52bd0c1a79560066c7a9564580e28f008690fe5c46",
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "Try Voice doubling: a second copy delayed by a few milliseconds. Offset and second-layer volume are adjustable live."
+    },
+    {
+      "id": "speech",
+      "source": "Game_Sound_Test_37:speech",
+      "sha256": null,
+      "replaces": null,
+      "trimEnd": null,
+      "fitSeconds": null,
+      "bakedNote": "The current speech-bubble sound played when Next opens Jessie’s next line. Starts at its current game volume."
+    }
+  ],
+  "instruction": "Apply only approved sounds; unapproved entries remain pending. Preserve separate PC and phone layouts. Slider gains are absolute linear multipliers, not extra multipliers on existing game levels."
+}

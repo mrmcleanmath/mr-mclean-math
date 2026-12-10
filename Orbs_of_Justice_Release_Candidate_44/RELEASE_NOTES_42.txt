@@ -1,0 +1,1 @@
+RC42: Page 16 panels 1 and 3 recreated. Panel 2, all dialogue, other pages and gameplay unchanged. Bottom comic controls: Back, Next, Skip Page. Auto moved to top beside Skip Story. Open play.html.

@@ -1,0 +1,73 @@
+
+#session-report{position:fixed!important;inset:0!important;z-index:100000!important;padding:24px!important;background:rgba(2,10,23,.9)!important;backdrop-filter:blur(9px);display:grid;place-items:center;color:#e9faff}
+#session-report[hidden]{display:none!important}
+#session-report>div{width:min(920px,96vw)!important;max-width:920px!important;max-height:92dvh!important;overflow:auto!important;box-sizing:border-box;padding:28px!important;border:2px solid #72d9f1!important;border-radius:22px!important;background:radial-gradient(ellipse at top right,#253a66,transparent 65%),repeating-linear-gradient(0deg,transparent 0 3px,#74cfff05 3px 4px),linear-gradient(135deg,#102d43,#0b142b 70%)!important;box-shadow:0 0 0 5px #17364b,inset 0 0 0 7px #ffffff05,0 20px 60px #000b!important;font-family:Arial,sans-serif}
+.report-head{display:flex;align-items:center;justify-content:space-between;gap:22px;border-bottom:1px solid #6cd6f64a;padding-bottom:20px}
+.report-kicker{color:#7cdef4;font-size:11px;font-weight:900;letter-spacing:3px;margin-bottom:8px}
+#session-report #session-title{font-size:clamp(22px,3.2vw,38px)!important;line-height:1.1;margin:0!important;color:#e8fbff;text-transform:uppercase;letter-spacing:1px;text-shadow:0 0 20px #50bcf566}
+.report-mode{color:#b2cddd;font-size:13px;margin-top:10px}
+.report-score{flex:0 0 190px;text-align:center;border:1px solid #73e7f2;border-radius:12px;background:#051222b3;padding:12px}
+.report-score small,.report-stat small{display:block;color:#a5cad9;font-size:10px;letter-spacing:1.5px;font-weight:bold;text-transform:uppercase}
+.report-score strong{display:block;color:#92f1ff;font-size:60px;line-height:1.1;font-weight:900;font-variant-numeric:tabular-nums;text-shadow:0 0 22px #47dbf9a0}
+.report-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.report-stat{border:1px solid #5cabc4;border-bottom:3px solid #58c5df;border-radius:10px;background:#0613229c;padding:14px;text-align:center}
+.report-stat:nth-child(2){border-color:#9c86e5}.report-stat:nth-child(4){border-color:#e5b54c}
+.report-stat strong{display:block;font-size:26px;margin-top:8px;color:#fff;font-variant-numeric:tabular-nums}
+.report-vault{border:1px solid #4b919b;border-radius:12px;padding:16px;background:linear-gradient(110deg,#12393988,#051722);margin-bottom:16px}
+.report-vault-title{display:flex;justify-content:space-between;color:#bcf7ec;font-size:11px;font-weight:900;letter-spacing:2px}
+.report-orbs{display:flex;gap:12px;align-items:center;min-height:80px;overflow-x:auto;padding:14px 4px 4px}
+.report-orb{flex:0 0 58px;height:58px;border-radius:50%;position:relative;display:grid;place-items:center;background:radial-gradient(circle at 30% 22%,#a8ffff,#08798b 9%,#073349 35%,#020f22 70%);border:1px solid #88efff;box-shadow:inset -3px -3px 10px #3ed9ee66,0 0 18px #43c4ec33;color:#d5fdff;font:bold 18px monospace;text-shadow:0 0 6px #9fffff}
+.report-orb:before{content:'';position:absolute;inset:2px 15px;border:1px solid #65d6ed88;border-radius:50%}.report-orb:after{content:'';position:absolute;inset:18px -2px;border:1px solid #65d6ed88;border-radius:50%;transform:rotate(-20deg)}
+.report-extra{color:#aff2ff;font-weight:bold;white-space:nowrap}.report-empty{color:#acc4d1;font-size:14px}
+#session-report #session-summary{font-size:13px!important;line-height:1.5;color:#b9d3df;margin:12px 0!important}
+#session-report #practice-review{font-size:13px;color:#c5d9e4;border-left:3px solid #e7be64;padding-left:12px;max-height:90px!important}
+#session-report #fair-result-rules{font-size:12px;color:#a9c5d3}
+.report-actions{display:flex;justify-content:center;gap:14px;margin-top:20px}
+#session-report .report-actions button,#session-report .report-actions a{margin:0!important;padding:13px 24px!important;min-height:44px;box-sizing:border-box;border-radius:10px!important;border:1px solid #ffe9a0!important;background:linear-gradient(#fff098,#f5bd39)!important;box-shadow:0 4px 0 #8a561a!important;color:#30250d!important;font-size:15px!important;font-weight:900;text-decoration:none;text-transform:uppercase;cursor:pointer}
+#session-report .report-actions a{background:linear-gradient(#28566e,#102a40)!important;border-color:#70bcd7!important;color:#e2f8ff!important;box-shadow:0 4px 0 #061425!important}
+#session-report .report-actions :focus-visible,#session-report .report-actions .keyboard-choice{outline:3px solid #fff5a8!important;outline-offset:4px}
+@media(max-height:550px){#session-report{padding:12px!important}.phone-practice #session-report>div,#session-report>div{max-width:940px!important;width:96vw!important;max-height:94dvh!important;padding:18px!important}.report-head{padding-bottom:10px}.report-score{flex-basis:145px;padding:7px}.report-score strong{font-size:40px}.report-stats{margin:12px 0;gap:8px}.report-stat{padding:8px}.report-stat strong{font-size:22px;margin-top:4px}.report-vault{padding:10px;margin-bottom:8px}.report-orbs{min-height:48px;padding-top:8px}.report-orb{flex-basis:42px;height:42px;font-size:14px}.report-actions{margin-top:12px}#session-report #session-title{font-size:25px!important}#session-report #session-summary{margin:7px 0!important}.report-mode{margin-top:6px}}
+@media(prefers-reduced-motion:reduce){#session-report *{animation:none!important}}
+
+@media(max-height:550px){
+#session-report>div{display:grid!important;grid-template-columns:1fr 1fr;gap:10px;padding:14px 18px!important}
+.report-head{grid-column:1/-1}.report-stats{grid-template-columns:repeat(2,1fr);margin:0;gap:7px}.report-stat{padding:6px}.report-stat strong{font-size:20px;margin-top:3px}
+.report-vault{margin:0;display:flex;flex-direction:column;justify-content:center}.report-orbs{flex-wrap:wrap;overflow:visible;gap:7px}.report-orb{flex-basis:36px;height:36px;font-size:12px}
+#session-report #session-summary{display:none}
+#session-report #practice-review,#session-report #fair-result-rules{grid-column:1/-1;margin:0;max-height:38px!important;overflow:auto;font-size:11px}
+.report-actions{grid-column:1/-1;margin-top:0}
+#session-report .report-actions button,#session-report .report-actions a{padding:10px 18px!important;font-size:13px!important}
+}
+
+/* Refined inspection report: warm contrast and clear hierarchy. */
+#session-report .report-kicker,#session-report #session-summary{display:none!important}
+#session-report #session-title{font-size:clamp(26px,3vw,40px)!important;font-weight:950;letter-spacing:1.4px;color:#eaffff;text-shadow:0 2px 0 #216380,0 0 22px #65dfff66;line-height:1.12;animation:inspection-title-arrive .5s ease-out both}
+@keyframes inspection-title-arrive{from{opacity:0;transform:translateY(5px) scale(.97);filter:brightness(1.6)}to{opacity:1;transform:none;filter:brightness(1)}}
+#session-report .report-score.is-accuracy strong{color:#ffe38a;text-shadow:0 0 20px #f7bc3b70}
+#session-report .report-score.is-accuracy{border-color:#eac76a;background:linear-gradient(135deg,#352a23,#151723)}
+#session-report .report-stat.is-accuracy strong{color:#ffe38a;text-shadow:0 0 12px #eab53a50}
+#session-report .report-stat small,#session-report .report-score small{color:#fff;font-size:12px;font-weight:900;letter-spacing:1.2px;line-height:1.3}
+#session-report .report-vault{border-color:#9b86c3;background:radial-gradient(ellipse at 50% 100%,#51436d,#27223f 72%);box-shadow:inset 0 1px 0 #ffffff18}
+#session-report .report-vault-title{color:#fff}
+#session-report .report-orb{box-shadow:inset -3px -3px 10px #3ed9ee66,0 0 16px #76eaff55,0 4px 8px #0008}
+@media(max-height:550px){
+#session-report #session-title{font-size:clamp(20px,2.9vw,29px)!important}
+#session-report .report-stat small,#session-report .report-score small{font-size:11px;letter-spacing:.8px}
+}
+@media(prefers-reduced-motion:reduce){#session-report #session-title{animation:none}}
+
+/* Arcade title: shadow outline avoids mobile text-stroke seams. */
+#session-report>div{
+ border-color:#ffe18b!important;
+ box-shadow:0 0 0 4px #79501f,inset 0 0 0 5px #e8b94c20,0 0 24px #f0bd4030,0 20px 60px #000b!important
+}
+#session-report #session-title{
+ font-family:"Arial Black","Arial",sans-serif!important;
+ font-weight:900!important;font-style:italic;letter-spacing:1.2px;
+ color:#fff0b2!important;
+ text-shadow:-1px -1px 0 #713d18,0 -1px 0 #713d18,1px -1px 0 #713d18,
+ -1px 0 0 #713d18,1px 0 0 #713d18,-1px 1px 0 #713d18,0 1px 0 #713d18,1px 1px 0 #713d18,
+ -2px -2px 0 #ffda76,2px -2px 0 #ffda76,-2px 2px 0 #ffda76,2px 2px 0 #ffda76,
+ 0 4px 0 #9b531f,2px 6px 0 #050d20,0 0 20px #e9a94730!important;
+ padding:3px 5px 6px 0;
+}

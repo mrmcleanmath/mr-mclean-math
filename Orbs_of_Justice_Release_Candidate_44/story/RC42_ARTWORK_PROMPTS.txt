@@ -1,0 +1,7 @@
+Built-in image_gen used. Reference: story/armor-proportions.png.
+
+Panel 1 — Single portrait anime panel, 8:9, no borders, text or speech bubbles. Recreate armor presentation from behind: much taller General on left and child Jasper on right, both admiring red-white suit and proportionate open-face helmet in illuminated glass case in blue/gold base. Preserve exact costumes, rich brown complexions, General silver wavy hair, Jasper compact dark curls, bold black anime linework and cel shading. Crop foreground figures around waist, keep case visible. Helmet: white shell, red hexagon, slim red-white antenna ears, black empty opening, no visor.
+
+Panel 3 — Single portrait anime panel, 8:9, no text or borders. Taller General presents same open-face helmet, looking clearly DOWN at Jasper with warm proud smile. Short child Jasper in red-white armor, bareheaded dark curls, tilts face and eyes toward helmet with delighted awed smile. Natural hands supporting helmet at child's chest height. Keep adult/child height difference, rich brown complexions, detailed silver General hair/moustache, navy gold coat blue sash. No cheek patches before helmet on, no blue helmet jewel or visor. Match reference anime style and faces.
+
+Saved assets: armor-display-rear.png and helmet-presentation-proud.png. Only page16 panels1 and3 replaced; panel2 unchanged.

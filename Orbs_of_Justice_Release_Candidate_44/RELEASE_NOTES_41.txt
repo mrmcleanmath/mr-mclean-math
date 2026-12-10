@@ -1,0 +1,8 @@
+RC41 — Adventure battle intensity
+Choose Adventure, maths operation, Foundation/Core, then battle intensity. Moderate is selected by default.
+Light: 4 / 6 / 8 / 8 / 5 enemies (31 total); regular groups capped at two; replacement delay 1.6 seconds.
+Moderate: 6 / 9 / 10 / 12 / 5 (42 total); regular groups capped at three; replacement delay 0.8 seconds.
+Aggressive: exact RC40 configuration, 9 / 12 / 15 / 16 / 5 (57 total), original caps and timing.
+All retain the solo introductory Block Buster, its faster stomp, the five-enemy Block Party and approved story/ending.
+Survival and Practice rules are unchanged.
+Open play.html; keep the folder together. Waves_Tester.html provides previews for all three settings.

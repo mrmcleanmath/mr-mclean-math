@@ -1,0 +1,11 @@
+{
+  "touchScroll": 236,
+  "normalHandoff": {
+    "active": false,
+    "phase": "landing",
+    "seen": true,
+    "glError": 0
+  },
+  "skip": true,
+  "exceptions": []
+}

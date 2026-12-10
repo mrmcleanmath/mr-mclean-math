@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "source": "Release Candidate 25",
+  "checks": [
+    "Desktop 1280x720 and phone landscape 844x390 browser emulation",
+    "Home to Practice to home to Adventure navigation",
+    "Exact page14 dialogue and updated auditorium banner",
+    "Farewell images visually inspected in both layouts",
+    "Both narrator captions visible without scrolling on farewell page",
+    "Next reveals parents panel without changing page size",
+    "Back navigation returns to farewell page",
+    "Armor follows farewell; subsequent page order preserved",
+    "Final comic transition reaches playable arena",
+    "No JavaScript exceptions",
+    "All gameplay files byte-identical to RC25"
+  ],
+  "limits": "Browser emulation; not tested on a physical phone."
+}

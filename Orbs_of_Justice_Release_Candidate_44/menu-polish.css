@@ -1,0 +1,61 @@
+.art{clip-path:polygon(0 0,100% 0,100% 100%,44% 100%,44% 30%,0 30%)}
+#selection-status{display:none}
+.menu-panel{position:absolute;left:2.2%;top:53%;width:40%;height:39%;padding:2%;display:flex;flex-direction:column;background:linear-gradient(150deg,#102e48f2,#031022f5 70%);border:2px solid #76edff;border-radius:18px 5px 18px 5px;box-shadow:inset 0 1px 2px #fff9,inset 0 0 20px #13c8ff19,0 0 18px #00c7ff38}
+.menu-panel header{display:flex;align-items:center;justify-content:space-between;margin-bottom:3%;height:15%}.menu-panel h1{font:900 italic clamp(14px,2.1vw,34px)/1 system-ui;letter-spacing:.06em;margin:0;text-shadow:0 0 12px #21d8ff99}
+#change-operation{background:none;border:0;color:#aeefff;font-size:clamp(8px,.8vw,14px);padding:4px}
+.menu-choices{display:flex;gap:3%;height:33%;flex-shrink:0}.menu-choices[hidden],#change-operation[hidden]{display:none}
+.menu-choices button{position:static!important;width:auto!important;height:auto!important;flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:5%;flex-direction:column;border:1px solid #77aad8;border-radius:10px;background:linear-gradient(160deg,#29476c,#0d1c39 65%,#142e46);box-shadow:inset 0 2px 1px #daf6ff55,0 3px 0 #020912;color:#e8fbff;font-size:clamp(10px,1.35vw,23px);font-weight:850}
+.menu-choices strong{font-size:1.4em;line-height:1}.menu-choices button[aria-pressed=true]{border-color:#bcffff;background:linear-gradient(150deg,#117db6,#083151);box-shadow:inset 0 1px 4px #d9ffff88,0 0 10px #00c9ff88}.menu-choices button:hover{filter:brightness(1.15)}
+#level-description{font-size:clamp(8px,.85vw,14px);line-height:1.25;min-height:2.5em;margin:3% 0 2%;color:#ceeaff;text-align:center}
+.menu-launch{display:flex;gap:5%;flex:1;min-height:0}.menu-launch button{position:relative;flex:1;min-width:0;border:2px solid #fff1a3;border-radius:10px 3px 10px 3px;color:#251506;background:linear-gradient(165deg,#fffbc0 0%,#ffe858 15%,#ffc729 48%,#f5a900 51%,#ffdc45 91%,#b96504 100%);font:950 italic clamp(12px,1.7vw,28px)/1 system-ui;letter-spacing:-.02em;box-shadow:inset 0 2px 0 #fff,0 3px 0 #aa5805;transition:filter .3s,box-shadow .3s}
+.menu-launch button:hover:not(:disabled),.menu-launch button:focus-visible{filter:brightness(1.13);box-shadow:inset 0 2px 0 #fff,0 3px 0 #aa5805,0 0 18px #ffd449b0}.menu-launch button:disabled{filter:saturate(.45);opacity:.65;cursor:default}
+@media(max-height:500px){.menu-panel{border-radius:10px 3px 10px 3px;padding:1.5%}.menu-launch button{border-width:1px}.menu-choices button{border-radius:6px}}
+
+#menu-back{background:none;border:1px solid #4f9dbc;border-radius:6px;padding:5px 10px;color:#c5f5ff;font-weight:700;font-size:clamp(9px,1vw,15px)}#menu-back[hidden],.menu-launch button[hidden]{display:none}.home-choice{top:67%;height:25%}.home-choice header{height:25%;margin-bottom:8%}.home-choice h1{font-size:clamp(12px,1.6vw,26px)}.home-choice #level-description{display:none}.home-choice .menu-launch{max-height:50%}.menu-panel:not(.home-choice) #change-operation{display:none}#training:disabled{opacity:1;filter:none}
+
+
+/* Gold menu restored; existing layout and input behavior retained. */
+.frame button:focus-visible,.frame .keyboard-choice{outline:3px solid #68eaff!important;outline-offset:4px!important;box-shadow:0 0 16px #40dbff88!important}
+
+/* Reference composition: artwork and its live orb share the same transform. */
+.frame .art,.frame #orb-animation{inset:auto;left:14%;top:12%;width:85%;height:85%}
+.frame .art{clip-path:inset(0 0 0 44%)}
+.frame .game-title-logo,.frame #title-orb-rings{left:2.5%;top:9%;width:48%}
+.frame .menu-panel{left:7%;top:52%;width:39%;height:40%;padding:1.2%;background:none;border:0;border-radius:0;box-shadow:none}
+.frame .menu-panel.home-choice{left:11%;top:64%;width:33%;height:22%}
+.frame .home-choice header{margin-bottom:8%}
+.frame .home-graphics{right:3%;bottom:4%}
+
+/* Center home choices on the logo crest; carry the hero to the bottom edge. */
+.frame .menu-panel.home-choice{left:10%;width:33%}
+.frame .home-choice header{justify-content:center;text-align:center}
+.frame .art,.frame #orb-animation{top:15%}
+
+/* Larger title, aligned with the held orb, and consistently centered menus. */
+.frame .game-title-logo,.frame #title-orb-rings{left:.5%;top:14%;width:52%}
+.frame .menu-panel{left:7%;width:39%;top:57%;height:35%}
+.frame .menu-panel.home-choice{left:10%;width:33%;top:61%;height:22%}
+.frame .menu-panel header{position:relative;justify-content:center;text-align:center}
+.frame .menu-panel h1{width:100%;text-align:center;font-size:clamp(12px,1.7vw,28px)}
+.frame #menu-back{position:absolute;right:0;bottom:115%}
+.frame .menu-choices button{text-align:center}
+
+/* Shift the complete title/menu group left without changing its alignment. */
+.frame .game-title-logo,.frame #title-orb-rings{left:-1%}
+.frame .menu-panel{left:5.5%}
+.frame .menu-panel.home-choice{left:8.5%}
+
+#home-survival,#home-survival-note{display:none}.menu-panel:has(#level-choices:not([hidden])) #home-survival{display:block}.menu-panel:has(#level-choices:not([hidden])) #home-survival-note{display:block;position:absolute;top:100%;right:3%;width:44%;text-align:center;font-size:clamp(8px,.8vw,13px);color:#c7ddeb}.menu-launch #home-survival:disabled{background:linear-gradient(#263d54,#152738);border-color:#637b8c;color:#b9c9d6;box-shadow:inset 0 1px 0 #8298a755;filter:none;opacity:1}.menu-panel:has(#level-choices:not([hidden])) .menu-launch button{font-size:clamp(11px,1.3vw,23px)}
+
+/* Three entry paths; Survival has its own difficulty setup. */
+.frame .menu-panel.home-choice{left:4%;width:42%}
+.menu-panel:has(#level-choices:not([hidden])) #home-survival,.menu-panel:has(#level-choices:not([hidden])) #home-survival-note{display:none}
+.frame .home-choice #home-survival{display:block}
+.frame .home-choice #home-survival-note{display:block;position:absolute;top:91%;right:2.85%;width:28.5%;text-align:center;font-size:clamp(8px,.8vw,13px);line-height:1.25;color:#c7ddeb}
+.frame .home-choice .menu-launch{gap:3%}
+.frame .home-choice .menu-launch button{font-size:clamp(10px,1.3vw,23px)}
+.frame .menu-panel:not(.home-choice) .menu-launch #start{font-size:clamp(12px,1.7vw,28px)}
+
+/* No Survival caption; difficulty explanations echo the menu heading. */
+.frame .menu-panel #home-survival-note{display:none!important}
+.frame #level-description{font-family:system-ui,sans-serif;font-style:italic;font-weight:900;font-size:clamp(9px,.98vw,16px);line-height:1.35;letter-spacing:.025em;color:#eefdff;text-shadow:0 0 8px #21d8ff55}

@@ -1,0 +1,11 @@
+{
+  "files": [
+    "AGENTS.md",
+    "packed\\chapter1-23.js",
+    "story\\ARTWORK_PROMPTS.txt",
+    "story\\data.js",
+    "story\\PRODUCTION_SCRIPT.txt",
+    "story\\VERIFICATION.json"
+  ],
+  "scope": "All occurrences in textual game files and bundled documentation renamed; no gameplay logic changes."
+}

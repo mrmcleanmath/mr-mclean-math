@@ -1,0 +1,13 @@
+{
+  "basedOn": "Release Candidate 6",
+  "compared": 244,
+  "changed": [
+    "AGENTS.md",
+    "START_HERE.txt",
+    "chapter1.html",
+    "comic-controller.js",
+    "menu-keyboard.js",
+    "packed/chapter1-23.js"
+  ],
+  "allOtherFilesIdentical": true
+}

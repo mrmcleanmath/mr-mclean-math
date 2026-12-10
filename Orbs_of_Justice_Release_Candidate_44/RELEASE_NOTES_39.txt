@@ -1,0 +1,6 @@
+RC39 — Grouped arrivals restored
+
+Open play.html for the full game, or Waves_Tester.html to jump to a wave.
+Reinforcement groups now fly in together, staggered by 0.12 seconds, rather than one enemy every few seconds. Original flight animations and metal landing sounds remain.
+All 42 enemies, group sizes/active caps, faster solo Block Buster stomps, staged Block Party introduction, dialogue and ending are retained. Survival is unchanged.
+Checked desktop and landscape-phone browser layouts and all-five-wave progression. Original RC38 remains untouched. No archive extraction needed.

@@ -1,0 +1,34 @@
+{
+  "basedOn": "Approved Release Candidate 9",
+  "changed": [
+    "AGENTS.md",
+    "chapter1.html",
+    "index.html",
+    "orb-forge.html",
+    "orb-training.html",
+    "packed/chapter1-23.js",
+    "play.html",
+    "practice-phone.html",
+    "START_HERE.txt",
+    "survival.html",
+    "training/major-results.js",
+    "training/practice-entrance.js",
+    "worlds.html"
+  ],
+  "added": [
+    "release-fullscreen.js",
+    "RELEASE_10_VERIFICATION.json"
+  ],
+  "unchangedFiles": 235,
+  "focusRenderer": "Byte-identical, including repaired arm, charging digits and blue power",
+  "checks": {
+    "desktopAnimation": "PASS: first throw unchanged, final throw exact Super Orb pose at 1x, natural release/recovery and both pixel transitions",
+    "phoneAnimation": "PASS: same checks in Android landscape emulation",
+    "practice": "PASS desktop and phone: label precedes portrait/sound, earlier untimed music, unchanged GO + 1 second timed music, no music returning on results",
+    "navigation": "PASS desktop, touchscreen Windows and phone emulation through play.html, Home → Practice → Home → Adventure, launcher fullscreen persists",
+    "fullscreen": "PASS desktop and phone: Home, operation/difficulty, worlds, Survival setup, modal Options, comic, arena, pause, defeat, Adventure results, Survival quit/results; header overlap fixed. Launcher fullscreen persists across navigation.",
+    "bonus": "PASS label BONUS; original +50 award exactly once",
+    "visualReview": "Reviewed desktop/phone layouts, label-first Major entrance, fullscreen placement and close-up Super Orb final-pitch key poses."
+  },
+  "limits": "Browser emulation, not physical phone/controller testing. Fullscreen remains subject to browser support and user activation."
+}

@@ -1,0 +1,11 @@
+RC28 — Comic bubbles and takeoff narration, 7 December 2026
+
+Speech bubbles shrink to the actual rendered lines instead of stretching across their panels. General Rowan Vale's school request and Jasper's under-attack speech overlap below the art, leaving the people and pursuing robots visible. Bubble tails remain joined and point toward the speakers.
+
+The final catchphrase is beside Jasper's face in the open sky, with a left-pointing tail and larger lettering. Short catchphrase bubbles keep compact widths. Phone landscape sizing preserves the full page and avoids oversized bubbles obscuring faces.
+
+Takeoff narration: And so, with his lifelong dream finally realized and Factoria counting on him, Jasper took to the skies!
+
+Checked using Chromium: desktop 1280x720 and 1920x1080, phone landscape 844x390. Visually inspected the school, Jessie, catchphrase, takeoff, and final island pages. Final phone catchphrase adjustment independently rechecked. New takeoff narration and catchphrase fit without scrolling on phone. Other multi-panel pages retain their existing scroll-to-next-panel behavior. No horizontal text clipping or JavaScript exceptions. Home → Practice → home → Adventure and final comic → playable arena passed. Physical phone not tested.
+
+All artwork, gameplay, sounds, and controls unchanged from RC27. Earlier copies preserved. Open play.html directly; no extraction required.

@@ -1,0 +1,10 @@
+RC35 — approved ending, combined PC and phone delivery
+
+The full game uses RC34's approved ending unchanged, including the outlined jetpack/wings, original Jessie call, clean helmet, camera path, flight and report. This was already integrated in the shared Adventure runtime; no replacement of the approved animation was necessary.
+Super Orb timing already includes the requested correction: magic starts with the cinematic, then superVoice triggers once at cinematic time 1.5 seconds. Verified both audio events through the actual Adventure path on desktop and phone emulation; no immediate or duplicate voice.
+
+Verified desktop 1280x720 and phone landscape emulation 844x390: play.html -> home -> Practice -> home -> Adventure; device layouts and fullscreen; Super Orb magic/voice sequence; actual final-wave condition; original Jessie call and Close; deployment, aerial flight, freeze, report, unlock and restart. No JavaScript or WebGL errors.
+Runtime and assets match RC34 byte-for-byte; only approval/handoff documentation changed.
+Evidence: work/rc35-qa, including event timing and screenshots. Phone verification is browser emulation, not physical hardware.
+
+Open play.html for the full game. No extraction required. Keep its folder together. Ending_Tester.html remains available for preview.

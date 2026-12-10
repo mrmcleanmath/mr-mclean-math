@@ -1,0 +1,2 @@
+/* Menus and Practice are silent pending a new sound design. Sky Arena uses game-audio.js unchanged. */
+(()=>{'use strict';const noop=()=>{};window.GameSfx={typing:noop,miniChase:noop,enemyRockets:noop,hurtVoice:noop,slots:noop,throwRelease:noop,superGrunt:noop,superCall:noop,play:noop,unlock:()=>Promise.resolve(),ready:Promise.resolve(),rocket:noop,stop:noop,snapshot:()=>({silent:true,loops:[],active:[],durations:{},ready:[],state:'silent',voices:0,slots:[],unlocked:false})};})();

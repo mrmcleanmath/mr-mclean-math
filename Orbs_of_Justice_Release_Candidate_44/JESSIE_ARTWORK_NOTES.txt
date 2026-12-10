@@ -1,0 +1,23 @@
+RC14 — JESSIE SURVIVAL BRIEFING ARTWORK
+
+Generated with the built-in image_gen tool, using the existing game artwork as image references. Previous game artwork is unchanged.
+
+Final project assets:
+C:/Users/jonat/Documents/Codex/2026-11-09/th/outputs/Orbs_of_Justice_Release_Candidate_14/survival-jessie-expressions.png
+C:/Users/jonat/Documents/Codex/2026-11-09/th/outputs/Orbs_of_Justice_Release_Candidate_14/survival-helmet.png
+
+Expression-sheet reference:
+C:/Users/jonat/Documents/Codex/2026-11-09/th/work/jessie-transparent/Jessie_Transparent.png
+
+Expression-sheet prompt:
+Create one production sprite sheet for the game character Jessie, based exactly on the attached reference character. Six portrait expressions in a strict 3 column by 2 row grid, equal square cells, each portrait centered with consistent scale and chest-up framing, ample transparent padding so hair/shoulders never cross cell borders. Transparent background everywhere between portraits. NO text, NO labels, NO panels or borders. Keep exactly her original anime linework style, purple-black ponytail, golden hairband, amber eyes, red-and-white C headset and microphone, white/red/navy officer uniform and gold epaulets, same skin tone and identity. Each portrait faces toward the viewer's right like reference. Top row left: warm confident welcome, gentle open-mouth talking smile. Top row middle: thoughtful strategist, attentive eyes, slightly raised brow, small closed-mouth smile. Top row right: determined encouraging expression, firm confident brows, open mouth talking. Bottom row left: caution/concern, brows raised inward, small speaking mouth. Bottom row middle: delighted proud celebration, bright open eyes, broad cheerful smile. Bottom row right: calm informative explaining expression, relaxed brows, small open talking mouth. Important maintain beautiful crisp consistent anime rendering and identity in all six; keep faces distinctly expressive. This is a polished UI sprite sheet to be cropped in equal thirds and halves.
+
+Helmet reference:
+C:/Users/jonat/Documents/Codex/2026-11-09/th/outputs/Orbs_of_Justice_Release_Candidate_13/hero-health-portrait.png
+
+Helmet prompt:
+Precise object edit for a game menu asset. Use attached helmet design exactly: glossy scarlet red and ivory white curved armor shell, red circular ear disks on white ear housings, both tall red tipped ivory antenna ears, charcoal black joints, same central shield-like six-sided forehead inset with downward point and clipped upper corners. Remove the child's entire head, skin, cheeks, hair, eyes and face: this must be an EMPTY HELMET resting upright as a standalone object with a dark hollow padded interior visible through the face opening. Preserve the helmet silhouette, proportions, colors and all parts from reference. Front view with a very slight elevated angle so the front forehead emitter is visible. Clean polished 3D game collectible render matching original art. Center the helmet with all antenna tips fully within frame and transparent padding. Truly transparent background, no ground, no pedestal, no rings, no hologram, no text, no glow beams. No human face or mannequin inside.
+
+The hologram, projection beam, rings, dialogue, record numbers and responsive layout are live HTML/CSS/JavaScript. They are not baked into a mockup. The actual game’s Sky Arena illustration was moved from the header into the preview box as requested.
+
+Jessie music: the supplied potions_loop.ogg is preserved byte-for-byte as audio/jessie-briefing.ogg and embedded for local-file compatibility. It loops at 0.4 gain through the Music switch, continues through setup/Options, and fades out over 0.3 seconds on Start/Back. Jessie transmission effects reuse the four existing game clips with their approved gain/rate and the SFX switch.

@@ -1,0 +1,9 @@
+{
+  "changed": [
+    "AGENTS.md",
+    "START_HERE.txt",
+    "story\\data.js"
+  ],
+  "missing": [],
+  "scope": "All game logic, controls, sound, comic reader and layouts byte-identical to RC26. Only comic data, new artwork and notes changed."
+}

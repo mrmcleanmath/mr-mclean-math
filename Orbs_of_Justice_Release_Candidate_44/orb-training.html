@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head><script src="gamepad-access.js"></script><script src="release-audio-settings.js"></script>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orb Depot · Inspection Station</title><link rel="stylesheet" href="training/style.css"><link rel="stylesheet" href="training/monitor.css"><link rel="stylesheet" href="training/station.css"><link rel="stylesheet" href="training/depot.css"><link rel="stylesheet" href="training/image-monitor.css"><link rel="stylesheet" href="training/window-layout.css"><link rel="stylesheet" href="training/tactile.css"><link rel="stylesheet" href="training/briefing.css"><link rel="stylesheet" href="training/major-enhanced.css"><link rel="stylesheet" href="training/major-refined.css"><link rel="stylesheet" href="training/dialogue-fit.css"><link rel="stylesheet" href="training/multi-table.css"><link rel="stylesheet" href="training/operations.css"><link rel="stylesheet" href="training/major-results.css"><link rel="stylesheet" href="loading-orb.css"><script src="menu-audio-silent.js"></script><link rel="stylesheet" href="release-comic-lettering.css"><link rel="stylesheet" href="release-options-tools.css"><script src="release-options-tools.js"></script></head>
+<body><div class="depot" aria-hidden="true"><div class="ceiling-light"></div><div class="rack rack-left"><span>RESERVE / 04</span><div></div><div></div><div></div></div><div class="rack rack-back"><span>DISPATCH / 07</span><div></div><div></div><div></div></div><div class="wall-mark">ORB DEPOT <b>INSPECTION BAY 01</b></div><div class="floor-grid"></div></div>
+
+<nav class="session-nav"><a id="training-back" href="orb-forge.html">← THE MAJOR</a><span id="session-clock"></span><button id="finish-session">Finish training</button></nav><main><div class="station-table" aria-hidden="true"><span>INSPECTION STATION / 01</span></div>
+ <section class="viewport" aria-label="Hero holding an independent three-dimensional orb">
+  <canvas id="scene"></canvas>
+
+  <p id="status" role="status">Preparing the hero…</p>
+ </section>
+ <aside class="terminal-station" aria-label="Orb inspection monitor">
+ <div class="monitor-case"><div class="case-label"><span>FIELD SYSTEMS / CRT-01</span><i></i></div>
+ <div class="crt-screen"><div class="terminal-top"><span>ORB INSPECTION</span><span id="monitor-orb">UNIT 001</span></div>
+ <div id="monitor-live"><div class="terminal-label">DIAGNOSTIC <span id="monitor-count">01 / 05</span></div><strong id="problem">2 × 4</strong>
+ <label class="answer-label" for="monitor-entry">ANSWER <span class="answer-prompt">&gt;</span><input id="monitor-entry" inputmode="numeric" enterkeyhint="go" pattern="[0-9]*" type="text" maxlength="3" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Type your answer" placeholder="000"><span class="input-cursor" aria-hidden="true">▌</span></label>
+ <div id="monitor-notice" role="status">AWAITING ORB…</div></div>
+ <div class="log-label">INSPECTION RECORD</div><pre id="monitor-log" aria-label="Completed inspection checks"></pre><span id="terminal-cursor" aria-hidden="true">▌</span>
+ <div id="monitor-verdict" role="status"></div><div class="terminal-bottom"><span id="monitor-state">CONVEYOR LINK / ONLINE</span><span>● LIVE</span></div></div>
+ <div class="monitor-controls"><span class="vent"></span><span class="power-led"></span><span>POWER</span><span class="dial"></span></div></div><div class="monitor-neck"></div><div class="monitor-foot"></div>
+ <div class="console-actions"><button class="primary" id="submit" disabled>TEST ORB ↵</button><button id="monitor-delete" aria-label="Delete last digit">⌫ DELETE</button></div><p class="terminal-help">Type an answer · Enter to test<br>Tap the answer field for the phone keyboard</p>
+ <div hidden><output id="answer">000</output><div id="keys"></div><p id="feedback"></p><button id="travel"></button><button id="toggle"></button><input id="angle" type="range" min="-25" max="25" value="0"><output id="angleValue"></output><button id="resetView"></button></div>
+ </aside>
+</main>
+<div id="loading" role="status" aria-label="Loading"><canvas class="loading-orb"></canvas><div class="spinner"></div><strong>Preparing the 3D tester</strong><span>Loading your hero and hand models</span></div>
+<script src="loading-worker-client.js"></script><script src="training/hero-model.js"></script><script src="training/math.js"></script><script src="training/hero-rig.js"></script><script src="training/eyelid-data.js"></script><script src="training/eyelids.js"></script><script src="training/thinking.js"></script><section id="session-report" hidden role="dialog" aria-modal="true" aria-labelledby="session-title"><div><h2 id="session-title">Training complete</h2><p id="session-summary"></p><button id="replay-session">Play again</button> <a id="session-return" href="orb-forge.html">Return to the Major</a></div></section><script src="training/game-session.js"></script><script src="training/monitor.js"></script><script src="training/depot.js"></script><script src="training/briefing.js"></script><script src="training/operations.js"></script><script src="training/conveyor.js"></script><script src="training/scene.js"></script><script src="training/practice.js"></script><script src="training/major-results.js"></script>
+<script src="training/challenge.js"></script><script src="training/controller-orb.js"></script><script src="menu-keyboard.js"></script><script src="training/setup-spacing.js"></script><script src="training/menu-confirm.js"></script><script src="training/practice-polish.js"></script><script src="training/fair-challenge.js"></script><script src="training/stage-polish.js"></script><script src="training/fixed-monitor.js"></script><script src="training/conveyor-menu.js"></script><style>
+#session-report{position:fixed!important;inset:0!important;z-index:100000!important;padding:24px!important;background:rgba(2,10,23,.9)!important;backdrop-filter:blur(9px);display:grid;place-items:center;color:#e9faff}
+#session-report[hidden]{display:none!important}
+#session-report>div{width:min(920px,96vw)!important;max-width:920px!important;max-height:92dvh!important;overflow:auto!important;box-sizing:border-box;padding:28px!important;border:2px solid #72d9f1!important;border-radius:22px!important;background:radial-gradient(ellipse at top right,#253a66,transparent 65%),repeating-linear-gradient(0deg,transparent 0 3px,#74cfff05 3px 4px),linear-gradient(135deg,#102d43,#0b142b 70%)!important;box-shadow:0 0 0 5px #17364b,inset 0 0 0 7px #ffffff05,0 20px 60px #000b!important;font-family:Arial,sans-serif}
+.report-head{display:flex;align-items:center;justify-content:space-between;gap:22px;border-bottom:1px solid #6cd6f64a;padding-bottom:20px}
+.report-kicker{color:#7cdef4;font-size:11px;font-weight:900;letter-spacing:3px;margin-bottom:8px}
+#session-report #session-title{font-size:clamp(22px,3.2vw,38px)!important;line-height:1.1;margin:0!important;color:#e8fbff;text-transform:uppercase;letter-spacing:1px;text-shadow:0 0 20px #50bcf566}
+.report-mode{color:#b2cddd;font-size:13px;margin-top:10px}
+.report-score{flex:0 0 190px;text-align:center;border:1px solid #73e7f2;border-radius:12px;background:#051222b3;padding:12px}
+.report-score small,.report-stat small{display:block;color:#a5cad9;font-size:10px;letter-spacing:1.5px;font-weight:bold;text-transform:uppercase}
+.report-score strong{display:block;color:#92f1ff;font-size:60px;line-height:1.1;font-weight:900;font-variant-numeric:tabular-nums;text-shadow:0 0 22px #47dbf9a0}
+.report-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+.report-stat{border:1px solid #5cabc4;border-bottom:3px solid #58c5df;border-radius:10px;background:#0613229c;padding:14px;text-align:center}
+.report-stat:nth-child(2){border-color:#9c86e5}.report-stat:nth-child(4){border-color:#e5b54c}
+.report-stat strong{display:block;font-size:26px;margin-top:8px;color:#fff;font-variant-numeric:tabular-nums}
+.report-vault{border:1px solid #4b919b;border-radius:12px;padding:16px;background:linear-gradient(110deg,#12393988,#051722);margin-bottom:16px}
+.report-vault-title{display:flex;justify-content:space-between;color:#bcf7ec;font-size:11px;font-weight:900;letter-spacing:2px}
+.report-orbs{display:flex;gap:12px;align-items:center;min-height:80px;overflow-x:auto;padding:14px 4px 4px}
+.report-orb{flex:0 0 58px;height:58px;border-radius:50%;position:relative;display:grid;place-items:center;background:radial-gradient(circle at 30% 22%,#a8ffff,#08798b 9%,#073349 35%,#020f22 70%);border:1px solid #88efff;box-shadow:inset -3px -3px 10px #3ed9ee66,0 0 18px #43c4ec33;color:#d5fdff;font:bold 18px monospace;text-shadow:0 0 6px #9fffff}
+.report-orb:before{content:'';position:absolute;inset:2px 15px;border:1px solid #65d6ed88;border-radius:50%}.report-orb:after{content:'';position:absolute;inset:18px -2px;border:1px solid #65d6ed88;border-radius:50%;transform:rotate(-20deg)}
+.report-extra{color:#aff2ff;font-weight:bold;white-space:nowrap}.report-empty{color:#acc4d1;font-size:14px}
+#session-report #session-summary{font-size:13px!important;line-height:1.5;color:#b9d3df;margin:12px 0!important}
+#session-report #practice-review{font-size:13px;color:#c5d9e4;border-left:3px solid #e7be64;padding-left:12px;max-height:90px!important}
+#session-report #fair-result-rules{font-size:12px;color:#a9c5d3}
+.report-actions{display:flex;justify-content:center;gap:14px;margin-top:20px}
+#session-report .report-actions button,#session-report .report-actions a{margin:0!important;padding:13px 24px!important;min-height:44px;box-sizing:border-box;border-radius:10px!important;border:1px solid #ffe9a0!important;background:linear-gradient(#fff098,#f5bd39)!important;box-shadow:0 4px 0 #8a561a!important;color:#30250d!important;font-size:15px!important;font-weight:900;text-decoration:none;text-transform:uppercase;cursor:pointer}
+#session-report .report-actions a{background:linear-gradient(#28566e,#102a40)!important;border-color:#70bcd7!important;color:#e2f8ff!important;box-shadow:0 4px 0 #061425!important}
+#session-report .report-actions :focus-visible,#session-report .report-actions .keyboard-choice{outline:3px solid #fff5a8!important;outline-offset:4px}
+@media(max-height:550px){#session-report{padding:12px!important}.phone-practice #session-report>div,#session-report>div{max-width:940px!important;width:96vw!important;max-height:94dvh!important;padding:18px!important}.report-head{padding-bottom:10px}.report-score{flex-basis:145px;padding:7px}.report-score strong{font-size:40px}.report-stats{margin:12px 0;gap:8px}.report-stat{padding:8px}.report-stat strong{font-size:22px;margin-top:4px}.report-vault{padding:10px;margin-bottom:8px}.report-orbs{min-height:48px;padding-top:8px}.report-orb{flex-basis:42px;height:42px;font-size:14px}.report-actions{margin-top:12px}#session-report #session-title{font-size:25px!important}#session-report #session-summary{margin:7px 0!important}.report-mode{margin-top:6px}}
+@media(prefers-reduced-motion:reduce){#session-report *{animation:none!important}}
+</style><script>
+(()=>{
+const report=document.getElementById('session-report'),card=report.firstElementChild;
+const title=document.getElementById('session-title'),summary=document.getElementById('session-summary');
+const head=document.createElement('div');head.className='report-head';
+const heading=document.createElement('div');heading.innerHTML='<div class="report-kicker">ORB INSPECTION / RUN REPORT</div>';
+heading.append(title);
+const mode=document.createElement('div');mode.className='report-mode';heading.append(mode);
+const score=document.createElement('div');score.className='report-score';head.append(heading,score);card.prepend(head);
+const stats=document.createElement('div');stats.className='report-stats';head.after(stats);
+const vault=document.createElement('div');vault.className='report-vault';stats.after(vault);
+const actions=document.createElement('div');actions.className='report-actions';
+actions.append(document.getElementById('replay-session'),document.getElementById('session-return'));card.append(actions);
+function render(){
+ if(report.hidden)return;
+ const challengeMode=typeof fairCourse!=='undefined'&&fairCourse.enabled;
+ const correct=Number(session.correct)||0,attempts=Number(session.attempts)||0,orbs=Number(session.orbs)||0;
+ const accuracy=attempts?Math.round(correct/attempts*100):0;
+ title.textContent='Orb Inspection Report';
+ score.classList.toggle('is-accuracy',!challengeMode);
+ mode.textContent=challengeMode?'CHALLENGE · '+fairStageName():((session.operation==='mixed'?'Mixed operations':session.operation==='divide'?'Division':'Multiplication')+' · '+(session.mode==='timed'?'Timed practice':'Untimed practice'));
+ score.innerHTML='<small>'+(challengeMode?'ORBS EARNED':'ANSWER ACCURACY')+'</small><strong>'+(challengeMode?orbs:attempts?accuracy+'%':'—')+'</strong>';
+ const elapsed=Math.max(0,Math.floor(session.elapsed||0)),time=Math.floor(elapsed/60)+':'+String(elapsed%60).padStart(2,'0');
+ const values=challengeMode?[['Correct answers',correct],['Accuracy',attempts?accuracy+'%':'—'],['Stage reached',fairStageName()],['Time',time]]:[['Correct answers',correct],['Attempts',attempts],['Facts completed',session.completed?.size||0],['Time',time]];
+ stats.replaceChildren(...values.map(([label,value])=>{const e=document.createElement('div');e.className='report-stat'+(label==='Accuracy'?' is-accuracy':'');const a=document.createElement('small'),b=document.createElement('strong');a.textContent=label;b.textContent=value;if(String(value).length>8)b.style.fontSize='18px';e.append(a,b);return e}));
+ vault.innerHTML='<div class="report-vault-title"><span>MISSION-READY ORBS</span><span>'+orbs+' EARNED</span></div><div class="report-orbs"></div>';
+ const lane=vault.lastElementChild;
+ for(let i=0;i<Math.min(orbs,10);i++){const e=document.createElement('div');e.className='report-orb';e.textContent='000';e.setAttribute('aria-label','Earned orb '+(i+1));lane.append(e)}
+ if(orbs>10){const e=document.createElement('span');e.className='report-extra';e.textContent='+'+(orbs-10)+' more';lane.append(e)}
+ if(!orbs){const e=document.createElement('span');e.className='report-empty';e.textContent=challengeMode?'Your next shipment starts with one orb. Ready to try again?':'Keep practising. Every correct answer builds confidence.';lane.append(e)}
+}
+new MutationObserver(render).observe(report,{attributes:true,attributeFilter:['hidden']});
+})();
+</script><style>
+@media(max-height:550px){
+#session-report>div{display:grid!important;grid-template-columns:1fr 1fr;gap:10px;padding:14px 18px!important}
+.report-head{grid-column:1/-1}.report-stats{grid-template-columns:repeat(2,1fr);margin:0;gap:7px}.report-stat{padding:6px}.report-stat strong{font-size:20px;margin-top:3px}
+.report-vault{margin:0;display:flex;flex-direction:column;justify-content:center}.report-orbs{flex-wrap:wrap;overflow:visible;gap:7px}.report-orb{flex-basis:36px;height:36px;font-size:12px}
+#session-report #session-summary{display:none}
+#session-report #practice-review,#session-report #fair-result-rules{grid-column:1/-1;margin:0;max-height:38px!important;overflow:auto;font-size:11px}
+.report-actions{grid-column:1/-1;margin-top:0}
+#session-report .report-actions button,#session-report .report-actions a{padding:10px 18px!important;font-size:13px!important}
+}
+</style><style>
+/* Refined inspection report: warm contrast and clear hierarchy. */
+#session-report .report-kicker,#session-report #session-summary{display:none!important}
+#session-report #session-title{font-size:clamp(26px,3vw,40px)!important;font-weight:950;letter-spacing:1.4px;color:#eaffff;text-shadow:0 2px 0 #216380,0 0 22px #65dfff66;line-height:1.12;animation:inspection-title-arrive .5s ease-out both}
+@keyframes inspection-title-arrive{from{opacity:0;transform:translateY(5px) scale(.97);filter:brightness(1.6)}to{opacity:1;transform:none;filter:brightness(1)}}
+#session-report .report-score.is-accuracy strong{color:#ffe38a;text-shadow:0 0 20px #f7bc3b70}
+#session-report .report-score.is-accuracy{border-color:#eac76a;background:linear-gradient(135deg,#352a23,#151723)}
+#session-report .report-stat.is-accuracy strong{color:#ffe38a;text-shadow:0 0 12px #eab53a50}
+#session-report .report-stat small,#session-report .report-score small{color:#fff;font-size:12px;font-weight:900;letter-spacing:1.2px;line-height:1.3}
+#session-report .report-vault{border-color:#9b86c3;background:radial-gradient(ellipse at 50% 100%,#51436d,#27223f 72%);box-shadow:inset 0 1px 0 #ffffff18}
+#session-report .report-vault-title{color:#fff}
+#session-report .report-orb{box-shadow:inset -3px -3px 10px #3ed9ee66,0 0 16px #76eaff55,0 4px 8px #0008}
+@media(max-height:550px){
+#session-report #session-title{font-size:clamp(20px,2.9vw,29px)!important}
+#session-report .report-stat small,#session-report .report-score small{font-size:11px;letter-spacing:.8px}
+}
+@media(prefers-reduced-motion:reduce){#session-report #session-title{animation:none}}
+</style><style>
+/* Arcade title: shadow outline avoids mobile text-stroke seams. */
+#session-report>div{
+ border-color:#ffe18b!important;
+ box-shadow:0 0 0 4px #79501f,inset 0 0 0 5px #e8b94c20,0 0 24px #f0bd4030,0 20px 60px #000b!important
+}
+#session-report #session-title{
+ font-family:"Arial Black","Arial",sans-serif!important;
+ font-weight:900!important;font-style:italic;letter-spacing:1.2px;
+ color:#fff0b2!important;
+ text-shadow:-1px -1px 0 #713d18,0 -1px 0 #713d18,1px -1px 0 #713d18,
+ -1px 0 0 #713d18,1px 0 0 #713d18,-1px 1px 0 #713d18,0 1px 0 #713d18,1px 1px 0 #713d18,
+ -2px -2px 0 #ffda76,2px -2px 0 #ffda76,-2px 2px 0 #ffda76,2px 2px 0 #ffda76,
+ 0 4px 0 #9b531f,2px 6px 0 #050d20,0 0 20px #e9a94730!important;
+ padding:3px 5px 6px 0;
+}
+</style><script src="training/slide-setup.js"></script><script src="training/practice-audio-assets.js"></script><script src="training/practice-entrance.js"></script></body></html>
+
+
+<link rel="stylesheet" href="release-style.css">
+<script src="release-practice-options.js"></script>
+<script src="release-fullscreen.js"></script>

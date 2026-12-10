@@ -1,0 +1,3 @@
+Super Orb voice refinement: gain reduced from 1.0 to 0.8 in game-audio.js and the Adventure mix override in chapter1.html. Voice threshold moved from 1.2 to 1.1 seconds in shared Adventure runtime. All other mix settings, effects and approved ending unchanged.
+Desktop and phone landscape emulation passed actual runtime gain=0.8 assertion, effect-first/voice-at-1.1 timing, home/Practice/Adventure navigation, final-wave ending and report/reset checks. No JavaScript or WebGL errors. Phone testing uses browser emulation.
+Evidence: work/rc37-qa. Open play.html; no extraction required.

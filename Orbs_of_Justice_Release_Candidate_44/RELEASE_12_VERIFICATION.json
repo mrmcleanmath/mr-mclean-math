@@ -1,0 +1,44 @@
+{
+  "basedOn": "Approved Release Candidate 11",
+  "changed": [
+    "AGENTS.md",
+    "chapter1.html",
+    "controller-polish.js",
+    "game-audio.js",
+    "index.html",
+    "menu-keyboard.js",
+    "orb-forge.html",
+    "orb-training.html",
+    "packed/chapter1-23.js",
+    "practice-phone.html",
+    "START_HERE.txt",
+    "survival-game.js",
+    "survival.html",
+    "worlds.html"
+  ],
+  "added": [
+    "fonts/ComicNeue-BoldItalic.ttf",
+    "fonts/OFL.txt",
+    "release-comic-lettering.css",
+    "release-options-tools.css",
+    "release-options-tools.js",
+    "release-survival-record.js"
+  ],
+  "unchangedFiles": 244,
+  "checks": {
+    "syntax": "PASS all changed scripts and HTML inline scripts",
+    "copyParity": "PASS audio and Survival integration",
+    "scope": "Focus hero and windup renderer, comic artwork, gameplay and all source sound files unchanged; only entry magic gain .55 → .70",
+    "desktopAndPhone": "PASS browser checks for centered dedication, all comic beats use loaded uppercase italic font without text overflow, Practice Major font, Options controls and Circle navigation, selected record HUD and new-high-score celebration",
+    "saveReset": "PASS confirmation cancel preserves data; confirm removes exact game keys and keeps unrelated test key; local-file cross-page unlock and reset verified; no actual user saves modified",
+    "survival": "PASS correct mode/level/operation record; tie does not trigger; surpass triggers once; display updates live; focus HUD clear of input controls; first score from zero and muted-SFX celebration supported",
+    "navigation": "PASS local play.html → Home → Practice → Home → Adventure, desktop, touchscreen Windows and phone emulation"
+  },
+  "font": {
+    "name": "Comic Neue Bold Italic",
+    "source": "https://github.com/google/fonts/tree/main/ofl/comicneue",
+    "license": "Bundled fonts/OFL.txt",
+    "note": "Uppercase italic comic lettering matching reference style; exact font in screenshot not identified."
+  },
+  "limits": "Chromium browser emulation and simulated controller input, not a physical phone/controller test."
+}

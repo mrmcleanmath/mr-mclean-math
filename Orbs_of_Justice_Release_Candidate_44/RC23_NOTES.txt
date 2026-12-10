@@ -1,0 +1,6 @@
+RC23 — Dialogue continuation and Jasper complexion
+
+Both split lines now pause for Next before changing face. Earlier words remain visible in the same paragraph as the rest types. No automatic face change; line counters stay 2/6 or 2/5.
+Jasper portrait sheets edited with built-in image_gen against the unchanged hero-health-portrait.png reference. All other portraits, backgrounds, gameplay, audio and controls unchanged.
+Open play.html after extracting the complete ZIP.
+Validation: PC keyboard Enter and landscape phone browser touch Next checks passed for both split lines. Verified waiting does not change the expression, previous words stay in the same paragraph, only remaining text types, line number and box height stay stable, and the original blue scanline palette is unchanged. Home/Practice/home/Adventure navigation passed with no JavaScript errors. Screenshots visually checked. Physical phone testing remains with the owner. Hash comparison confirms only dialogue script, new Jasper images and release documentation differ from RC22.

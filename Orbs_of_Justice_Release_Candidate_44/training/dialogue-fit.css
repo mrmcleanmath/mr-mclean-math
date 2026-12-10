@@ -1,0 +1,4 @@
+#broadcast-next[hidden]{display:none}
+.broadcast-bubble{max-height:100%;overflow:auto;scrollbar-width:thin}
+#broadcast-speech{overflow-wrap:break-word}
+@media(max-height:540px) and (orientation:landscape){.broadcast-bubble{font-size:2.4cqw;line-height:1.2;padding:1.15cqw}}

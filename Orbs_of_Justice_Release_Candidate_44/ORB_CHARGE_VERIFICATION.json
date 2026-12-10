@@ -1,0 +1,19 @@
+{
+  "basedOn": "Release Candidate 8",
+  "compared": 247,
+  "changed": [
+    "AGENTS.md",
+    "START_HERE.txt",
+    "packed/chapter1-23.js",
+    "packed/chapter1-59.js"
+  ],
+  "allOtherFilesIdentical": true,
+  "blueEnergyAndHeroPoseFunctions": "Byte-identical",
+  "reachSeconds": 0.56,
+  "holdSeconds": 0.42,
+  "decorativeSpinSeconds": 0.48,
+  "animationChecks": {
+    "desktop": "PASS six non-repeating casts; spin then settle; unchanged answer/timer; hold; natural entry/exit pixels; throws",
+    "phoneEmulation": "PASS same checks"
+  }
+}

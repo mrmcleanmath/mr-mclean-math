@@ -1,0 +1,18 @@
+RC32 — ending call and close-up corrections
+
+Copied RC31. Changed only chapter-finale.js, chapter-finale.css and documentation.
+The ending now borrows the actual first Jessie call DOM, portrait, light blue styling, projection beam, camera helper and panel-positioning helper. Jasper retains the battle stance with the first call's upward head tilt. Blank message and Close remain.
+Raised-arm wrists rotate inward with thumbs on top. The joined forehead surfaces are seated together to prevent the inner red helmet showing through in the overhead close-up. This mesh adjustment is limited to the ending and restores the original positions on reset. Skin color and textures are unchanged.
+Rockets, wings, deployment timing, rear sweep, aerial reveal, flight path, freeze/report timing and music fade are retained from RC31. The camera starts centered for the corrected call and transitions smoothly into the same sweep.
+
+Chromium desktop 1280x720 and phone landscape emulation 844x390:
+- Inspected original first-call reference, corrected ending call, wings/rear view, aerial reveal, flight, freeze and report captures.
+- Original call centered over helmet, original hologram CSS applied.
+- Direct tester, controller/touch Close, both replay paths, saved progress unchanged.
+- Home → Practice → Home → Adventure, fullscreen, actual Wave 5 ending, keyboard Close, report/unlock timing and reset.
+- Super Orb voice still begins at approximately 1.508 seconds after magic effect starts.
+- No JavaScript or WebGL errors in the full checks.
+- Separate reset check verifies original face geometry and call controls restore, then ordinary Jessie Next advances normally.
+
+Evidence: work/rc32-qa/ desktop/phone pass JSON and screenshots.
+Phone tests use browser emulation, not physical hardware.

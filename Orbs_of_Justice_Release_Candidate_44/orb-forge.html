@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head><script src="gamepad-access.js"></script>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071327"><title>The Orb Depot · Cannon Chains</title>
+<style>
+:root{color-scheme:dark;--sky:#69e9ff;--gold:#ffcc5a;--navy:#07162a;--panel:#10294c;--ice:#d6faff}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#030713;color:#effbff}body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:hidden;background:radial-gradient(ellipse at 43% 18%,#24558a6b,transparent 52%),radial-gradient(ellipse at 83% 95%,#45207655,transparent 60%),linear-gradient(135deg,#030b1b,#112d48 63%,#070a20)}
+button,a{font:inherit;touch-action:manipulation}button{cursor:pointer;color:inherit}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #ffe19b;outline-offset:3px}
+#scene{position:relative;max-width:1536px;min-height:100dvh;margin:auto;display:grid;grid-template-columns:minmax(255px,39%) 1fr;gap:clamp(10px,2vw,28px);padding:clamp(12px,2vw,28px);isolation:isolate}
+#scene:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(transparent 97%,#00d9ff1b 99%) 0 0/100% 45px,linear-gradient(90deg,transparent 98%,#00d9ff10 100%) 0 0/56px 100%;mask-image:linear-gradient(to bottom,transparent,black)}
+.major-side{position:relative;border:1px solid #3a81ae;border-radius:24px;min-height:min(730px,92dvh);overflow:hidden;background:radial-gradient(circle at 65% 20%,#2b729a4c,transparent 42%),linear-gradient(140deg,#061329,#112a40);box-shadow:inset 0 1px #bdffff42,0 20px 65px #0008}
+.major-side:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 67%,#08172a99),linear-gradient(0deg,#071225 0%,transparent 26%)}
+.major-portrait{position:absolute;left:-4%;bottom:0;height:93%;width:110%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 0 26px #00beff35)}
+.major-title{position:absolute;z-index:2;top:15px;left:15px;right:15px;display:flex;align-items:center;gap:8px;font-size:11px;color:#80eeff;letter-spacing:.14em;font-weight:900;text-shadow:0 2px 9px #001020}
+.major-title .pulse{width:9px;height:9px;border-radius:50%;background:#31ffc4;box-shadow:0 0 12px #32ffc0;animation:blink 1.9s infinite}
+@keyframes blink{50%{opacity:.45}}
+.major-bubble{position:absolute;z-index:4;left:12px;right:12px;bottom:13px;border:2px solid #64e9ff;border-radius:15px;background:linear-gradient(145deg,#173b62fa,#081628fb);box-shadow:0 8px 25px #001222e0,0 0 17px #2ac6f551;padding:14px 15px 13px;min-height:154px}
+.major-bubble:before{content:"";position:absolute;top:-13px;left:24%;border-left:11px solid transparent;border-right:11px solid transparent;border-bottom:13px solid #64e9ff}
+.bubble-title{color:#ffdf82;letter-spacing:.16em;font-size:10px;font-weight:900;margin-bottom:7px}
+#major-speech{font-size:clamp(13px,1.35vw,18px);font-weight:650;line-height:1.45;min-height:2.7em}
+.bubble-actions{display:flex;gap:9px;justify-content:space-between;align-items:center;margin-top:9px}
+.tiny{font-size:11px;color:#bad4e4}.mini-btn{background:#1c5075;border:1px solid #6bdef3;border-radius:8px;padding:7px 13px;font-size:11px;font-weight:900}.mini-btn:hover{background:#2b6f95}
+.right-side{display:flex;flex-direction:column;gap:clamp(11px,1.8vw,23px);min-width:0}
+.topline{display:flex;gap:12px;align-items:center;justify-content:space-between}.back{background:#102e47b8;border:1px solid #5fbfdf;border-radius:10px;padding:8px 12px;font-size:12px;font-weight:850;white-space:nowrap}.back:hover{background:#285578}.eyebrow{font-size:11px;letter-spacing:.2em;color:#80efff;font-weight:900}.header-title{font-size:clamp(29px,4.1vw,64px);margin:0;letter-spacing:.025em;font-weight:1000;font-style:italic;line-height:1.03;color:#fff;filter:drop-shadow(2px 4px 1px #02071b);text-shadow:0 0 15px #38d1ff6c}.header-title em{font-style:normal;color:#ffcb54;text-shadow:0 0 25px #ffbb3570}.subtitle{margin:4px 0 0;color:#b7d8f0;font-size:12px;letter-spacing:.08em;font-weight:750}
+.panel{background:linear-gradient(155deg,#142b4cee,#091429f3);border:1px solid #3c91b5;border-radius:18px;box-shadow:inset 0 1px #b0f8ff3d,0 13px 32px #00102770;padding:clamp(13px,1.6vw,21px)}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;color:#a1eaff;font-weight:1000;letter-spacing:.13em;margin-bottom:12px}.panel-head span{font-weight:600;color:#a9bacb;letter-spacing:0;font-size:11px}
+.factors{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,.9vw,11px)}.factor{min-width:0;min-height:clamp(43px,5vw,70px);border-radius:11px;border:1px solid #4e9bbc;background:linear-gradient(170deg,#16466e,#0a2744 70%,#071629);box-shadow:inset 0 1px #d7faff3b,0 4px 0 #061121;display:grid;place-items:center;font-size:clamp(15px,2.0vw,25px);font-weight:1000}.factor:hover{filter:brightness(1.2)}.factor[aria-pressed="true"]{color:#0f2032;background:linear-gradient(#fff5be,#ffd650 57%,#ec8a25);border:2px solid #fff7cd;box-shadow:0 0 18px #ffc3558c,inset 0 1px #fff,0 4px #8b430b;transform:translateY(-1px)}
+.mode-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mode{min-height:64px;display:flex;justify-content:center;align-items:center;gap:12px;border:1px solid #497cb0;border-radius:12px;background:linear-gradient(155deg,#173353,#101a38);font-weight:900;font-size:clamp(13px,1.6vw,19px)}.mode:hover{filter:brightness(1.14)}.mode[aria-pressed="true"]{border:2px solid #72f4ff;background:linear-gradient(145deg,#1d7397,#0c466c);box-shadow:0 0 19px #46cffa5a,inset 0 1px #b8ffff85}.mode svg{width:25px;flex-shrink:0;color:#8feaff}.mode .sub{font-weight:600;color:#bad7e9;font-size:11px;display:block;margin-top:2px}
+.bottom-row{display:flex;gap:10px;align-items:stretch}.rank{flex:1;min-width:0;border:1px solid #456a9e;background:#0b1d37de;padding:12px 14px;border-radius:13px}.rank strong{font-size:clamp(14px,1.7vw,21px);color:#ffe1a4}.rank small{display:block;color:#aacde5;margin-top:3px}.start{flex:1.2;min-height:76px;border:2px solid #ffdd81;border-radius:12px;background:linear-gradient(#ffe49b 0%,#ffbd31 47%,#ef7221 100%);color:#142238;box-shadow:0 5px #a34209,inset 0 2px #fff7d2,0 0 20px #ffb52265;font-weight:1000;font-style:italic;font-size:clamp(19px,2.15vw,34px);text-shadow:0 1px #fff8b0}.start:hover{filter:brightness(1.13);box-shadow:0 5px #a34209,inset 0 2px #fff7d2,0 0 28px #ffb522cb}.start:active{transform:translateY(3px);box-shadow:0 2px #a34209}
+.note{font-size:11px;line-height:1.5;color:#adc4d6;margin:0}.no-voice{opacity:.8}.muted{opacity:.6}
+@media(max-height:640px) and (orientation:landscape){#scene{grid-template-columns:minmax(190px,31%) 1fr;padding:8px;gap:12px;height:100dvh;min-height:0;overflow:hidden}.major-side{height:calc(100dvh - 16px);min-height:0;border-radius:14px}.major-portrait{height:87%}.major-bubble{height:128px;min-height:0;padding:7px 10px;bottom:7px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}.major-title{top:8px;left:9px}.bubble-title{margin-bottom:3px}.major-bubble #major-speech{font-size:clamp(9px,1.2vw,11px);min-height:0;line-height:1.2;overflow:auto}.bubble-actions{margin-top:3px}.mini-btn{padding:5px 9px}.tiny{font-size:9px}.right-side{gap:7px}.header-title{font-size:clamp(22px,3.2vw,36px)}.eyebrow{font-size:9px}.subtitle{font-size:9px}.panel{padding:7px 10px;border-radius:10px}.panel-head{font-size:10px;margin-bottom:6px}.factors{gap:6px}.factor{min-height:31px;border-radius:7px;font-size:16px}.mode{min-height:39px;border-radius:7px;font-size:12px;gap:7px}.mode svg{width:19px}.mode .sub{font-size:9px}.rank{padding:5px 10px}.rank strong{font-size:13px}.rank small{font-size:9px}.start{min-height:51px;font-size:20px}.note{display:none}.bottom-row{gap:6px}}
+@media(orientation:portrait){#scene{grid-template-columns:1fr;padding:12px}.major-side{min-height:320px;height:36vh;max-height:400px}.major-portrait{height:105%;width:auto;left:-6%;bottom:-12%}.major-bubble{left:38%;right:9px;bottom:9px;min-height:0}.major-title{font-size:10px}.right-side{gap:12px}.header-title{font-size:34px}.factor{min-height:47px}.mode{min-height:61px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="major-expressions.css"><script src="menu-audio-silent.js"></script><link rel="stylesheet" href="release-comic-lettering.css"><link rel="stylesheet" href="release-options-tools.css"><script src="release-options-tools.js"></script></head><body>
+<main id="scene">
+<section class="major-side" aria-label="The Major's briefing">
+  <div class="major-title"><span class="pulse"></span> ORB TESTING COMMAND · INCOMING BRIEFING</div>
+  <div id="major-portrait" class="major-portrait major-sprite" data-expression="pointing" role="img" aria-label="The Major pointing encouragingly"></div><svg class="speech-tail" aria-hidden="true"><path class="tail-fill"/><path class="tail-edge"/></svg>
+  <div class="major-bubble" role="region" aria-label="The Major speaks">
+    <div class="bubble-title" id="speaker-label">MAJOR · ORB TESTING COMMANDER</div>
+    <div id="major-speech" aria-live="polite">Welcome to the Orb Depot, Cadet! Before these Solution Orbs reach our troops, we need to make sure every one works!</div>
+    <div class="bubble-actions"><button type="button" id="speech-next" class="mini-btn">NEXT LINE ▸</button></div>
+  </div>
+</section>
+<section class="right-side">
+  <div class="topline"><div class="eyebrow">SOLUTION ORB TRAINING · FIELD COMMAND</div><a id="back-home" class="back" href="index.html">‹ START MENU</a></div>
+  <div><h1 class="header-title">THE <em>ORB DEPOT</em></h1><p class="subtitle">TEST EVERY ORB. SHIP WITH CONFIDENCE.</p></div>
+  <section class="panel"><div class="panel-head">CHOOSE YOUR MULTIPLICATION TABLE <span>11 tables</span></div>
+  <div class="factors" id="factor-buttons" role="group" aria-label="Multiplication table"></div>
+  </section>
+  <section class="panel"><div class="panel-head">MISSION MODE <span>Choose your pace</span></div><div class="mode-row">
+  <button type="button" class="mode" id="untimed" data-mode="untimed" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h18M3 16h18M7 4v16M17 4v16"/></svg><div>UNTIMED<span class="sub">Test at your own pace</span></div></button>
+  <button type="button" class="mode" id="timed" data-mode="timed" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 13V8m0-8v3m-4 0h8"/></svg><div>TIMED<span class="sub">90 seconds of testing</span></div></button>
+  </div></section>
+  <div class="bottom-row"><div class="rank"><div class="eyebrow">YOUR CURRENT RANK</div><strong id="current-rank">PRIVATE</strong><small id="medal-counter">0 of 11 tables mastered</small><small id="orb-counter">0 Orbs tested</small></div><button type="button" id="start-training" class="start">START TRAINING ➜</button></div>
+  <p class="note">Correct answers certify Solution Orbs for shipment. Get 10 of 11 different facts right on your first attempt to master a table. Ranks are earned by mastering different tables, not by repeating the same easy facts. Progress is saved in this browser when storage is available.</p>
+</section></main>
+<script>
+(function(){'use strict';
+const KEY='cc.orbforge.progress.v1';const q=new URLSearchParams(location.search);const valid=Array.from({length:11},(_,i)=>i+2);
+let factor=valid.includes(Number(q.get('factor')))?Number(q.get('factor')):2;
+let mode=q.get('mode')==='timed'?'timed':'untimed';let line=1;let history={};
+const opening=[
+"Welcome to the Orb Depot, Cadet! Before these Solution Orbs reach our troops, we need to make sure every one works!",
+"Ha! A shiny orb isn't enough! Solve five problems on each orb to test its number rings and power. Press Enter to check each answer, then send the tested orb onward!",
+"I see potential in you! Orbs arrive from the left. Complete a round in your hands, then watch the orb roll right to dispatch. Pick your table!"
+];
+const remarks={
+2:["Twos, eh? That's as good a place to start as any, Cadet. Every orb counts!","Two at a time? Fine by me! Now make those orbs SHINE!","Don't underestimate the twos, soldier. We need EVERY solution!"],
+3:["Threes! A solid assignment. Let's see those numbers fly!","Three's company, Cadet. Now report for testing!","A triple helping of hard work! I like your attitude!"],
+4:["Fours! That's a fine choice. Keep your thinking sharp!","Four times the focus, soldier! Report to the test station!","You picked fours? Good. We have a shipment to fill!"],
+5:["Fives! Steady and reliable. I expect a fully tested shipment!","Five is a fine training ground, Cadet. Make every answer count!","Fives? I want those orbs lined up on the double!"],
+6:["Sixes! We're moving into serious testing territory!","Six is the number, Cadet. Now show me your work!","You picked sixes. Good! Our troops need that supply run!"],
+7:["SEVENS? NOW we're talking! Show me those multiplication muscles!","Seven times? Ha! These facts keep a cadet honest!","Sevens can be tricky. Break them into smaller groups—you've got this, Cadet!"],
+8:["EIGHTS! Now THAT'S a inspection assignment!","Eight after eight. Keep those orbs rolling, soldier!","The eights? I hope you warmed up your brain first!"],
+9:["Nines! Precision matters more than speed, Cadet!","The nines will test you. I expect clean work!","Nine is your mission. Stay sharp, soldier!"],
+10:["TENS! A great place to build confidence. Let's make those orbs shine!","Ten times over, Cadet. We need a full shipment!","You chose tens! Let's see how fast this test station can work!"],
+11:["ELEVENS?! Confident today, aren't we, Cadet?","Eleven is a serious order. I expect discipline!","Eleven? Very good. Don't let those orbs go to waste!"],
+12:["TWELVES! Now THIS is a Captain's training ground!","Twelve! You'd better be READY, Cadet!","Twice six and still counting! The twelves are waiting!"],
+};
+const modeRemarks={timed:"Our troops need tested orbs! You get 90 seconds of testing time. The clock pauses while the belt moves. Do your best, Cadet!",untimed:"No clock today, Cadet! You can take your time, but I expect you to THINK and get the answers RIGHT!"};
+const rankDefs=[{name:'PRIVATE',need:0},{name:'CORPORAL',need:2},{name:'SERGEANT',need:4},{name:'STAFF SERGEANT',need:6},{name:'LIEUTENANT',need:9},{name:'CAPTAIN',need:11}];
+const el=id=>document.getElementById(id);
+function progress(){try{const raw=JSON.parse(localStorage.getItem(KEY)||'{}');return{mastered:raw.mastered||{},totalForged:Number(raw.totalForged)||0}}catch(e){return{mastered:{},totalForged:0}}}
+function updateRank(){const p=progress();const medals=valid.filter(k=>p.mastered[String(k)]).length;const rank=[...rankDefs].reverse().find(r=>medals>=r.need);el('current-rank').textContent=rank.name;el('medal-counter').textContent=medals+' of 11 tables mastered';el('orb-counter').textContent=p.totalForged+' Orbs tested';}
+function say(message,expression='cheerful'){el('major-speech').textContent=message;const portrait=el('major-portrait');portrait.dataset.expression=expression;portrait.setAttribute('aria-label','The Major: '+expression.replaceAll('-',' '));requestAnimationFrame(placeTail)}
+function placeTail(){const panel=document.querySelector('.major-side').getBoundingClientRect(),portrait=el('major-portrait').getBoundingClientRect(),bubble=document.querySelector('.major-bubble').getBoundingClientRect(),svg=document.querySelector('.speech-tail');const x=portrait.left-panel.left+portrait.width*.60,y=portrait.top-panel.top+portrait.height*.41,bx=bubble.left-panel.left+bubble.width*.78,by=bubble.top-panel.top+4;svg.setAttribute('viewBox','0 0 '+panel.width+' '+panel.height);const left='M '+(bx-10)+' '+by+' Q '+(x+40)+' '+(y+24)+' '+x+' '+y;const right=' Q '+(x+64)+' '+(y+38)+' '+(bx+10)+' '+by;svg.querySelector('.tail-fill').setAttribute('d',left+right+' Z');svg.querySelector('.tail-edge').setAttribute('d',left+right)}
+
+new ResizeObserver(()=>requestAnimationFrame(placeTail)).observe(document.querySelector('.major-side'));
+new ResizeObserver(()=>requestAnimationFrame(placeTail)).observe(document.querySelector('.major-bubble'));
+function commentFor(n){history[n]=(history[n]||0)+1;return remarks[n][(history[n]-1)%remarks[n].length]}
+function refresh(){document.querySelectorAll('.factor').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.factor)===factor)));document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));}
+for(const n of valid){const b=document.createElement('button');b.className='factor';b.dataset.factor=n;b.type='button';b.textContent='×'+n;b.setAttribute('aria-label','Multiply by '+n);b.addEventListener('click',()=>{factor=n;line=opening.length;refresh();say(commentFor(n),history[n]%3===0?'potential':n>=11?'shocked':n>=6?'thinking-up':'cheerful')});el('factor-buttons').appendChild(b)}
+for(const b of document.querySelectorAll('[data-mode]'))b.addEventListener('click',()=>{mode=b.dataset.mode;line=opening.length;refresh();say(modeRemarks[mode],mode==='timed'?'pointing':'potential')});
+el('speech-next').addEventListener('click',()=>{say(opening[line%opening.length],['pointing','laughing','potential'][line%opening.length]);line+=1});
+el('start-training').addEventListener('click',()=>{if('speechSynthesis' in window)speechSynthesis.cancel();location.href='orb-training.html?'+new URLSearchParams({factor,mode}).toString()});
+const backq=new URLSearchParams();if(['foundation','core'].includes(q.get('level')))backq.set('level',q.get('level'));if(['multiply','divide','mixed'].includes(q.get('operation')))backq.set('operation',q.get('operation'));el('back-home').href='index.html'+(backq.toString()?'?'+backq.toString():'');
+refresh();updateRank();
+})();
+</script>
+<script src="menu-keyboard.js"></script></body></html>
+
+<script src="release-fullscreen.js"></script>

@@ -1,0 +1,13 @@
+// End-of-session debrief on the existing CRT; the results remain one click away.
+const resultsButton=document.createElement('button');resultsButton.id='major-view-results';resultsButton.textContent='VIEW RESULTS';resultsButton.hidden=true;document.querySelector('.terminal-station').appendChild(resultsButton);
+function majorResultComment(){const attempts=session.attempts||0,correct=session.correct||0,missed=session.missed?.size||0,accuracy=attempts?correct/attempts:0;
+ if(!attempts)return ['potential','Ready when you are, Cadet! Try a few questions next time. Every bit of practice helps.'];
+ if(!missed)return ['laughing',session.finishedSet?'Every selected fact correct without a miss! Outstanding work, Cadet!':'Not a single missed answer! Excellent accuracy, Cadet. Keep building that confidence!'];
+ if(accuracy>=.8)return ['cheerful','Strong work, Cadet! You got '+correct+' answers right. Choose “Practice missed questions” in your results to sharpen those tricky facts!'];
+ return ['potential','Keep at it, Cadet! Mistakes show us what to practise. Choose “Practice missed questions” in your results, and take them one at a time. You can do this!'];
+}
+const finishBeforeMajor=finishSession;
+finishSession=function(){if(session.ended)return;finishBeforeMajor();$('session-report').hidden=true;briefing.phase='debrief';display.hidden=true;broadcast.hidden=false;broadcast.classList.remove('tv-off','broadcast-ready');broadcast.classList.add('label-arriving','entrance-staged');broadcast.classList.remove('entrance-major');flash.classList.remove('play','power-on');finishButton.hidden=true;resultsButton.hidden=false;const run=session.runId;const [face,text]=majorResultComment();$('broadcast-portrait').dataset.expression=face;$('broadcast-portrait').setAttribute('aria-label','The Major — '+face);const labelDelay=matchMedia('(prefers-reduced-motion: reduce)').matches?100:300;setTimeout(()=>{if(run!==session.runId||briefing.phase!=='debrief')return;broadcast.classList.add('tv-on','entrance-major');flash.classList.add('power-on');window.GameSfx?.play('tv');},labelDelay);setTimeout(()=>{if(run!==session.runId||briefing.phase!=='debrief')return;broadcast.classList.remove('tv-on','label-arriving','entrance-staged','entrance-major');broadcast.classList.add('broadcast-ready');sayBroadcast(text,face,true);},1050+labelDelay);resultsButton.focus();};
+resultsButton.onclick=()=>{$('session-report').hidden=false;$('session-return').focus();};
+const resetBeforeMajor=resetTraining;resetTraining=function(replay=false){resultsButton.hidden=true;resetBeforeMajor(replay);};
+document.addEventListener('keydown',e=>{if(briefing.phase==='debrief'&&$('session-report').hidden&&e.key==='Enter'&&!e.repeat){e.preventDefault();resultsButton.click();}},true);

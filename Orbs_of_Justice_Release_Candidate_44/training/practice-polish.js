@@ -1,0 +1,7 @@
+// Keep practice input separate from setup-menu navigation and stale button focus.
+function clearPracticeFocus(){document.querySelectorAll('.keyboard-choice').forEach(el=>el.classList.remove('keyboard-choice'));document.activeElement?.blur();}
+const polishStart=startInspection;startInspection=async function(){const valid=state.ready&&session.operation&&session.selected.size&&['opening','briefing'].includes(briefing.phase);if(valid)clearPracticeFocus();await polishStart();if(valid)clearPracticeFocus();};startButton.onclick=()=>startInspection();
+window.addEventListener('keydown',e=>{if(briefing.phase!=='practice'||session.ended||!$('practice-menu-confirm').hidden)return;if(!(/^\d$/.test(e.key)||['Enter','Backspace','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key)))return;e.preventDefault();e.stopImmediatePropagation();if(e.repeat)return;clearPracticeFocus();if(e.key.startsWith('Arrow'))window.__practiceController.action(e.key);else input(e.key);monitorSync();},true);
+// Remove the optional missed-question action throughout this tester.
+missedPracticeButton.remove();
+const polishComment=majorResultComment;majorResultComment=function(){const [face,text]=polishComment();return [face,text.replace(/Choose “Practice missed questions” in your results to sharpen those tricky facts!/g,'Try another round to sharpen those tricky facts!').replace(/Choose “Practice missed questions” in your results, and take them one at a time\./g,'Try those facts again, and take them one at a time.')];};
