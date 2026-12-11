@@ -2,6 +2,7 @@
 
 <html lang="en">
 <head>
+<script src="site-protection.js?v=348"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Multiplying Algebraic Expressions — Different Variables | Mr. McLean Math</title>
@@ -2194,7 +2195,7 @@ body > header.site-global-header .site-global-social svg{
 @media(max-width:700px){.sdt-skill-switch{display:grid!important;grid-template-columns:1fr 1fr;width:100%}.sdt-skill-switch .mode-btn{white-space:nowrap;padding:8px 7px}.sdt-answer-row{align-items:stretch}.sdt-answer-box{width:100%}.sdt-answer-box input{flex:1 1 0;min-width:0!important;width:0!important}.sdt-answer-unit{flex:0 0 auto;min-width:72px}.sdt-answer-row>.primary{width:100%;max-width:190px}}
 </style>
 <link href="practice-fullscreen.css?v=213" rel="stylesheet"/>
-<script defer="" src="practice-fullscreen.js?v=213"></script>
+<script defer="" src="practice-fullscreen.js?v=348"></script>
 <style>
 .eval-question{width:100%;max-width:760px;margin:12px auto 10px;text-align:center;padding:4px 10px 8px}
 .eval-instruction{font-size:.86rem;font-weight:900;color:#657080;margin-bottom:12px}
@@ -2412,137 +2413,13 @@ body > header.site-global-header .site-global-social svg{
 .interest-foundation-toolbar button{min-width:130px}
 @media(max-width:440px){.interest-foundation-row{gap:7px;padding:7px 9px;grid-template-columns:minmax(0,1.1fr) minmax(0,.95fr)}.interest-foundation-label{font-size:.82rem}.interest-foundation-value{font-size:.98rem}.interest-foundation-input{min-height:43px;font-size:1.05rem!important}}
 </style>
-<script src="multiplying-algebraic-expressions.js?v=343"></script><script src="week3-practice.js?v=344"></script>
-<script>
-(function(){
-  const preview = document.getElementById("tutorialPreview");
-  const home = document.getElementById("monitorHome");
-  const overlay = document.getElementById("tutorialOverlay");
-  const expandedWrap = document.getElementById("expandedMonitorWrap");
-  const expandBtn = document.getElementById("expandTutorial");
-  const closeBtn = document.getElementById("minimizeTutorial");
-  const backdrop = document.getElementById("tutorialBackdrop");
-
-  if(!preview || !home || !overlay || !expandedWrap || !expandBtn || !closeBtn || !backdrop){
-    return;
-  }
-
-  const monitor = preview.querySelector(".monitor-scene");
-  if(!monitor) return;
-
-  /* Keep placeholder collapsed until the monitor actually leaves the rail. */
-  preview.insertBefore(home, monitor);
-
-  let open = false;
-  let animating = false;
-  const duration = 460;
-  const easing = "cubic-bezier(.22,.78,.22,1)";
-
-  function rectDelta(fromRect, toRect){
-    return {
-      x: fromRect.left + fromRect.width / 2 - (toRect.left + toRect.width / 2),
-      y: fromRect.top + fromRect.height / 2 - (toRect.top + toRect.height / 2),
-      sx: fromRect.width / toRect.width,
-      sy: fromRect.height / toRect.height
-    };
-  }
-
-  function animateMonitor(fromRect, toRect, opening){
-    const delta = rectDelta(fromRect, toRect);
-    monitor.classList.add("zoom-moving");
-
-    const start = opening
-      ? `translate3d(${delta.x}px,${delta.y}px,0) scale(${delta.sx},${delta.sy})`
-      : "translate3d(0,0,0) scale(1,1)";
-
-    const end = opening
-      ? "translate3d(0,0,0) scale(1,1)"
-      : `translate3d(${delta.x}px,${delta.y}px,0) scale(${delta.sx},${delta.sy})`;
-
-    const animation = monitor.animate(
-      [{ transform:start, opacity:1 }, { transform:end, opacity:1 }],
-      { duration, easing, fill:"forwards" }
-    );
-
-    return animation.finished.catch(function(){});
-  }
-
-  async function openTutorial(){
-    if(open || animating) return;
-    animating = true;
-
-    const sourceRect = monitor.getBoundingClientRect();
-
-    /* Reserve the monitor's spot only after it is about to move away. */
-    home.classList.add("active");
-
-    overlay.classList.add("open");
-    overlay.setAttribute("aria-hidden","false");
-    document.body.classList.add("tutorial-open");
-
-    expandedWrap.appendChild(monitor);
-    const destinationRect = monitor.getBoundingClientRect();
-
-    await animateMonitor(sourceRect, destinationRect, true);
-
-    monitor.getAnimations().forEach(function(a){ a.cancel(); });
-    monitor.classList.remove("zoom-moving");
-    open = true;
-    animating = false;
-    closeBtn.focus();
-  }
-
-  async function closeTutorial(){
-    if(!open || animating) return;
-    animating = true;
-
-    const currentRect = monitor.getBoundingClientRect();
-    const targetRect = home.getBoundingClientRect();
-
-    await animateMonitor(currentRect, targetRect, false);
-
-    monitor.getAnimations().forEach(function(a){ a.cancel(); });
-    monitor.classList.remove("zoom-moving");
-
-    home.after(monitor);
-    home.classList.remove("active");
-
-    overlay.classList.remove("open","closing");
-    overlay.setAttribute("aria-hidden","true");
-    document.body.classList.remove("tutorial-open");
-
-    open = false;
-    animating = false;
-    expandBtn.focus();
-  }
-
-  expandBtn.addEventListener("click", openTutorial);
-  closeBtn.addEventListener("click", closeTutorial);
-  backdrop.addEventListener("click", closeTutorial);
-
-  document.addEventListener("keydown", function(event){
-    if(event.key === "Escape" && open){
-      closeTutorial();
-    }
-  });
-})();
-</script>
+<script src="multiplying-algebraic-expressions.js?v=348"></script><script src="week3-practice.js?v=348"></script>
+<script>/* MMM protected release 348 */
+(()=>{const a=["DQooZnVuY3Rpb24oKXsNCiAgY29uc3QgcHJldmlldyA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJ0dXRvcmlhbFByZXZpZXciKTsNCiAgY29uc3QgaG9tZSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJtb25pdG9ySG9tZSIpOw0K","K0wOpICchJ3Vy9Gdp52bNRWZk5WYwhXZigCZJlnQ05WZtVGbFRXZn5CduVWb1N2bkBSPgAXYydFZlRmbhBHelBCdz52bjBCIK0wOpISehxmclZ3TsFWay9Gd1RnIoQWS5JEduVWblxWR0V2ZuQnbl1Wdj9GZg0DI5FGbyVmdvBCdz52bjBCI","ICBjb25zdCBleHBhbmRCdG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiZXhwYW5kVHV0b3JpYWwiKTsNCiAgY29uc3QgY2xvc2VCdG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgibWluaW1pemVUdXRvcmlhbCIpOw0KICBjb25z","z9GbjFCI8xHIuRnQk5WYwhXZhACf8BCchJ3VkVGZuFGc4VWIgwHfgkXYsJXZ29WIgwHfgUWbvhWIgwHfgcXZpZXZyBXIoYWagAiCNoQD7kiIw9mckt2YhJEbhlmcvRXd0JCKklUeCRnbl1WZsVEdldmL05WZtV3YvRGI9ACcvJHZrNWYiBCd","ZUJ0biB8fCAhYmFja2Ryb3Apew0KICAgIHJldHVybjsNCiAgfQ0KDQogIGNvbnN0IG1vbml0b3IgPSBwcmV2aWV3LnF1ZXJ5U2VsZWN0b3IoIi5tb25pdG9yLXNjZW5lIik7DQogIGlmKCFtb25pdG9yKSByZXR1cm47DQoNCiAgLyogS2Vl","K0wOlNHbhZGI9AiblB3bgQXZsBCIK0gCNsTKy9Gdp52btBCLl12bohSZy9mZlJEdyV2culmL3VWa2VmcwBCIK0wLqAiLslWYyBSZoRHIzVmdhVGbgkHbsFWd0NWYgI3b0lmbv1GIlhGdgwWa05WdgQWZzBXYsx2bjBiclRGbvhWZjFGbwBCc","ICBsZXQgYW5pbWF0aW5nID0gZmFsc2U7DQogIGNvbnN0IGR1cmF0aW9uID0gNDYwOw0KICBjb25zdCBlYXNpbmcgPSAiY3ViaWMtYmV6aWVyKC4yMiwuNzgsLjIyLDEpIjsNCg0KICBmdW5jdGlvbiByZWN0RGVsdGEoZnJvbVJlY3QsIHRv","0NWZS12byZGIrACcvRnL0NWZS12byZGI6kHIgACIgAiCNwSKyAyLggGdkl2duQ3YlJ1b0ByKgQnZlxmL0NWZS9GdoASLgIDIvACa0RWa35CdjVmUt9mcmByKgQnZlxmL0NWZS12byZGI6gHIgACIgAiCNsHIuJXd0VmcgACIgoQD7lCdjVmU","LmhlaWdodCAvIDIgLSAodG9SZWN0LnRvcCArIHRvUmVjdC5oZWlnaHQgLyAyKSwNCiAgICAgIHN4OiBmcm9tUmVjdC53aWR0aCAvIHRvUmVjdC53aWR0aCwNCiAgICAgIHN5OiBmcm9tUmVjdC5oZWlnaHQgLyB0b1JlY3QuaGVpZ2h0DQog","MN3chx2YuI3b0lmbv1GIgACIK0wOpQ3YlJ1b0BCL0NWZS12byZGKhRHblREdjVmcg0DIhRHblRGI0NnbvNGIgACIK0wepcmbp5WZw9GIsQ3YlJ1b0BCL0NWZS12byZGKy9Gdp52bNVGdh1WauFGIu9Wa0Nmb1ZGIgoQDK0QfgAiCNsTfgACI","aXN0LmFkZCgiem9vbS1tb3ZpbmciKTsNCg0KICAgIGNvbnN0IHN0YXJ0ID0gb3BlbmluZw0KICAgICAgPyBgdHJhbnNsYXRlM2QoJHtkZWx0YS54fXB4LCR7ZGVsdGEueX1weCwwKSBzY2FsZSgke2RlbHRhLnN4fSwke2RlbHRhLnN5fSlg","7RCKkNTZ0FGbz5WYyRHYgoDIgACIgAiCNISKxwSMoUGbhN2cgkCMsADLwgCZzUGdhx2cuFmc0JCI/ACIgACIgoQDn5WauVGcvBSPgQmblBCdz52bjBCIgAiCNoQD7ISKxwSMoUGbhN2cgkCMsADLwgCZzUGdhx2cuFmc0JCI6ACIgACIgoQD","ZGVsdGEueH1weCwke2RlbHRhLnl9cHgsMCkgc2NhbGUoJHtkZWx0YS5zeH0sJHtkZWx0YS5zeX0pYDsNCg0KICAgIGNvbnN0IGFuaW1hdGlvbiA9IG1vbml0b3IuYW5pbWF0ZSgNCiAgICAgIFt7IHRyYW5zZm9ybTpzdGFydCwgb3BhY2l0","0Nmb1ZGKoNGdhNmLkVGazlmbpZmLu9Wa0FWbp5WYg4mc1RXZyBCIgAiCNoQD7kCIgACIK0QfgIyckJXY3J3bmJiOsxWamBCLn5WazFWZgwibvlGdhJXdkByegACIgACIK0ALd1HIxoTe0l2YhB3bgwCZuVmOtJ3bmNnbhJHdgsHIs0HIxoTe","aW9uKCl7fSk7DQogIH0NCg0KICBhc3luYyBmdW5jdGlvbiBvcGVuVHV0b3JpYWwoKXsNCiAgICBpZihvcGVuIHx8IGFuaW1hdGluZykgcmV0dXJuOw0KICAgIGFuaW1hdGluZyA9IHRydWU7DQoNCiAgICBjb25zdCBzb3VyY2VSZWN0ID0g","igCZkFmL0NXaMN3chx2YuUWbvhGIgACIK0wLqAiL5F2dhBSZ29Wbg8GdgQXdvJWYgMXagQXagIXZ0ZWYgkHbu9GI09GczBycnI3b0lmbv1GIlhGdgUmdyV2clJFIq8CIgACIK0gCNsTKoQ3YlJFduVWasN0ZulGZuV3bCRXZn5icvRXau9Wb","YWN0aXZlIik7DQoNCiAgICBvdmVybGF5LmNsYXNzTGlzdC5hZGQoIm9wZW4iKTsNCiAgICBvdmVybGF5LnNldEF0dHJpYnV0ZSgiYXJpYS1oaWRkZW4iLCJmYWxzZSIpOw0KICAgIGRvY3VtZW50LmJvZHkuY2xhc3NMaXN0LmFkZCgidHV0","tlmbhBCdpF2dhBCIgAiCNoQD7kCK0NWZSRnbllGbDdmbpRmb19mQ0V2ZuI3b0lmbv1GI9ACdjVmUu9Wa0FmbpR3clRGI0NnbvNGIgACIK0wOpI3b0lmbv1GKkxWaoNEZuVGcwFmLwFmcXRWZk5WYwhXZgACIgoQDK0wOpIiblB3btwWYpJ3b","YXRlTW9uaXRvcihzb3VyY2VSZWN0LCBkZXN0aW5hdGlvblJlY3QsIHRydWUpOw0KDQogICAgbW9uaXRvci5nZXRBbmltYXRpb25zKCkuZm9yRWFjaChmdW5jdGlvbihhKXsgYS5jYW5jZWwoKTsgfSk7DQogICAgbW9uaXRvci5jbGFzc0xp","goQD7lCKsFWay9Gd1RVZz9GbjBibvlGdj5WdmByYul3chBCIK0gCN0HIgoQD7kCKzV3YvZmLuRnQlN3bsNGIgACIK0wOlNHbhZGI9AyZulGdh1WauFGIgACIK0wOlVnc0BSPg4WZw9GIgACIK0wOpIyZulmdv1WLt92b6JCKlZ3btVmcuQ3c","ICAgaWYoIW9wZW4gfHwgYW5pbWF0aW5nKSByZXR1cm47DQogICAgYW5pbWF0aW5nID0gdHJ1ZTsNCg0KICAgIGNvbnN0IGN1cnJlbnRSZWN0ID0gbW9uaXRvci5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKTsNCiAgICBjb25zdCB0YXJnZXRS","oNWYFJ3bm5SKoMnbvlGdh1WauFEdldmLy9Gdp52btBCIgAiCNoQD7kSZzxWYmBCL0NWZSRXZnJXY0BCL0NWZSRnblJnc1NGKy9Gdp52bNVGdh1WauFGI0lWY3FGIgACIK0gCNsTKoQ3YlJFduVWasN0ZulGZuV3bCRXZn5SZt9Gag0DI0NWZ","KGZ1bmN0aW9uKGEpeyBhLmNhbmNlbCgpOyB9KTsNCiAgICBtb25pdG9yLmNsYXNzTGlzdC5yZW1vdmUoInpvb20tbW92aW5nIik7DQoNCiAgICBob21lLmFmdGVyKG1vbml0b3IpOw0KICAgIGhvbWUuY2xhc3NMaXN0LnJlbW92ZSgiYWN0","0NXaMN3chx2YukHZvJmL05WZtV3YvRGIgACIK0wOpISZ1JHdiwiIuVGZklGatEWayFmIoUGd1JWayRHdBRXZz5SehxmclZ3bgACIgoQD7kiIn5Waz9GbjJCLi4WZw9mIoUmdv1WZy5CdzlGTzNXYsNmL5FGbyVmdvBCIgAiCNoQD7kiIlZXa","LnJlbW92ZSgidHV0b3JpYWwtb3BlbiIpOw0KDQogICAgb3BlbiA9IGZhbHNlOw0KICAgIGFuaW1hdGluZyA9IGZhbHNlOw0KICAgIGV4cGFuZEJ0bi5mb2N1cygpOw0KICB9DQoNCiAgZXhwYW5kQnRuLmFkZEV2ZW50TGlzdGVuZXIoImNs","kBCIK0gCNsTKsFWay9Gd1RVZz9GbjBCLis2Ypx2Yigicl5WZ0NXaMRnblZXRkRWYuA3byR2ajFmYgAiCNsTKsFWay9Gd1RVZz9GbjBCLis2Ypx2Yigicl5WZ0NXaMRnblZXRkRWYu4GdCV2cvx2YgAiCNsTKsFWay9Gd1RlblB3bgwiIrNWa","b2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCJrZXlkb3duIiwgZnVuY3Rpb24oZXZlbnQpew0KICAgIGlmKGV2ZW50LmtleSA9PT0gIkVzY2FwZSIgJiYgb3Blbil7DQogICAgICBjbG9zZVR1dG9yaWFsKCk7DQogICAgfQ0KICB9KTsNCn0p","=oQD7kCK"];const s=document.createElement("script");s.textContent=new TextDecoder().decode(Uint8Array.from(atob(a.map((x,i)=>i%2?x.split("").reverse().join(""):x).join("")),c=>c.charCodeAt(0)));const o=document.currentScript;if(o&&o.nonce)s.nonce=o.nonce;(o?o.parentNode:document.head).insertBefore(s,o||null);s.remove();})();</script>
 <footer aria-label="Legal information" class="site-legal-footer"><span>© 2026 Mr. McLean Math</span><span aria-hidden="true" class="dot">•</span><a href="privacy.html">Privacy &amp; Cookies</a><span aria-hidden="true" class="dot">•</span><a href="terms.html">Terms of Use</a></footer>
-<script>
-document.addEventListener('click',function(event){
-  const cover=event.target.closest('[data-privacy-video]');
-  if(!cover) return;
-  const id=cover.getAttribute('data-privacy-video');
-  const frame=document.createElement('iframe');
-  frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
-  frame.title=cover.getAttribute('aria-label').replace(/^Play /,'').replace(/\. This will connect to YouTube\.$/,'');
-  frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-  frame.allowFullscreen=true;
-  frame.style.width='100%';frame.style.height='100%';frame.style.border='0';
-  cover.replaceWith(frame);
-});
-</script>
+<script>/* MMM protected release 348 */
+(()=>{const a=["DQpkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsZnVuY3Rpb24oZXZlbnQpew0KICBjb25zdCBjb3Zlcj1ldmVudC50YXJnZXQuY2xvc2VzdCgnW2RhdGEtcHJpdmFjeS12aWRlb10nKTsNCiAgaWYoIWNvdmVyKSByZXR1cm47","1RXdvlnL3d3dv8iOzBHd0h2J9Mmcz5SZtFmcmBCIK0wOpcSZtFmcml2JoQnbl1WZsVUZ0FWZyNmL05WZtV3YvRWPl1WYyZGI0NnbvNGIgoQD7kyJvVGZpZXL5NWY2lmcw1SY0FGZngSZ0VnYpJHd0FEdldmLyVmdvNWPklGI0NnbvNGIgoQD","YmUtbm9jb29raWUuY29tL2VtYmVkLycraWQrJz9hdXRvcGxheT0xJnJlbD0wJzsNCiAgZnJhbWUudGl0bGU9Y292ZXIuZ2V0QXR0cmlidXRlKCdhcmlhLWxhYmVsJykucmVwbGFjZSgvXlBsYXkgLywnJykucmVwbGFjZSgvXC4gVGhpcyB3","yVHdjlGct4WatUmc1R3YpBHI7UGcvN2cvJXenByOhlGZl1WLkVGdwlncj5WZgsTZ0lmc31CZyF2biBXasNGI7kXYsB3b0VXYgsjclRXZt9mclxWZjNWYn0zdvxGbh5SZtFmcmBCIK0wOpcyJs8CJuwVZiVHV19WWg8GdgQ3Yl5mbvNGIsxWa","ZTsgd2ViLXNoYXJlJzsNCiAgZnJhbWUuYWxsb3dGdWxsc2NyZWVuPXRydWU7DQogIGZyYW1lLnN0eWxlLndpZHRoPScxMDAlJztmcmFtZS5zdHlsZS5oZWlnaHQ9JzEwMCUnO2ZyYW1lLnN0eWxlLmJvcmRlcj0nMCc7DQogIGNvdmVyLnJl","K0wOp0nCNsTKl1WYyZGKoRXaXV2YhxGc"];const s=document.createElement("script");s.textContent=new TextDecoder().decode(Uint8Array.from(atob(a.map((x,i)=>i%2?x.split("").reverse().join(""):x).join("")),c=>c.charCodeAt(0)));const o=document.currentScript;if(o&&o.nonce)s.nonce=o.nonce;(o?o.parentNode:document.head).insertBefore(s,o||null);s.remove();})();</script>
 <script id="v199-casual-source-deterrents">(()=>{const _VWNWjQHv=['Ci8qIENhc3VhbCBzb3VyY2UtY29weSBkZXRlcnJlbnRzIGZvciB0aGUgcHVibGljIHJlbGVhc2UuCiAgIFRoZXNlIGFyZSBpbnRlbnRpb25hbGx5IGxpbWl0ZWQgc28gbm9ybWFsIGdhbWVwbGF5IGFuZCBhY2Nl','0Nmb1ZGIgoQfgsTKoQHb1FmZlREduVmdlJHcuQnblZXZgsXK05WZ2VGK15WZNRHelRnbvN0aj9GbiBibvlGdj5WdmBCIKsXKo42bpR3YuVnZoowLqAiLlxmYhNXdg4Wah1WZyByc0V3Y0J3boNHI5RXaslmYpN3c','aW9uIGJsb2NrQ29tbW9uU291cmNlU2hvcnRjdXRzKGV2ZW50KXsKICAgIGNvbnN0IGtleT0oZXZlbnQua2V5fHwnJykudG9Mb3dlckNhc2UoKTsKICAgIGNvbnN0IGN0cmxPck1ldGE9ZXZlbnQuY3RybEtleXx8','2VGRzlGI0NnbvNGIgACIKszJ1dSP90TeltGImYCI0ZWaoNXIgYiJgEGdl1kcPxmc0NWPlNmc192U3VWaWNXagQ3cu92YgACIgowO5V2S0ZWaoNnL05WZ2VWP0ZWaoNHI0NnbvNGIgACIKsTeltUY0VWbuQnblZXZ','VG9vbHM9ZXZlbnQua2V5PT09J0YxMicgfHwKICAgICAgKGN0cmxPck1ldGEgJiYgc2hpZnQgJiYgKGtleT09PSdpJyB8fCBrZXk9PT0naicgfHwga2V5PT09J2MnKSk7CiAgICBpZihpc1ZpZXdTb3VyY2UgfHwg','0hXZ052bjdCKyVmblR3cpxEduVmdFRGZh5CduVWb1N2bkBCIK0HIgoQfgACIgowOpgibvlGdhdWYw9mcQB3b0NnL05WZ2VGIgACIgAiC7kCK0xWdhZWZERnblZXZyBnL05WZ2VGIgACIgAiC7lycs92bUZXZENXa','bWVudScsYmxvY2tDb250ZXh0TWVudSx7Y2FwdHVyZTp0cnVlfSk7CiAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcigna2V5ZG93bicsYmxvY2tDb21tb25Tb3VyY2VTaG9ydGN1dHMse2NhcHR1cmU6dHJ1ZX0p','=owOpgSK9pwO'];const _wANJDyIv=_VWNWjQHv.map((_LQtAynNG,_eKKMmiiv)=>_eKKMmiiv%2?_LQtAynNG.split('').reverse().join(''):_LQtAynNG).join('');const _jRwcFcFt=new TextDecoder().decode(Uint8Array.from(atob(_wANJDyIv),x=>x.charCodeAt(0)));Function(_jRwcFcFt)();})();</script>
-<script src="mobile-keypad.js?v=345"></script>
+<script src="mobile-keypad.js?v=348"></script>
 </body>
 </html>

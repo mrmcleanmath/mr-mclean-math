@@ -2,6 +2,7 @@
 
 <html lang="en">
 <head>
+<script src="site-protection.js?v=348"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Expressions With Brackets | Mr. McLean Math</title>
@@ -2194,7 +2195,7 @@ body > header.site-global-header .site-global-social svg{
 @media(max-width:700px){.sdt-skill-switch{display:grid!important;grid-template-columns:1fr 1fr;width:100%}.sdt-skill-switch .mode-btn{white-space:nowrap;padding:8px 7px}.sdt-answer-row{align-items:stretch}.sdt-answer-box{width:100%}.sdt-answer-box input{flex:1 1 0;min-width:0!important;width:0!important}.sdt-answer-unit{flex:0 0 auto;min-width:72px}.sdt-answer-row>.primary{width:100%;max-width:190px}}
 </style>
 <link href="practice-fullscreen.css?v=213" rel="stylesheet"/>
-<script defer="" src="practice-fullscreen.js?v=213"></script>
+<script defer="" src="practice-fullscreen.js?v=348"></script>
 <style>
 .eval-question{width:100%;max-width:760px;margin:12px auto 10px;text-align:center;padding:4px 10px 8px}
 .eval-instruction{font-size:.86rem;font-weight:900;color:#657080;margin-bottom:12px}
@@ -2386,137 +2387,13 @@ body > header.site-global-header .site-global-social svg{
 .interest-foundation-toolbar button{min-width:130px}
 @media(max-width:440px){.interest-foundation-row{gap:7px;padding:7px 9px;grid-template-columns:minmax(0,1.1fr) minmax(0,.95fr)}.interest-foundation-label{font-size:.82rem}.interest-foundation-value{font-size:.98rem}.interest-foundation-input{min-height:43px;font-size:1.05rem!important}}
 </style>
-<script src="expressions-with-brackets.js?v=334"></script><script src="batch-practice.js?v=334"></script>
-<script>
-(function(){
-  const preview = document.getElementById("tutorialPreview");
-  const home = document.getElementById("monitorHome");
-  const overlay = document.getElementById("tutorialOverlay");
-  const expandedWrap = document.getElementById("expandedMonitorWrap");
-  const expandBtn = document.getElementById("expandTutorial");
-  const closeBtn = document.getElementById("minimizeTutorial");
-  const backdrop = document.getElementById("tutorialBackdrop");
-
-  if(!preview || !home || !overlay || !expandedWrap || !expandBtn || !closeBtn || !backdrop){
-    return;
-  }
-
-  const monitor = preview.querySelector(".monitor-scene");
-  if(!monitor) return;
-
-  /* Keep placeholder collapsed until the monitor actually leaves the rail. */
-  preview.insertBefore(home, monitor);
-
-  let open = false;
-  let animating = false;
-  const duration = 460;
-  const easing = "cubic-bezier(.22,.78,.22,1)";
-
-  function rectDelta(fromRect, toRect){
-    return {
-      x: fromRect.left + fromRect.width / 2 - (toRect.left + toRect.width / 2),
-      y: fromRect.top + fromRect.height / 2 - (toRect.top + toRect.height / 2),
-      sx: fromRect.width / toRect.width,
-      sy: fromRect.height / toRect.height
-    };
-  }
-
-  function animateMonitor(fromRect, toRect, opening){
-    const delta = rectDelta(fromRect, toRect);
-    monitor.classList.add("zoom-moving");
-
-    const start = opening
-      ? `translate3d(${delta.x}px,${delta.y}px,0) scale(${delta.sx},${delta.sy})`
-      : "translate3d(0,0,0) scale(1,1)";
-
-    const end = opening
-      ? "translate3d(0,0,0) scale(1,1)"
-      : `translate3d(${delta.x}px,${delta.y}px,0) scale(${delta.sx},${delta.sy})`;
-
-    const animation = monitor.animate(
-      [{ transform:start, opacity:1 }, { transform:end, opacity:1 }],
-      { duration, easing, fill:"forwards" }
-    );
-
-    return animation.finished.catch(function(){});
-  }
-
-  async function openTutorial(){
-    if(open || animating) return;
-    animating = true;
-
-    const sourceRect = monitor.getBoundingClientRect();
-
-    /* Reserve the monitor's spot only after it is about to move away. */
-    home.classList.add("active");
-
-    overlay.classList.add("open");
-    overlay.setAttribute("aria-hidden","false");
-    document.body.classList.add("tutorial-open");
-
-    expandedWrap.appendChild(monitor);
-    const destinationRect = monitor.getBoundingClientRect();
-
-    await animateMonitor(sourceRect, destinationRect, true);
-
-    monitor.getAnimations().forEach(function(a){ a.cancel(); });
-    monitor.classList.remove("zoom-moving");
-    open = true;
-    animating = false;
-    closeBtn.focus();
-  }
-
-  async function closeTutorial(){
-    if(!open || animating) return;
-    animating = true;
-
-    const currentRect = monitor.getBoundingClientRect();
-    const targetRect = home.getBoundingClientRect();
-
-    await animateMonitor(currentRect, targetRect, false);
-
-    monitor.getAnimations().forEach(function(a){ a.cancel(); });
-    monitor.classList.remove("zoom-moving");
-
-    home.after(monitor);
-    home.classList.remove("active");
-
-    overlay.classList.remove("open","closing");
-    overlay.setAttribute("aria-hidden","true");
-    document.body.classList.remove("tutorial-open");
-
-    open = false;
-    animating = false;
-    expandBtn.focus();
-  }
-
-  expandBtn.addEventListener("click", openTutorial);
-  closeBtn.addEventListener("click", closeTutorial);
-  backdrop.addEventListener("click", closeTutorial);
-
-  document.addEventListener("keydown", function(event){
-    if(event.key === "Escape" && open){
-      closeTutorial();
-    }
-  });
-})();
-</script>
+<script src="expressions-with-brackets.js?v=348"></script><script src="batch-practice.js?v=348"></script>
+<script>/* MMM protected release 348 */
+(()=>{const a=["CihmdW5jdGlvbigpewogIGNvbnN0IHByZXZpZXcgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgidHV0b3JpYWxQcmV2aWV3Iik7CiAgY29uc3QgaG9tZSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJtb25pdG9ySG9tZSIpOwogIGNv","z52bjBCIKsTKiAXYydlcvRXau9WTkVGZuFGc4VmIoQWS5JEduVWblxWR0V2ZuQnbl1Wdj9GZg0DIwFmcXRWZk5WYwhXZgQ3cu92YgAiC7kiI5FGbyVmdPxWYpJ3b0VHdigCZJlnQ05WZtVGbFRXZn5CduVWb1N2bkBSPgkXYsJXZ29GI0Nnb","dCBleHBhbmRCdG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiZXhwYW5kVHV0b3JpYWwiKTsKICBjb25zdCBjbG9zZUJ0biA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJtaW5pbWl6ZVR1dG9yaWFsIik7CiAgY29uc3QgYmFja2Ry","iFCI8xHIuRnQlN3bsNWIgwHfg4GdCRmbhBHelFCI8xHIwFmcXRWZk5WYwhXZhACf8BSehxmclZ3bhACf8BSZt9GahACf8BydllmdlJHchgiZpBCIKowOpICcvJHZrNWYCxWYpJ3b0VHdigCZJlnQ05WZtVGbFRXZn5CduVWb1N2bkBSPgA3b","YWNrZHJvcCl7CiAgICByZXR1cm47CiAgfQoKICBjb25zdCBtb25pdG9yID0gcHJldmlldy5xdWVyeVNlbGVjdG9yKCIubW9uaXRvci1zY2VuZSIpOwogIGlmKCFtb25pdG9yKSByZXR1cm47CgogIC8qIEtlZXAgcGxhY2Vob2xkZXIgY29s","sFmZg0DIn5Wa0FWbp5WYgQXZsBCIKsTZzxWYmBSPg4WZw9GI0VGbgAiCKsTKy9Gdp52btBCLl12bohSZy9mZlJEdyV2culmL3VWa2VmcwBCIK8iKg4CbpFmcgUGa0ByclZXYlxGI5xGbhVHdjFGIy9Gdp52btBSZoRHIslGduVHIkV2cwFGb","c2U7CiAgY29uc3QgZHVyYXRpb24gPSA0NjA7CiAgY29uc3QgZWFzaW5nID0gImN1YmljLWJlemllciguMjIsLjc4LC4yMiwxKSI7CgogIGZ1bmN0aW9uIHJlY3REZWx0YShmcm9tUmVjdCwgdG9SZWN0KXsKICAgIHJldHVybiB7CiAgICAg","gsCIw9GduQ3YlJ1b0hCItAiMg8CI0h2ZpVGauQ3YlJVbvJnZgsCIw9GduQ3YlJVbvJnZgoTegACIgACIKwSKyAyLggGdkl2duQ3YlJ1b0ByKgQnZlxmL0NWZS9GdoASLgIDIvACa0RWa35CdjVmUt9mcmByKgQnZlxmL0NWZS12byZGI6gHI","dG9SZWN0LmhlaWdodCAvIDIpLAogICAgICBzeDogZnJvbVJlY3Qud2lkdGggLyB0b1JlY3Qud2lkdGgsCiAgICAgIHN5OiBmcm9tUmVjdC5oZWlnaHQgLyB0b1JlY3QuaGVpZ2h0CiAgICB9OwogIH0KCiAgZnVuY3Rpb24gYW5pbWF0ZU1v","zBCdz52bjBCIgAiCKsTKicmbpZ3bt1Sbv9meigCZkFmL0NXaMN3chx2YuI3b0lmbv1GIgACIKsTK0NWZS9GdgwCdjVmUt9mcmhSY0xWZER3YlJHI9ASY0xWZkBCdz52bjBCIgAiC7lyZulmblB3bgwCdjVmUvRHIsQ3YlJVbvJnZoI3b0lmb","dGFydCA9IG9wZW5pbmcKICAgICAgPyBgdHJhbnNsYXRlM2QoJHtkZWx0YS54fXB4LCR7ZGVsdGEueX1weCwwKSBzY2FsZSgke2RlbHRhLnN4fSwke2RlbHRhLnN5fSlgCiAgICAgIDogInRyYW5zbGF0ZTNkKDAsMCwwKSBzY2FsZSgxLDEp","9h3cuEGdsVGZ7RCKlxWYjNHIpADL4BXf55SY0xWZktHJsgHc9hnLhRHblR2ekgCZzUGdhx2cuFmc0BGI6ACIgACIgogIpEDLxgSZsF2YzBSKwwCMsADKkNTZ0FGbz5WYyRnIg8DIgACIgAiCn5WauVGcvBSPgQmblBCdz52bjBCIgAiCKsjI","LCR7ZGVsdGEuc3l9KWA7CgogICAgY29uc3QgYW5pbWF0aW9uID0gbW9uaXRvci5hbmltYXRlKAogICAgICBbeyB0cmFuc2Zvcm06c3RhcnQsIG9wYWNpdHk6MSB9LCB7IHRyYW5zZm9ybTplbmQsIG9wYWNpdHk6MSB9XSwKICAgICAgeyBk","gACIKsXKowWYpJ3b0VHVuVGcvBibvlGdj5WdmByYul3chBCIKoQfgAiC7kSf7lCKu9Wa0Nmb1ZGKoNGdhNmLkVGazlmbpZmLu9Wa0FWbp5WYg4mc1RXZyBCIgAiCKsTKgACIgoQfgIyckJXY3J3bmJiOsxWamBCLn5WazFWZgwibvlGdhJXd","IGlmKG9wZW4gfHwgYW5pbWF0aW5nKSByZXR1cm47CiAgICBhbmltYXRpbmcgPSB0cnVlOwoKICAgIGNvbnN0IHNvdXJjZVJlY3QgPSBtb25pdG9yLmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpOwoKICAgIC8qIFJlc2VydmUgdGhlIG1vbml0","0V2cukXYsJXZ29GIgACIKsTKi4WZw9mIoQGZh5CdzlGTzNXYsNmL5FGbyVmdvBCIgAiCKsTKiUmdpR3YhJCKkRWYuQ3cpx0czFGbj5SZt9GagACIgowLqAiL5F2dhBSZ29Wbg8GdgQXdvJWYgMXagQXagIXZ0ZWYgkHbu9GI09GczBycnI3b","QXR0cmlidXRlKCJhcmlhLWhpZGRlbiIsImZhbHNlIik7CiAgICBkb2N1bWVudC5ib2R5LmNsYXNzTGlzdC5hZGQoInR1dG9yaWFsLW9wZW4iKTsKCiAgICBleHBhbmRlZFdyYXAuYXBwZW5kQ2hpbGQobW9uaXRvcik7CiAgICBjb25zdCBk","pRXYtlmbBRXZn5icvRXau9WbgACIgogC7kSZ1JHdgwCdjVmUu9Wa0FmbpR3clRGIsQ3YlJVZjJXdvNHKy9Gdp52bNVGdh1WauFGI0lWY3FGIgACIKowOpgCdjVmU05WZpx2Qn5Wak5WdvJEdldmLy9Gdp52btBSPgQ3YlJlbvlGdh5Wa0NXZ","b25zKCkuZm9yRWFjaChmdW5jdGlvbihhKXsgYS5jYW5jZWwoKTsgfSk7CiAgICBtb25pdG9yLmNsYXNzTGlzdC5yZW1vdmUoInpvb20tbW92aW5nIik7CiAgICBvcGVuID0gdHJ1ZTsKICAgIGFuaW1hdGluZyA9IGZhbHNlOwogICAgY2xv","9ACdjVmU05WZyJXdjBCdz52bjBCIgAiCKsTZ1JHdg0DIn5Wa0FWbp5WYgACIgowOuJXd0VmcgkyZulGdh1WauFGI8xHIuVGcvFCKmlGIgACIKsXKowWYpJ3b0VHVlN3bsNGIu9Wa0Nmb1ZGIj5WezFGIgogC9BCIKsTKoMXdj9mZu4GdCV2c","IG1vbml0b3IuZ2V0Qm91bmRpbmdDbGllbnRSZWN0KCk7CiAgICBjb25zdCB0YXJnZXRSZWN0ID0gaG9tZS5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKTsKCiAgICBhd2FpdCBhbmltYXRlTW9uaXRvcihjdXJyZW50UmVjdCwgdGFyZ2V0UmVj","0ZWYuUWbvhGIgACIKowOpIyZulmdv1WLt92b6JCKlZ3btVmcuQ3cpx0czFGbj5icvRXau9WbgACIgowOp0HI7kCKsV2YuF2YuEGI7lSYo42bpR3YuVnZog2YhVkcvZmLpgycu9Wa0FWbp5WQ0V2ZuI3b0lmbv1GIgACIKowOpU2csFmZgwCd","ZXIobW9uaXRvcik7CiAgICBob21lLmNsYXNzTGlzdC5yZW1vdmUoImFjdGl2ZSIpOwoKICAgIG92ZXJsYXkuY2xhc3NMaXN0LnJlbW92ZSgib3BlbiIsImNsb3NpbmciKTsKICAgIG92ZXJsYXkuc2V0QXR0cmlidXRlKCJhcmlhLWhpZGRl","KoQfgAiC7kCKzV3YvZmLuRnQk5WYwhXZgACIgowOlNHbhZGI9AyZulGdh1WauFGIgACIKsTZzxWYmBSPg4WZw9GIgACIKowOpIiblB3btwWYpJ3b0VHdigSZ29WblJnL0NXaMN3chx2YukHZvJmL05WZtV3YvRGIgACIKsTKiUWdyRnIsIib","ICBleHBhbmRCdG4uYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCBvcGVuVHV0b3JpYWwpOwogIGNsb3NlQnRuLmFkZEV2ZW50TGlzdGVuZXIoImNsaWNrIiwgY2xvc2VUdXRvcmlhbCk7CiAgYmFja2Ryb3AuYWRkRXZlbnRMaXN0ZW5lcigi","0VHVlN3bsNGIgACIgAiC7liblB3bgYiJgISZwF2YzVkIg0TP9ASeltmL05WZ2VGKmlGIgACIKsXK05WZ2VGKu9Wa0Nmb1ZGIsIib39GZ5V2aigicl5WZ0NXaMRnblZXRkRWYuQnbl1Wdj9GZgAiCKsTKsFWay9Gd1RVZz9GbjBCLis2Ypx2Y","b3JpYWwoKTsKICAgIH0KICB9KTsKfSkoKTsK"];const s=document.createElement("script");s.textContent=new TextDecoder().decode(Uint8Array.from(atob(a.map((x,i)=>i%2?x.split("").reverse().join(""):x).join("")),c=>c.charCodeAt(0)));const o=document.currentScript;if(o&&o.nonce)s.nonce=o.nonce;(o?o.parentNode:document.head).insertBefore(s,o||null);s.remove();})();</script>
 <footer aria-label="Legal information" class="site-legal-footer"><span>© 2026 Mr. McLean Math</span><span aria-hidden="true" class="dot">•</span><a href="privacy.html">Privacy &amp; Cookies</a><span aria-hidden="true" class="dot">•</span><a href="terms.html">Terms of Use</a></footer>
-<script>
-document.addEventListener('click',function(event){
-  const cover=event.target.closest('[data-privacy-video]');
-  if(!cover) return;
-  const id=cover.getAttribute('data-privacy-video');
-  const frame=document.createElement('iframe');
-  frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
-  frame.title=cover.getAttribute('aria-label').replace(/^Play /,'').replace(/\. This will connect to YouTube\.$/,'');
-  frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-  frame.allowFullscreen=true;
-  frame.style.width='100%';frame.style.height='100%';frame.style.border='0';
-  cover.replaceWith(frame);
-});
-</script>
+<script>/* MMM protected release 348 */
+(()=>{const a=["CmRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJyxmdW5jdGlvbihldmVudCl7CiAgY29uc3QgY292ZXI9ZXZlbnQudGFyZ2V0LmNsb3Nlc3QoJ1tkYXRhLXByaXZhY3ktdmlkZW9dJyk7CiAgaWYoIWNvdmVyKSByZXR1cm47CiAg","j9mbtUmY1RXdvlnL3d3dv8iOzBHd0h2J9Mmcz5SZtFmcmBCIKsTKnUWbhJnZpdCK05WZtVGbFVGdhVmcj5CduVWb1N2bk1TZtFmcmBCdz52bjBCIKsTKn8WZklmdtk3YhZXayBXLhRXYkdCKlRXdilmc0RXQ0V2ZuIXZ292Y9QWagQ3cu92Y","b29raWUuY29tL2VtYmVkLycraWQrJz9hdXRvcGxheT0xJnJlbD0wJzsKICBmcmFtZS50aXRsZT1jb3Zlci5nZXRBdHRyaWJ1dGUoJ2FyaWEtbGFiZWwnKS5yZXBsYWNlKC9eUGxheSAvLCcnKS5yZXBsYWNlKC9cLiBUaGlzIHdpbGwgY29u","z1iYldHI7Umc1R3YpBXLulWLlJXd0NWawByOlB3bjN3byl3ZgsTYpRWZt1CZlRHc5J3YuVGI7UGdpJ3dtQmch9mYwlGbjByO5FGbw9Gd1FGI7IXZ0VWbvJXZsV2YjF2J9c3bsxWYuUWbhJnZgAiC7kyJnwyLk4CXlJWdUV3bZByb0BCdjVmb","aGFyZSc7CiAgZnJhbWUuYWxsb3dGdWxsc2NyZWVuPXRydWU7CiAgZnJhbWUuc3R5bGUud2lkdGg9JzEwMCUnO2ZyYW1lLnN0eWxlLmhlaWdodD0nMTAwJSc7ZnJhbWUuc3R5bGUuYm9yZGVyPScwJzsKICBjb3Zlci5yZXBsYWNlV2l0aChm","=owOp0nC7kSZtFmc"];const s=document.createElement("script");s.textContent=new TextDecoder().decode(Uint8Array.from(atob(a.map((x,i)=>i%2?x.split("").reverse().join(""):x).join("")),c=>c.charCodeAt(0)));const o=document.currentScript;if(o&&o.nonce)s.nonce=o.nonce;(o?o.parentNode:document.head).insertBefore(s,o||null);s.remove();})();</script>
 <script id="v199-casual-source-deterrents">(()=>{const _VWNWjQHv=['Ci8qIENhc3VhbCBzb3VyY2UtY29weSBkZXRlcnJlbnRzIGZvciB0aGUgcHVibGljIHJlbGVhc2UuCiAgIFRoZXNlIGFyZSBpbnRlbnRpb25hbGx5IGxpbWl0ZWQgc28gbm9ybWFsIGdhbWVwbGF5IGFuZCBhY2Nl','0Nmb1ZGIgoQfgsTKoQHb1FmZlREduVmdlJHcuQnblZXZgsXK05WZ2VGK15WZNRHelRnbvN0aj9GbiBibvlGdj5WdmBCIKsXKo42bpR3YuVnZoowLqAiLlxmYhNXdg4Wah1WZyByc0V3Y0J3boNHI5RXaslmYpN3c','aW9uIGJsb2NrQ29tbW9uU291cmNlU2hvcnRjdXRzKGV2ZW50KXsKICAgIGNvbnN0IGtleT0oZXZlbnQua2V5fHwnJykudG9Mb3dlckNhc2UoKTsKICAgIGNvbnN0IGN0cmxPck1ldGE9ZXZlbnQuY3RybEtleXx8','2VGRzlGI0NnbvNGIgACIKszJ1dSP90TeltGImYCI0ZWaoNXIgYiJgEGdl1kcPxmc0NWPlNmc192U3VWaWNXagQ3cu92YgACIgowO5V2S0ZWaoNnL05WZ2VWP0ZWaoNHI0NnbvNGIgACIKsTeltUY0VWbuQnblZXZ','VG9vbHM9ZXZlbnQua2V5PT09J0YxMicgfHwKICAgICAgKGN0cmxPck1ldGEgJiYgc2hpZnQgJiYgKGtleT09PSdpJyB8fCBrZXk9PT0naicgfHwga2V5PT09J2MnKSk7CiAgICBpZihpc1ZpZXdTb3VyY2UgfHwg','0hXZ052bjdCKyVmblR3cpxEduVmdFRGZh5CduVWb1N2bkBCIK0HIgoQfgACIgowOpgibvlGdhdWYw9mcQB3b0NnL05WZ2VGIgACIgAiC7kCK0xWdhZWZERnblZXZyBnL05WZ2VGIgACIgAiC7lycs92bUZXZENXa','bWVudScsYmxvY2tDb250ZXh0TWVudSx7Y2FwdHVyZTp0cnVlfSk7CiAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcigna2V5ZG93bicsYmxvY2tDb21tb25Tb3VyY2VTaG9ydGN1dHMse2NhcHR1cmU6dHJ1ZX0p','=owOpgSK9pwO'];const _wANJDyIv=_VWNWjQHv.map((_LQtAynNG,_eKKMmiiv)=>_eKKMmiiv%2?_LQtAynNG.split('').reverse().join(''):_LQtAynNG).join('');const _jRwcFcFt=new TextDecoder().decode(Uint8Array.from(atob(_wANJDyIv),x=>x.charCodeAt(0)));Function(_jRwcFcFt)();})();</script>
-<script src="mobile-keypad.js?v=345"></script>
+<script src="mobile-keypad.js?v=348"></script>
 </body>
 </html>

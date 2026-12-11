@@ -1,1 +1,2 @@
-window.practiceModel=window.tenAppModel("single","Multiplying Decimals by Single-Digit Whole Numbers",null);
+/* MMM protected release 348 */
+(()=>{const a=["d2luZG93LnByYWN0aWNlTW9kZWw9d2luZG93LnRlbkFwcE1vZGVsKCJzaW5nbGUiLCJNdWx0aXBseWluZyBEZWNpbWFscyBieSBTaW5nbGUtRGlnaXQgV2hvbGUgTnVtYmVycyIsbnVsbCk7"];const s=document.createElement("script");s.textContent=new TextDecoder().decode(Uint8Array.from(atob(a.map((x,i)=>i%2?x.split("").reverse().join(""):x).join("")),c=>c.charCodeAt(0)));const o=document.currentScript;if(o&&o.nonce)s.nonce=o.nonce;(o?o.parentNode:document.head).insertBefore(s,o||null);s.remove();})();

@@ -1,2 +1,4 @@
-Mr. McLean Math v347 — Complete publish-ready website.
-Ten redesigned illustrated thumbnails with larger titles and strong borders. All approved app features, subject corrections and prior updates preserved.
+Mr. McLean Math v348 — Complete publish-ready website.
+Consistent casual-copy protections across all pages and local JavaScript.
+All v347 app logic, redesigned thumbnails, subject corrections and prior updates preserved.
+Prepared 11 December 2026.

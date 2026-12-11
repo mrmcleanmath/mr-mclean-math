@@ -1,18 +1,2 @@
-'use strict';
-window.practiceModel=(()=>{
-
-function make(level,type){
- const min=level==='foundation'?0:-8,max=8;
- let x,y;
- do {
-  x=min+Math.floor(Math.random()*(max-min+1));
-  y=min+Math.floor(Math.random()*(max-min+1));
- } while(x===0&&y===0);
- const step=level==='challenge'?(Math.random()<0.5?2:5):1;
- x*=step;y*=step;
- const mode=type==='Mix'?(Math.random()<0.5?'Read':'Plot'):type;
- const raw={x,y,min:min*step,max:max*step,step,mode};
- return {prompt:mode==='Plot'?'Plot ('+x+', '+y+').':'Read the coordinates of point P.',labels:['x','y'],answers:[String(x),String(y)],raw,key:[mode,x,y].join('|'),steps:'From the origin, move '+Math.abs(x)+' units '+(x<0?'left':'right')+', then '+Math.abs(y)+' units '+(y<0?'down':'up')+'. P = ('+x+', '+y+').'};
-}
-return {id:"coordinates",title:"Plot Coordinates",make};
-})();
+/* MMM protected release 348 */
+(()=>{const a=["J3VzZSBzdHJpY3QnOwp3aW5kb3cucHJhY3RpY2VNb2RlbD0oKCk9PnsKCmZ1bmN0aW9uIG1ha2UobGV2ZWwsdHlwZSl7CiBjb25zdCBtaW49bGV2ZWw9PT0nZm91bmRhdGlvbic/MDotOCxtYXg9ODsKIGxldCB4LHk7CiBkbyB7CiAgeD1t","jdSP90DblZXZs1DclR3cgQ3cu92YgowOpATP90TemYCM90TP4hSZslGa3BSfgowOpkSMr4Wat1Ceh1GKqkCKt9GZuFmcugGdh1EKy92bsZmLoRXYNtibp1WP5BCIKsTKpEzKulWbtgXYthiKpgSbvRmbhJnLoRXYNhicv9Gbm5Ca0FWTr4Wa","aGFsbGVuZ2UnPyhNYXRoLnJhbmRvbSgpPDAuNT8yOjUpOjE7CiB4Kj1zdGVwO3kqPXN0ZXA7CiBjb25zdCBtb2RlPXR5cGU9PT0nTWl4Jz8oTWF0aC5yYW5kb20oKTwwLjU/J1JlYWQnOidQbG90Jyk6dHlwZTsKIGNvbnN0IHJhdz17eCx5","bpzcsVmYhxGLn4CUgQnbp9GcgY2bgMXZ0FmbpRmcv92YgUGa0BCZhVmUnozJukyJrk3KnACLnsCercCKgQ3bsB1J/cCdvxGUn0TP9UGZv1mO0BXbvJHc7BibyVHdlJHIKsTflR2btxCclR3csAXZ0NnK4FWb6gXYtxCclR3cq4Watpjbp1GL","J3gnLCd5J10sYW5zd2VyczpbU3RyaW5nKHgpLFN0cmluZyh5KV0scmF3LGtleTpbbW9kZSx4LHldLmpvaW4oJ3wnKSxzdGVwczonRnJvbSB0aGUgb3JpZ2luLCBtb3ZlICcrTWF0aC5hYnMoeCkrJyB1bml0cyAnKyh4PDA/J2xlZnQnOidy","sIyclRXYulGZy92bDBCdvxGUioTZsRXa0xiIzVGdh5WakJ3bvNmI6QWa7BibyVHdlJnC9pwO9diLpcyK5tyJgwyJrg3KngCI9ACUg4yJrkyJwV3J6cib39GZn8DM8kHKrcCIzRXauVHInsSK5hyciFmLoRXYNtyJg4WZoRHIscyKpcCdodWa","bWFrZX07Cn0pKCk7"];const s=document.createElement("script");s.textContent=new TextDecoder().decode(Uint8Array.from(atob(a.map((x,i)=>i%2?x.split("").reverse().join(""):x).join("")),c=>c.charCodeAt(0)));const o=document.currentScript;if(o&&o.nonce)s.nonce=o.nonce;(o?o.parentNode:document.head).insertBefore(s,o||null);s.remove();})();

@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Math Games | Mr. McLean Math</title><link rel="icon" type="image/png" href="assets/favicon.png"><style>
+<!doctype html><html lang="en"><head>
+<script src="site-protection.js?v=348"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Math Games | Mr. McLean Math</title><link rel="icon" type="image/png" href="assets/favicon.png"><style>
 body{margin:0;font-family:"Trebuchet MS",Arial,sans-serif;color:#17304f;background:#fbf7e8 url("assets/wallpaper.png") center top/cover fixed no-repeat;min-height:100vh}
 *{box-sizing:border-box}a{color:inherit}
 .site-header{background:rgba(255,255,255,.95);border-bottom:1px solid #d8e4ed;position:sticky;top:0;z-index:50;backdrop-filter:blur(9px)}
@@ -550,59 +551,10 @@ body{display:grid;place-items:center}.frame{container-type:inline-size;width:min
 <article class="game-row"><div class="game-media"><div class="cover-wrap"><img src="assets/pi-memory-game-cover.png?v=112" alt="Pi Memory Challenge game cover with a glowing pi symbol, colorful digits and pixel hearts"></div><a class="play" href="pi-memory-challenge.html">▶ Play Game</a></div><div class="game-copy"><div class="eyebrow">Featured Game</div><h3>Pi Memory Challenge</h3><p>How many digits of pi can you remember? Build your score, climb levels and protect your hearts in Practice or Challenge Mode.</p><div class="game-tags"><span>π Memory</span><span>⚡ Speed</span><span>▮▮ Levels</span><span>♥ Lives</span></div></div></article>
 </section></main>
 <div class="trailer-viewer" id="trailerViewer" hidden role="dialog" aria-modal="true" aria-labelledby="trailerViewerTitle"><div class="trailer-viewer-panel"><div class="trailer-viewer-head"><span class="trailer-viewer-title" id="trailerViewerTitle">Game trailer</span><button class="trailer-close" id="trailerClose" type="button" aria-label="Close trailer">✕ Close</button></div><div class="trailer-phone-shell" aria-label="Smartphone trailer player"><span class="trailer-phone-keys" aria-hidden="true"></span><span class="trailer-phone-power" aria-hidden="true"></span><div class="trailer-screen" id="trailerScreen"><div class="trailer-consent"><div class="trailer-consent-icon" aria-hidden="true">▶</div><p>Watch the official game trailer in its original vertical format.</p><button class="trailer-play" id="trailerPlay" type="button">▶ Play trailer</button><p>Playing connects to YouTube.</p></div></div><span class="trailer-phone-home" aria-hidden="true"></span></div><div class="trailer-privacy">Only loads YouTube after you press Play. <a href="privacy.html">Privacy information</a></div></div></div>
-<footer class="site-legal-footer" aria-label="Legal information"><span>© 2026 Mr. McLean Math</span><span class="dot" aria-hidden="true">•</span><a href="privacy.html">Privacy &amp; Cookies</a><span class="dot" aria-hidden="true">•</span><a href="terms.html">Terms of Use</a></footer><script src="showcase-mode.js?v=287"></script>
-<script>
-(function(){
- const viewer=document.getElementById('trailerViewer');
- const screen=document.getElementById('trailerScreen');
- const title=document.getElementById('trailerViewerTitle');
- const close=document.getElementById('trailerClose');
- let activeId='',activeGame='',activeFormat='portrait',returnFocus=null;
- function consent(){
-   screen.innerHTML='<div class="trailer-consent"><div class="trailer-consent-icon" aria-hidden="true">▶</div><p>Watch the official game trailer in its original '+(activeFormat==='landscape'?'horizontal':'vertical')+' format.</p><button class="trailer-play" type="button">▶ Play trailer</button><p>Playing connects to YouTube.</p></div>';
-   screen.querySelector('.trailer-play').addEventListener('click',function(){
-     if(!activeId) return;
-     const frame=document.createElement('iframe');
-     frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(activeId)+'?autoplay=1&playsinline=1&rel=0';
-     frame.title=activeGame+' official trailer';
-     frame.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
-     frame.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
-     frame.setAttribute('allowfullscreen','');
-     screen.replaceChildren(frame);
-   });
- }
- function openTrailer(button){
-   activeId=button.dataset.trailerId;activeGame=button.dataset.trailerGame;
-   if(!/^[A-Za-z0-9_-]{11}$/.test(activeId)) return;
-   activeFormat=button.dataset.trailerFormat==='landscape'?'landscape':'portrait';
-   viewer.dataset.format=activeFormat;
-   viewer.querySelector('.trailer-phone-shell').setAttribute('aria-label',activeFormat==='landscape'?'Landscape trailer player':'Smartphone trailer player');
-   returnFocus=button;title.textContent=activeGame+' — Official Trailer';consent();
-   viewer.hidden=false;document.body.classList.add('trailer-open');close.focus();
- }
- function closeTrailer(){
-   if(viewer.hidden) return;
-   viewer.hidden=true;document.body.classList.remove('trailer-open');
-   screen.replaceChildren();activeId='';if(returnFocus)returnFocus.focus();
- }
- document.querySelectorAll('[data-trailer-id]').forEach(button=>button.addEventListener('click',()=>openTrailer(button)));
- close.addEventListener('click',closeTrailer);
- viewer.addEventListener('click',e=>{if(e.target===viewer)closeTrailer()});
- document.addEventListener('keydown',e=>{if(!viewer.hidden && e.key==='Escape')closeTrailer();if(!viewer.hidden&&e.key==='Tab'){const a=Array.from(viewer.querySelectorAll('button,a[href],iframe')).filter(el=>el.offsetParent!==null);if(!a.length)return;const first=a[0],last=a[a.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
-})();
-</script>
+<footer class="site-legal-footer" aria-label="Legal information"><span>© 2026 Mr. McLean Math</span><span class="dot" aria-hidden="true">•</span><a href="privacy.html">Privacy &amp; Cookies</a><span class="dot" aria-hidden="true">•</span><a href="terms.html">Terms of Use</a></footer><script src="showcase-mode.js?v=348"></script>
+<script>/* MMM protected release 348 */
+(()=>{const a=["CihmdW5jdGlvbigpewogY29uc3Qgdmlld2VyPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd0cmFpbGVyVmlld2VyJyk7CiBjb25zdCBzY3JlZW49ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyYWlsZXJTY3JlZW4nKTsKIGNvbnN0IHRp","ncSPl1WYHVmdpR3YhxyJn0DZJVmdpR3YhBCdlxGIKsTKnU2cvx2QyVGbpFmc0dCKklUeCRnbl1WZsVEdldmL05WZtV3YvRWPlN3bsNGI0NnbvNGIKsTKnUGb0lGVyV2dllmVyVGbpFmc0dCKklUeCRnbl1WZsVEdldmL05WZtV3YvRWPlxGd","LGFjdGl2ZUZvcm1hdD0ncG9ydHJhaXQnLHJldHVybkZvY3VzPW51bGw7CiBmdW5jdGlvbiBjb25zZW50KCl7CiAgIHNjcmVlbi5pbm5lckhUTUw9JzxkaXYgY2xhc3M9InRyYWlsZXItY29uc2VudCI+PGRpdiBjbGFzcz0idHJhaWxlci1j","6cCbhRnbvpXay9Gan8zJlBXYjNHZuFGbn0TP9QXYtJ3bGVmdpR3YhhyKnACbh5WanlmcvByc0lGIulGIyVGbpFmc0BSZtF2ZgwWYpNWamZ2bgUGa0BCajRXYX5Dc84jdpR2L8Yrli7jIlVnc0JSPuVGZklGatEWayFGIi42bjlWL05WZz52b","J3ZlcnRpY2FsJykrJyBmb3JtYXQuPC9wPjxidXR0b24gY2xhc3M9InRyYWlsZXItcGxheSIgdHlwZT0iYnV0dG9uIj7ilrYgUGxheSB0cmFpbGVyPC9idXR0b24+PHA+UGxheWluZyBjb25uZWN0cyB0byBZb3VUdWJlLjwvcD48L2Rpdj4n","yNmL05WZtV3YvRWPl1WYyZGI0NnbvNGIgACIgowOuJXd0VmcgkCZJVmdpR3YhFCKmlGIgACIgowepgibvlGdj5WdmxyJrNWasN2JoIXZuVGdzlGT05WZ2VEZkFmLpcSehxGctIXZslWYyRnLngicvR3YlxWZTlnclVXcu4WZlJ3YzBCIgowO","ZWF0ZUVsZW1lbnQoJ2lmcmFtZScpOwogICAgIGZyYW1lLnNyYz0naHR0cHM6Ly93d3cueW91dHViZS1ub2Nvb2tpZS5jb20vZW1iZWQvJytlbmNvZGVVUklDb21wb25lbnQoYWN0aXZlSWQpKyc/YXV0b3BsYXk9MSZwbGF5c2lubGluZT0x","uVGI7UGdpJ3dtQmch9mYwlGbjByO5FGbw9Gd1FGI7IXZ0VWbvJXZsV2YjF2JscydvxGbhdCKlRXdilmc0RXQ0V2cuUWbhJnZgACIgAiC7ciclxWahJHdgwWYpNWamZ2bgcyKl1WYHVmdpR3Yh1TZsRXa05SZtFmcmBCIgACIKszJw0DblJnJ","Y3J5cHRlZC1tZWRpYTsgZ3lyb3Njb3BlOyBwaWN0dXJlLWluLXBpY3R1cmU7IHdlYi1zaGFyZScpOwogICAgIGZyYW1lLnNldEF0dHJpYnV0ZSgncmVmZXJyZXJwb2xpY3knLCdzdHJpY3Qtb3JpZ2luLXdoZW4tY3Jvc3Mtb3JpZ2luJyk7","JVmdpR3YhBCIgowep42b0RXdihiclxWahJHVuVGcvBibvlGdj5WdmBiC9BiC7kSfgACIKsTKl1WYyZGKuVmckxWaoNUZjFGbwVmcu4WZlJ3YzBCIgACIKsTKncCLn4WZlJ3YzxGb1Z2dvxGbhdCKlRXdilmc0RXQ0V2cuUWbhJnZgACIgAiC","ZD1idXR0b24uZGF0YXNldC50cmFpbGVySWQ7YWN0aXZlR2FtZT1idXR0b24uZGF0YXNldC50cmFpbGVyR2FtZTsKICAgaWYoIS9eW0EtWmEtejAtOV8tXXsxMX0kLy50ZXN0KGFjdGl2ZUlkKSkgcmV0dXJuOwogICBhY3RpdmVGb3JtYXQ9","hJHducCKy9GdjVGblNVeyVWdx5icldXZpZHIgAiC7QXYtJ3bGVmdpR3Yh1Ddh1mcvZmL0V2chRXYk5icldXZpZHIgAiC7cCdpFmc0J3bwdiOnUGchN2ck5WYsdyPnUGchN2ck5WYsdSP90Ddh1mcvZkclxWahJHduQXZzFGdhRmLu9Gd0VnY","aWxlci1waG9uZS1zaGVsbCcpLnNldEF0dHJpYnV0ZSgnYXJpYS1sYWJlbCcsYWN0aXZlRm9ybWF0PT09J2xhbmRzY2FwZSc/J0xhbmRzY2FwZSB0cmFpbGVyIHBsYXllcic6J1NtYXJ0cGhvbmUgdHJhaWxlciBwbGF5ZXInKTsKICAgcmV0","hJHdngCZkFmL0NXaMN3chx2YukHZvJmL05WZtV3YvR2OlNHbhZWPuVGZklGauIXZ3VWa2BCIgowOpgCduV2cu92Y7ciclxWahJHVgwWYpNWamZ2TgQJgiDyJrUWbhdUZ2lGdjFWP05WZ052bDRHelRnLlxGdpR3Ou9Gd0VnY9MXdj9mRuJXd","aWxlci1vcGVuJyk7Y2xvc2UuZm9jdXMoKTsKIH0KIGZ1bmN0aW9uIGNsb3NlVHJhaWxlcigpewogICBpZih2aWV3ZXIuaGlkZGVuKSByZXR1cm47CiAgIHZpZXdlci5oaWRkZW49dHJ1ZTtkb2N1bWVudC5ib2R5LmNsYXNzTGlzdC5yZW1v","yRXLhRXYkt1JowGbBJ3b0NWZsV2U5JXZ1FnL05WZtV3YvRGIK0HIKsTKoMXdj9mZuMXdj9mRuJXd0VmcpMXdj9mRuJXd0VmcoYWa7cyJ9QWSlZXa0NWY7kCKuVmckxWaoNUZjFGbwVmcu4WZlJ3YzBCIgowOpciblB3btIXZslWYyR3JoUmd","YWlsZXItaWRdJykuZm9yRWFjaChidXR0b249PmJ1dHRvbi5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsKCk9Pm9wZW5UcmFpbGVyKGJ1dHRvbikpKTsKIGNsb3NlLmFkZEV2ZW50TGlzdGVuZXIoJ2NsaWNrJyxjbG9zZVRyYWlsZXIpOwog","mAiblRGZphmLyV2dllmdhgiZptnP9UGLn42dvRWelt2JoIXZuVGdzlGT05WZ2VEZkFmL05WZtV3YvRGIKsTK9lCKyVGbpFmcUV2cvx2YpIXZ3VWa21TP9QXZnJXY05SZoYWa75TPlxyJrNWasN2JoIXZuVGdzlGT05WZ2VEZkFmLyV2dllmd","JiBlLmtleT09PSdFc2NhcGUnKWNsb3NlVHJhaWxlcigpO2lmKCF2aWV3ZXIuaGlkZGVuJiZlLmtleT09PSdUYWInKXtjb25zdCBhPUFycmF5LmZyb20odmlld2VyLnF1ZXJ5U2VsZWN0b3JBbGwoJ2J1dHRvbixhW2hyZWZdLGlmcmFtZScp","pZWP90DduVWblxWRlZXa0NWYuQnbl1Wdj9GZmYSeltEdmlGaz5SZoYWa70VMtgGdn5WZs5SYbFWP0NXYsxSXwsVY9Q3cylmZgQ3cu92Y74mc1RXZylCa0dmblxmLhFCKml2OpwGb15WP9ECduVmchBFdlNnZm9mLsVmP9wWZoIXZ0xWam5SK","cnN0KXtlLnByZXZlbnREZWZhdWx0KCk7bGFzdC5mb2N1cygpfWVsc2UgaWYoIWUuc2hpZnRLZXkmJmRvY3VtZW50LmFjdGl2ZUVsZW1lbnQ9PT1sYXN0KXtlLnByZXZlbnREZWZhdWx0KCk7Zmlyc3QuZm9jdXMoKX19fSk7Cn0pKCk7Cg=="];const s=document.createElement("script");s.textContent=new TextDecoder().decode(Uint8Array.from(atob(a.map((x,i)=>i%2?x.split("").reverse().join(""):x).join("")),c=>c.charCodeAt(0)));const o=document.currentScript;if(o&&o.nonce)s.nonce=o.nonce;(o?o.parentNode:document.head).insertBefore(s,o||null);s.remove();})();</script>
 
-<script id="orbs-release-status-script">
-(function(){
- const target=Date.parse('2026-12-14T07:00:00+01:00');
- const clock=document.getElementById('orbs-small-countdown');
- function update(){
-  const left=Math.max(0,Math.ceil((target-Date.now())/1000));
-  const pad=n=>String(n).padStart(2,'0');
-  clock.textContent=left?Math.floor(left/86400)+'d '+pad(Math.floor(left/3600)%24)+'h '+pad(Math.floor(left/60)%60)+'m '+pad(left%60)+'s':'The countdown is complete!';
-  if(!left){document.getElementById('orbs-release-label').textContent='Release day has arrived';document.getElementById('orbs-release-kicker').textContent='The adventure begins';clock.previousElementSibling.textContent='December 14 · 7:00 a.m. Stockholm';}
- }
- update();setInterval(()=>{if(!document.hidden)update();},1000);document.addEventListener('visibilitychange',update);
-})();
-</script>
+<script id="orbs-release-status-script">/* MMM protected release 348 */
+(()=>{const a=["CihmdW5jdGlvbigpewogY29uc3QgdGFyZ2V0PURhdGUucGFyc2UoJzIwMjYtMTItMTRUMDc6MDA6MDArMDE6MDAnKTsKIGNvbnN0IGNsb2NrPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdvcmJzLXNtYWxsLWNvdW50ZG93bicpOwogZnVu","u92Q0hXZ05yaj9GbjBCIKsTKnAzJsIDK0JXY0NFZhBnLp4GKn5WayR3U+0jb9QWYwBCdz52bjBCIKsTKpADMwEzLpkCK39mbuUGdhRUL0V2ZyFGdogCbpV2YugGdh1ELwgCeh1mLoRXYN1DdmVGbgQ3cu92YgAiC7lCKlRXYkBXdg42bpR3Y","dGVudD1sZWZ0P01hdGguZmxvb3IobGVmdC84NjQwMCkrJ2QgJytwYWQoTWF0aC5mbG9vcihsZWZ0LzM2MDApJTI0KSsnaCAnK3BhZChNYXRoLmZsb29yKGxlZnQvNjApJTYwKSsnbSAnK3BhZChsZWZ0JTYwKSsncyc6J1RoZSBjb3VudGRv","5JEduVWblxWR0V2ZuQnbl1Wdj9GZ7cCZlZXayJXYgMXYoBSehRGIlNXYlxWZSdSP05WZ052bDRHelRnLpcCblJWYs1SZzFWZsVmctMnYy92JoQWS5JEduVWblxWR0V2ZuQnbl1Wdj9GZ7lCdmVGbhgiZpBCIKszJhUGdlxGct92YgMXag42d","SWQoJ29yYnMtcmVsZWFzZS1raWNrZXInKS50ZXh0Q29udGVudD0nVGhlIGFkdmVudHVyZSBiZWdpbnMnO2Nsb2NrLnByZXZpb3VzRWxlbWVudFNpYmxpbmcudGV4dENvbnRlbnQ9J0RlY2VtYmVyIDE0IMK3IDc6MDAgYS5tLiBTdG9ja2hv","==gC7kCKp0nC7kSZ0FGZwVHLnU2ZuFGajlHdpxWail2cpZ3JoIXZuVGdzlGT05WZ2VEZkFmL05WZtV3YvR2OpADMwEDL9tTKoUGdhRGc1liblRGZphmL05WZtV3YvRWIoYWa75TPpgCKsFmdyVGdulEdlN3OpgSZ0FGZwVHIK0HIK03On0Gb"];const s=document.createElement("script");s.textContent=new TextDecoder().decode(Uint8Array.from(atob(a.map((x,i)=>i%2?x.split("").reverse().join(""):x).join("")),c=>c.charCodeAt(0)));const o=document.currentScript;if(o&&o.nonce)s.nonce=o.nonce;(o?o.parentNode:document.head).insertBefore(s,o||null);s.remove();})();</script>
 </body></html>
